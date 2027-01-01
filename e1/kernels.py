@@ -76,7 +76,7 @@ op('frustum',' '.join(f'r{i} z{i}' for i in range(17)),
 
 def expr(node, lang):
     if isinstance(node,ast.Name): return node.id
-    if isinstance(node,ast.Constant): return str(node.value)
+    if isinstance(node,ast.Constant): return str(node.value)+('f64' if lang in ('rust','blood') else '')
     if isinstance(node,ast.UnaryOp): return '(-'+expr(node.operand,lang)+')'
     if isinstance(node,ast.BinOp):
         sym={ast.Add:'+',ast.Sub:'-',ast.Mult:'*',ast.Div:'/'}[type(node.op)]
@@ -93,7 +93,7 @@ def expr(node, lang):
 def source(lang):
     pre={
         'go': 'package main\nimport "C"\nimport ("math"; "unsafe")\nfunc main() {}\n',
-        'rust': 'use std::slice;\n',
+        'rust': '#![allow(unused_parens)]\nuse std::slice;\n',
         'blood': 'namespace eone\n',
         'python': 'from math import sqrt\n',
         'cuda': ''}[lang]

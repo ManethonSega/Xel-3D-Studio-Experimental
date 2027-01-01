@@ -1,4 +1,5 @@
 """Generate and validate the adapters on the host. No writes in baseline/."""
+from pathlib import Path
 import sys, shutil, zipfile, tarfile, hashlib, subprocess, traceback
 from kernels import LIB,SUFFIX,source,engine,OPS,np,os,ROOT
 
