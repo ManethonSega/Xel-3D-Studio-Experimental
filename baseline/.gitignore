@@ -1,0 +1,5 @@
+build/
+editor/node_modules/
+native/bundle.gen.js
+__pycache__/
+native/*.wasm.gz

@@ -1,0 +1,39 @@
+[
+  {
+    "parameters": {
+      "radius": 21.5
+    },
+    "silhouette": "Long flutes echo the end circles and clarify the grasp.",
+    "proportion": "The full-depth ribs make the head look undersized.",
+    "detail": "The orange follower remains separate from the rib ends.",
+    "critique": "Reduce the rib projection to leave a softer transition near the thumb.",
+    "pairs": [
+      {
+        "winner": 1,
+        "why": "Palm has a softer transition at the heel than the abrupt polygon step."
+      },
+      {
+        "winner": 3,
+        "why": "The repeated scalloped edge indicates grip more clearly than the unbroken barrel."
+      },
+      {
+        "winner": 3,
+        "why": "Rounded rails echo the end cap and offer finer finger placement than flat sides."
+      }
+    ],
+    "compared": [
+      "Palm",
+      "Facet",
+      "Reed"
+    ]
+  },
+  {
+    "parameters": {
+      "radius": 23
+    },
+    "silhouette": "The reduction hides most of the ridges in profile.",
+    "proportion": "The head is nearly flush, but the center loses definition.",
+    "detail": "The small scallops are visible mainly from above.",
+    "critique": "Restore some rib depth to keep a tactile index along the full grasp."
+  }
+]

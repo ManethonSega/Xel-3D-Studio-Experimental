@@ -1,0 +1,28 @@
+<header>
+  <div class="brand"><span data-xel-mark></span><b data-xel-name></b></div>
+  <span id="liveBadge" role="status">Live build</span>
+  <button data-about>About</button>
+</header>
+<div class="liveGrid">
+  <div class="liveView">
+    <canvas id="liveCanvas" aria-label="Interactive draft model" hidden></canvas>
+    <div class="liveCaption"><h1 id="liveTitle"></h1><span id="livePart"></span></div>
+    <div id="liveEmpty"><span></span><strong id="liveStage"></strong><p id="liveHint"></p></div>
+    <div id="liveNav" hidden>
+      <button id="liveFit">Fit</button><button id="liveIn" aria-label="Zoom in">+</button><button id="liveOut" aria-label="Zoom out">−</button>
+      <button id="liveFollow" hidden>Return to latest</button>
+    </div>
+    <small id="liveHelp" hidden>Drag to orbit · Shift + drag to pan · Scroll to zoom</small>
+  </div>
+  <aside>
+    <div class="liveTop"><h2>Build progress</h2><p id="livePhase" aria-live="polite"></p></div>
+    <ol id="liveLog" aria-label="Build milestones"></ol>
+    <div class="liveFoot">
+      <p id="liveNote"></p>
+      <div class="row"><button id="livePause" class="primary">Pause</button>
+        <button id="liveCancel">Cancel build</button>
+        <button id="liveReturn" class="primary" hidden>Back to workspace</button>
+      </div>
+    </div>
+  </aside>
+</div>

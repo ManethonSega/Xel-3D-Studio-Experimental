@@ -1,0 +1,36 @@
+{
+  "Cove":{
+    "brief":"A windblown shell for a 32 mm desk succulent liner, with a flat closed foot.",
+    "protect":"Keep the liner opening clear with a continuous bottom.",
+    "cue":"Widen the belly and curve the lip away from the centre.",
+    "rail":[[0,0,0,24,24,0],[2,0,13,28,25,7],[4,2,29,29,25,14],[1,1,41,23,23,22]],
+    "range":[27,32],"section":21,"bounds":[-42,-34,-1,42,34,44],
+    "edit":{"curve":"bspline","sections":{"3":{"0":3,"5":26}}},
+    "features":[["Shell","cut","circle(16.6).extrude(43).translate((0,0,4))"]],
+    "probes":[{"part":"Shell","start":[-16,0,22],"end":[16,0,22],"mode":"empty"},{"part":"Shell","start":[0,0,1],"end":[0,0,3],"mode":"solid"}],
+    "instructions":["Insert the liner into the recess with the shell standing on its foot."]
+  },
+  "Swivel":{
+    "brief":"A movable teardrop pointer on a flat circular dial. It must turn through 120 degrees on a printed boss.",
+    "protect":"Clear the pivot and keep the pointer clear of the dial.",
+    "cue":"Widen the eccentric head and soften the sweep.",
+    "rail":[[9,0,5,21,11,0],[10,0,7,23,12,0],[9,0,9,21,11,0],[8,0,10,19,10,0]],
+    "range":[22,25],"section":7,"bounds":[-40,-40,-1,40,40,14],
+    "edit":{"curve":"bspline","sections":{"2":{"0":10,"4":10}}},
+    "features":[["Shell","cut","circle(3.6).extrude(15)"],["Dial","new","circle(37).extrude(4)"],["Dial","add","circle(3).extrude(12)"]],
+    "probes":[{"part":"Shell","start":[0,0,4.5],"end":[0,0,11],"mode":"empty"},{"part":"Dial","start":[0,0,1],"end":[0,0,11],"mode":"solid"}],
+    "revolutes":[{"part":"Shell","axis":[0,0,1],"center":[0,0,5],"degrees":120}],
+    "instructions":["Lower the pointer onto the upright boss. Rotate with the dial kept level."]
+  },
+  "Ripple":{
+    "brief":"A tactile cord ferrule with a six millimetre passage and a raised spiral finger pattern.",
+    "protect":"Maintain the continuous cable passage.",
+    "cue":"Widen the grip and raise fine curved ribs fading at each end.",
+    "rail":[[0,0,0,9,9,0],[0,0,6,12,11,4],[0,0,14,12,11,13],[0,0,22,10,10,18],[0,0,26,9,9,22]],
+    "range":[11,13],"section":13,"bounds":[-17,-17,-1,17,17,29],
+    "edit":{"curve":"bspline","relief":[{"repeat":7,"width":0.16,"height":1,"turns":0.1}]},
+    "features":[["Shell","cut","circle(3.3).extrude(30).translate((0,0,-1))"]],
+    "probes":[{"part":"Shell","start":[0,0,-1],"end":[0,0,27],"mode":"empty"},{"part":"Shell","start":[-19,0,13],"end":[19,0,13],"mode":"wall","min":3}],
+    "instructions":["Check the bore before feeding an unterminated cord through the sleeve."]
+  }
+}

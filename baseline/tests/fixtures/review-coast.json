@@ -1,0 +1,39 @@
+[
+  {
+    "parameters": {
+      "rise": 14
+    },
+    "silhouette": "Paired curves carry the front shoulders across the top.",
+    "proportion": "The low roof ridges nearly vanish in profile.",
+    "detail": "The warm roof separates the pillars clearly from the teal cabin.",
+    "critique": "Raise both sculpted ribs enough for the theme to read in side view.",
+    "pairs": [
+      {
+        "winner": 1,
+        "why": "The paired ovals continue the hood curves more gracefully than the cargo rails."
+      },
+      {
+        "winner": 1,
+        "why": "Two short crests use the roof width better than a central dome."
+      },
+      {
+        "winner": 2,
+        "why": "The low rails maintain a clear canopy line while the top hat adds distracting height."
+      }
+    ],
+    "compared": [
+      "Twin dunes",
+      "Expedition",
+      "Sea glass"
+    ]
+  },
+  {
+    "parameters": {
+      "rise": 10.4
+    },
+    "silhouette": "The ridges read in profile but step up sharply.",
+    "proportion": "The crown now dominates the slender window posts.",
+    "detail": "The twin top surfaces are clear in the plan view.",
+    "critique": "Lower both crests until their height echoes the front shoulders."
+  }
+]

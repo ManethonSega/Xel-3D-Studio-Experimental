@@ -1,0 +1,21 @@
+<div class="saveHead">
+  <div id="saveIcon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+  </div>
+  <div><small id="saveKind"></small><h2 id="saveTitle">Export</h2></div>
+</div>
+<div class="saveBody">
+  <b id="saveName"></b>
+  <div class="saveMeter"><span id="saveStage" role="status"></span><span id="saveSize"></span></div>
+  <progress id="saveBar" aria-label="Export progress"></progress>
+  <p id="saveDetail"></p>
+  <div id="saveLocation" hidden><label for="savePath">Saved to</label><textarea rows="2" id="savePath" readonly spellcheck="false"></textarea></div>
+  <div id="saveAlert" role="alert"></div>
+</div>
+<div class="saveActions">
+  <button id="saveClose">Cancel</button>
+  <button id="saveHost">Download via ChatGPT</button>
+  <button id="saveLocal" class="primary">Save As…</button>
+  <button id="saveRetry" class="primary">Retry</button>
+  <button id="saveFolder" class="primary">Open folder</button>
+</div>

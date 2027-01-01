@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mechanical design and printing"
+  short_description: "Build parts, test mechanisms and prepare print files"

@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://files.pythonhosted.org/packages/c5/94/9f693d17a5bd81b1fab84102f0ccb7ae7380aa5826f8489bac2b992b8948/mesh2cad-0.44.0-py3-none-any.whl",
+    "sha256": "2274323baa4de7037cba0972d968a06ea95ffbfd139f57362282a06ce1a896b1",
+    "size": 279028
+  },
+  {
+    "url": "https://files.pythonhosted.org/packages/8d/ac/36fd5c7b79058d7caae2c19679c152404cd398cfc6b671a73ffd4c348425/quiddity-0.7.7-cp311-abi3-win_amd64.whl",
+    "sha256": "32eccf80eaa62a517b06d71b4c3b2c47b94ea9c3040d23dfaf824ef82f26820d",
+    "size": 12081458
+  },
+  {
+    "url": "https://files.pythonhosted.org/packages/74/25/5282c8270bfcd620d3e73beb35b40ac4ab00f0a898d98ebeb41ef0989ec8/rtree-1.4.1-py3-none-win_amd64.whl",
+    "sha256": "efe125f416fd27150197ab8521158662943a40f87acab8028a1aac4ad667a489",
+    "size": 389358
+  },
+  {
+    "url": "https://files.pythonhosted.org/packages/4f/08/d04a8366644150f260ff231ee56d944cfdb14fd142590f122e857d5e915d/trimesh-5.2.6-py3-none-any.whl",
+    "sha256": "157a7a72b69928e3664e308635e9ab70cd494fa49d6dbaab8882b6d1e65a7ae4",
+    "size": 761788
+  }
+]

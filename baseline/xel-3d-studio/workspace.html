@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xel 3D Studio | Workspace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e38;background:#fff;font:14px/1.45 "Segoe UI",sans-serif}
+main{padding:16px;max-width:1160px;margin:auto}header,.row,.toolbar,.stats{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.stats{justify-content:space-between}header{margin-bottom:13px}
+.brand{font-weight:700;letter-spacing:-.4px;font-size:17px}
+.brand,#xelAbout .identity{display:flex;align-items:center;gap:10px}
+[data-xel-mark] svg{width:30px;height:30px;display:block}
+#workspaceSwitch [data-about]{color:#08665c;border-color:transparent}
+#xelAbout{border:1px solid #d6e5e1;border-radius:16px;width:min(540px,94vw);max-height:88dvh;overflow:auto;overscroll-behavior:contain;color:#142e38;background:#fff;padding:0;box-shadow:0 12px 50px #082c3030}
+#xelAbout::backdrop{background:#082c3066}
+#xelAbout .identity{position:sticky;top:0;padding:16px;background:white;border-bottom:1px solid #dae7e4}
+#xelAbout h2{font-size:18px;margin:0}
+#xelAbout small{display:block}
+#xelAbout button{margin-left:auto;color:#08665c}
+#xelAbout p,#xelAbout details{margin:16px 20px}
+#xelAbout summary{cursor:pointer;color:#08665c;font-weight:650;padding:10px 0}
+#xelAbout pre{font:12px/1.55 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;background:#f3f7f6;padding:12px;border-radius:9px}
+#xelAbout :focus-visible,[data-about]:focus-visible{outline:2px solid #08665c;outline-offset:2px}
+small,.hint{color:#536b74;font-size:12px}
+button,input{font:inherit;color:inherit;border:1px solid #c8d7dc;background:white;border-radius:8px;min-height:36px;padding:7px 12px}
+button{cursor:pointer;font-weight:600}button:hover:enabled{background:#e8f4f4}button.primary{background:#006b62;color:white;border-color:#006b62}
+button.primary:hover:enabled{background:#00504a}button:disabled{opacity:.52;cursor:default}
+.scene{border-radius:12px;position:relative;overflow:hidden;background:radial-gradient(#bbcdd3 .75px,transparent 1px) 0 0/19px 19px,#edf3f5}
+canvas{width:100%;height:clamp(215px,44vw,460px);display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}.scene .row{position:absolute;top:10px;right:10px;gap:4px}
+.scene button{font-size:12px;min-height:29px;padding:4px 9px}.hint{position:absolute;bottom:10px;left:13px;pointer-events:none}
+.stats{padding:13px 0 14px;border-bottom:1px solid #dfe7ea;gap:9px}
+strong{font-variant-numeric:tabular-nums;display:block;font-size:15px}
+#edit{margin:14px 0}label{font-weight:600}input{width:87px}progress{width:100%;height:6px;accent-color:#008b7d;display:block;margin:7px 0 13px}
+#progress{font-variant-numeric:tabular-nums}#message{font-size:13px;color:#22645d;min-height:19px;margin:9px 0 0;overflow-wrap:anywhere}
+#message.error{color:#a73519}.toolbar{margin-top:5px}
+@media(max-width:440px){main{padding:10px}button{padding:7px 9px}.stats strong{font-size:13px}header small{display:none}#edit label{width:100%}}
+select{font:inherit;background:white;color:inherit;padding:7px;border:1px solid #c8d7dc;border-radius:8px;max-width:100%;min-height:36px}
+#name{width:152px;min-width:110px;flex:1}
+#projectbar{margin-bottom:10px}#projectbar button{font-size:13px;padding:6px 9px}
+#library{background:#edf5f5;padding:12px;border-radius:10px;margin-bottom:12px}
+#library select{flex:1;min-width:150px;width:180px}
+#version{font-size:12px;color:#22645d}#settings{margin-top:12px}
+#settings label{font-size:12px;color:#536b74}
+#settings label select{display:block;color:#142e38;font-size:14px}
+#settings label{flex:1;min-width:119px}#settings select{width:100%}
+[hidden]{display:none!important}
+#summary{font-size:12px;color:#536b74;margin-top:8px}
+#historyNote{display:block;margin-top:7px}
+#engineSummary{margin-top:14px;color:#0b5b54;background:white}
+#engineList{padding:0;margin:12px 20px;list-style:none}
+#engineList li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #dfece8}
+#engineError{color:#8e3211;overflow-wrap:anywhere;white-space:pre-wrap}
+#landing{padding:10px 0 30px}
+#landing .intro{padding:clamp(16px,4vw,36px);background:radial-gradient(#bed9d5 0.8px,transparent 1px) right/18px 18px,linear-gradient(112deg,#eef8f7,#e2f1f0);border-radius:16px}
+#landing .intro small{color:#08665c;font-weight:700;letter-spacing:1.6px}
+#landing h1{font-size:clamp(25px,4vw,36px);letter-spacing:-1px;margin:6px 0 22px}
+#recentBar{justify-content:space-between;margin:24px 0 14px}
+#recentBar input{width:min(270px,100%);min-width:0}#projectPages{justify-content:center;margin:15px 0}#recentBar h2{margin:0;font-size:18px}
+#recentCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(246px,100%),1fr));gap:16px}
+#recentCards button{min-width:0;padding:0 0 12px;text-align:left;overflow:hidden;border-radius:12px;max-width:380px}
+#recentCards canvas{cursor:pointer;height:160px;background:#eff4f5;pointer-events:none;margin-bottom:12px}
+#recentCards strong,#recentCards small{padding:0 15px;display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
+#recentCards strong{overflow-wrap:anywhere;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}#recentCards small,#welcome{font-weight:400;color:#516973;margin-top:5px}
+#welcome{margin-top:20px}
+#ideaDialog button:not(.primary){background:#254346;color:#f1fffa;border-color:#548889}
+#ideaDialog button:hover:enabled{background:#08786f;color:white}
+#ideaDialog input::placeholder,#ideaDialog textarea::placeholder{color:#a1bbba;opacity:1}
+#ideaDialog summary{cursor:pointer;color:#79e0ca}
+</style>
+<style id="xelMenus">
+/* Pair the ink and paper even when the host uses a dark native popup. */
+select, select option, select optgroup {
+  color-scheme: only light;
+  color: #192e2d;
+  background-color: #fff;
+}
+select option:checked { color: white; background-color: #15665f; }
+select option:disabled { color: #556765; background-color: #f4f6f5; }
+/* Keep the browser's real select, with an in-page picker where supported. */
+@supports (appearance: base-select) and selector(select::picker(select)) {
+  .field select, .field select::picker(select) { appearance: base-select; }
+  .field select { align-items: center; border-radius: 0; }
+  .field select::picker(select) {
+    color: #192e2d;
+    background: white;
+    border: 1px solid #879c98;
+    border-radius: 7px;
+    box-shadow: 0 4px 16px #132f3026;
+    padding: 4px;
+    max-height: min(50dvh, 360px);
+    max-width: calc(100vw - 24px);
+    min-width: min(164px, calc(100vw - 24px));
+    overflow: auto;
+  }
+  .field select option {
+    font: 13px/1.4 var(--font);
+    padding: 6px 9px;
+    border-radius: 4px;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .field select option:enabled:not(:checked):is(:hover, :focus) { color: #142e38; background-color: #d7efea; }
+  .field select option:focus-visible { outline: 2px solid #15665f; outline-offset: -2px; }
+}
+@media (forced-colors: active) {
+  select, select option, select optgroup { color-scheme: light dark; color: CanvasText; background-color: Canvas; }
+  select option:checked, .field select option:enabled:is(:hover, :focus) { color: HighlightText; background-color: Highlight; }
+  select option:disabled { color: GrayText; background-color: Canvas; }
+}
+</style></head>
+<body><main id="root">
+<header><div class="brand"><span data-xel-mark></span><b data-xel-name></b></div><small>LOCAL &nbsp; / &nbsp; 0.40.0</small>
+<div class="row" id="workspaceSwitch"><button id="buildHistory" hidden>Build log</button><button data-about>About</button><button id="designMode">Design</button><button id="homeMode">Projects</button><button id="plateMode" title="Printer calibration and STEP test plates">Calibration</button></div></header>
+<section id="landing">
+<div class="intro"><small>LOCAL WORKSPACE</small><h1>Your projects</h1>
+<div class="row"><button id="startNew" class="primary">New design</button><button id="ideaStart">Explore a product</button><button id="importLocal">Import model</button><button id="allProjects">Open design</button><button id="lastPrinter">Printer &amp; material</button></div><button id="engineSummary" aria-haspopup="dialog">Checking local engines…</button></div>
+<div class="row" id="recentBar"><h2 id="projectCount" aria-live="polite">All projects</h2><input id="findProject" type="search" aria-label="Search local projects" placeholder="Search by name or ID"><select id="sortProjects" aria-label="Sort projects"><option value="recent">Most recent</option><option value="name">Name A to Z</option><option value="old">Least recent</option></select><button id="resumeLast" hidden>Continue last design</button></div>
+<div id="recentCards"></div><div class="row" id="projectPages" hidden><button id="prevProjects">Previous</button><span id="projectPage" aria-live="polite"></span><button id="nextProjects">Next</button></div><p role="status" id="welcome">Connecting to Xel…</p>
+</section>
+<!--designer--><div id="plates" hidden>
+<div class="row" id="projectbar">
+<input aria-label="Project name" maxlength="72" id="name" value="Calibration plate">
+<span id="version">Unsaved</span>
+<button id="commit" class="primary" disabled>Save revision</button>
+<button id="libraryBtn" disabled>Open</button><button id="new" disabled>New</button>
+</div>
+<section id="library" hidden>
+<div class="row">
+<select aria-label="Local project" id="projects"></select>
+<select aria-label="Saved revision" id="revisions"></select>
+<button id="open" disabled>Open revision</button>
+</div><small id="historyNote"></small></section>
+<div class="scene">
+<canvas id="model" tabindex="0" aria-label="Plate model. Drag or use arrow keys to rotate."></canvas>
+<div class="row"><button id="iso">Isometric</button><button id="topView">Top</button></div>
+<span class="hint">Drag to orbit · Dimensions in mm</span></div>
+<div class="stats">
+<div><small>Plate</small><strong>80 × 50 × 6</strong></div>
+<div><small>Through-hole</small><strong id="bore">…</strong></div>
+<div><small>Volume</small><strong id="volume">…</strong></div></div>
+<div class="row" id="settings">
+<label>Layout<select id="layout"><option value="single">One hole</option><option value="pair">Two holes</option></select></label>
+<label id="loadLabel" hidden>Load surface<select id="load"><option value="">Choose a hole</option><option value="left">Left · X −20</option><option value="right">Right · X +20</option></select></label>
+<label>Material<select id="material"><option>Unspecified</option><option>PLA</option><option>PETG</option><option>ABS</option><option>ASA</option><option>TPU</option></select></label>
+</div>
+<div class="row" id="edit"><label for="dia">Hole diameter</label>
+<input id="dia" type="number" step="0.001" min="2" max="40" value="8" required><small>mm</small>
+<button class="primary" id="build" type="button" disabled>Rebuild</button></div>
+<div id="progress" role="status">Connecting to Xel…</div>
+<progress id="bar" max="100" value="0"></progress>
+<div class="toolbar">
+<button id="pause" disabled>Pause</button><button id="cancel" disabled>Cancel</button>
+<select aria-label="STEP geometry" id="piece" hidden><option value="part">Full plate</option><option value="left">Left section</option><option value="right">Right section</option></select>
+<button id="save" class="primary" disabled>Export STEP</button>
+<button id="read" disabled>Reopen STEP</button>
+<input id="file" type="file" accept=".step,.stp" hidden></div>
+<div id="summary"></div><div id="message" aria-live="polite"></div></div></main>
+<dialog id="xelAbout" aria-labelledby="xelTitle">
+  <div class="identity"><span data-xel-mark></span><div><h2 id="xelTitle"></h2><small></small></div><button>Close</button></div>
+  <p>Design parts, check mechanical fit and prepare print plates locally on this PC.</p>
+  <p><b>Local engine check</b></p>
+  <ul id="engineList" aria-live="polite"></ul>
+  <p id="engineError" role="alert" hidden></p>
+  <p><button id="engineRetry" disabled>Check again</button></p>
+  <p>Missing or damaged packages download automatically. The first setup needs internet access. You can continue browsing projects while it runs.</p>
+  <p>Studio and Replay adapt the Open3DBuilds interface. Copyright 2026 The Open3DBuilds contributors. Licensed under Apache 2.0.</p>
+  <details><summary>Open-source licenses</summary><pre></pre></details>
+</dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const canvas=$('model'),ctx=canvas.getContext('2d');
+let az=-.53,el=.82,drag=null,diameter=8,paired=false,region="center";
+// Orthographic projection of the same analytic plate and circular bore used in STEP.
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,scale=Math.min(w/107,h/92);
+ if(!w||!h)return;
+ const dpi=window.devicePixelRatio||1;
+ canvas.width=w*dpi;canvas.height=h*dpi;
+ ctx.setTransform(scale*dpi,0,0,scale*dpi,w*dpi/2,(h*.515)*dpi);
+ const co=Math.cos(az),si=Math.sin(az),u=Math.sin(el),v=Math.cos(el);
+ const p=([x,y],z)=>[x*co-y*si,-(x*si+y*co)*u-z*v];
+ const corners=[[-40,-25],[40,-25],[40,25],[-40,25]];
+ const circles=(paired?[-20,20]:[0]).map(cx=>Array.from({length:128},(_,i)=>[cx+Math.cos(i*Math.PI/64)*diameter/2,Math.sin(i*Math.PI/64)*diameter/2]));
+ function path(pts){ctx.moveTo(...pts[0]);for(const pt of pts.slice(1))ctx.lineTo(...pt);ctx.closePath()}
+ function sides(pts,inside){
+  for(let i=0;i<pts.length;i++){
+   const a=pts[i],b=pts[(i+1)%pts.length],dx=p(b,0)[0]-p(a,0)[0];
+   if(inside?dx>=0:dx<=0)continue;
+   ctx.beginPath();path([p(a,-3),p(b,-3),p(b,3),p(a,3)]);
+   ctx.fillStyle=inside?'#163e49':(i%2?'#216779':'#227e87');
+   ctx.fill();ctx.lineWidth=.2;ctx.strokeStyle=ctx.fillStyle;ctx.stroke()
+  }
+ }
+ sides(corners,false);
+ for(const circle of circles){ctx.save();ctx.beginPath();path(circle.map(a=>p(a,3)));ctx.clip();sides(circle,true);ctx.restore()}
+ ctx.beginPath();path(corners.map(a=>p(a,3)));for(const circle of circles)path(circle.map(a=>p(a,3)));
+ const gradient=ctx.createLinearGradient(-35,-29,26,32);
+ gradient.addColorStop(0,'#83e3d2');gradient.addColorStop(1,'#30aeaa');
+ ctx.fillStyle=gradient;ctx.fill('evenodd');ctx.strokeStyle='#146671';ctx.lineWidth=.28;ctx.stroke();
+ if(paired){
+  ctx.beginPath();ctx.moveTo(...p([0,-25],3));ctx.lineTo(...p([0,25],3));
+  ctx.strokeStyle='#23616b';ctx.setLineDash([1.3,1.3]);ctx.stroke();ctx.setLineDash([]);
+  ctx.beginPath();path(circles[region==='left'?0:1].map(a=>p(a,3)));
+  ctx.strokeStyle='#a44107';ctx.lineWidth=.9;ctx.stroke()
+ }
+}
+function orbit(x,y){az+=x;el=Math.max(.12,Math.min(Math.PI/2,el-y));draw()}
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(drag){orbit((e.clientX-drag[0])*.012,(drag[1]-e.clientY)*.012);drag=[e.clientX,e.clientY]}};
+canvas.onpointerup=canvas.onpointercancel=()=>{drag=null};
+canvas.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();orbit(({ArrowLeft:-.12,ArrowRight:.12})[e.key]||0,({ArrowUp:.12,ArrowDown:-.12})[e.key]||0)}};
+$('topView').onclick=()=>{az=0;el=Math.PI/2;draw()};
+$('iso').onclick=()=>{az=-.53;el=.82;draw()};
+new ResizeObserver(draw).observe(canvas);
+const pending=new Map();let seq=0,job=null,timer,caps={},busy=false,ready=false;
+function send(method,params={}){parent.postMessage({jsonrpc:'2.0',method,params},'*')}
+function rpc(method,params={}){
+ return new Promise((ok,no)=>{
+  const id=++seq,timeout=setTimeout(()=>{pending.delete(id);no(Error('No response from the Xel host.'))},60000);
+  pending.set(id,m=>{clearTimeout(timeout);if(m.error||m.result?.isError)no(Error(m.error?.message||m.result?.content?.[0]?.text||'Request declined'));else ok(m.result)});
+  parent.postMessage({jsonrpc:'2.0',id,method,params},'*')
+ })
+}
+const call=(name,args)=>rpc('tools/call',{name,arguments:args});
+function message(text,error=false){$('message').textContent=text;$('message').className=error?'error':''}
+function options(){
+ const pair=$('layout').value==='pair';
+ $('loadLabel').hidden=!pair;
+ $('dia').max=pair?32:40;
+ return {diameter:$('dia').valueAsNumber,layout:$('layout').value,load:pair?$('load').value:'center',material:$('material').value}
+}
+function changed(){return job&&Object.entries(options()).some(([k,v])=>job[k]!==v)}
+function controls(){
+ const done=job?.state==='complete',active=job&&['running','paused'].includes(job.state);
+ $('pause').disabled=$('cancel').disabled=busy||!active;
+ $('pause').textContent=job?.state==='paused'?'Resume':'Pause';
+ $('build').disabled=busy||!ready||!!active;
+ $('save').disabled=busy||!done;
+ const dirty=changed();
+ $('read').disabled=busy||!done||dirty;
+ $('save').disabled ||= !!dirty;
+ $('commit').disabled=busy||!done||dirty||!$('name').value.trim();
+ $('commit').textContent=job?.source&&job.source<job.parent?'Restore as new':'Save revision';
+ for(const key of ['new','libraryBtn','layout','load','material','dia','name','piece'])$(key).disabled=busy||!ready||!!active;
+ $('open').disabled=busy||!$('revisions').value||!!active;
+ $('projects').disabled=$('revisions').disabled=busy||!!active;
+ $('version').textContent=job?.source?'R'+job.source+(dirty||!job.manifest?' · Draft':''):'Unsaved';
+ $('piece').hidden=!paired;
+
+}
+function update(info){
+ if(!info?.id)throw Error('No plate returned by the host.');
+ const fresh=job?.id!==info.id;
+ job=info;diameter=info.diameter;paired=info.layout==='pair';region=info.load;
+ if(fresh){
+  $('dia').value=diameter;$('layout').value=info.layout;
+  $('load').value=paired?region:'';$('material').value=info.material;$('piece').value='part';
+  $('name').value=info.title||'Calibration plate';
+  options()
+ }
+ draw();
+ $('summary').textContent=paired?'Orange ring: '+region+' load surface · Dashed seam · Two 40 × 50 × 6 mm sections on separate plates':'One section · One build plate';
+ $('bore').textContent=(paired?'2 × ':'')+'Ø '+diameter;
+ $('volume').textContent=info.readback?info.readback.volume.toFixed(2)+' mm³':'Pending';
+ $('progress').textContent=info.state==='cancelled'?'Build cancelled':(info.state==='paused'?'Paused · ':'')+info.stage+' · '+info.percent+'%';
+ $('bar').value=info.percent;
+ if(info.state==='complete'){
+  let text=info.reopened?'Reopened · 1 solid · Ø '+info.reopened.hole+' mm · File matches this build.':'STEP ready · 1 solid · Ø '+info.readback.hole+' mm';
+  if(paired)text+=' · Two holes · '+region+' load surface';
+  if(info.recovered)text+=' · Recovered last intact revision';
+  message(text);
+  if(caps.updateModelContext)rpc('ui/update-model-context',{content:[{type:'text',text}]}).catch(()=>{});
+ }
+ controls()
+}
+async function run(fn){
+ if(busy)return;busy=true;clearTimeout(timer);controls();message('');
+ let ok=false;
+ try{await fn();ok=true}catch(e){message(e.message,true)}
+ finally{busy=false;controls();if(ok&&job?.state==='running')timer=setTimeout(()=>action('advance'),450)}
+}
+const action=action=>run(async()=>update((await call('plate_job',{job_id:job.id,action})).structuredContent));
+$('pause').onclick=()=>action(job.state==='paused'?'resume':'pause');
+$('cancel').onclick=()=>action('cancel');
+// The host can allow scripts while blocking form submissions.
+$('dia').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('build').click()}};
+for(const key of ['dia','load','layout','material','name'])$(key).oninput=()=>{
+ controls();if(key!=='name')message(changed()?'Rebuild to apply these changes.':'')
+}
+$('build').onclick=()=>{
+ if(!$('dia').reportValidity())return;
+ const data=options(),title=$('name').value;
+ if(!data.load){message('Choose the left or right hole for the load.',true);return}
+ if(job)data.previous=job.id;
+ run(async()=>{update((await call('show_plate',data)).structuredContent);$('name').value=title})
+};
+function showOptions(el,items){el.replaceChildren(...items.map(([label,value])=>new Option(label,value)))}
+async function revisions(){
+ const project=$('projects').value;
+ showOptions($('revisions'),[]);
+ if(!project){$('historyNote').textContent='No saved projects on this PC.';return}
+ const history=(await call('project_list',{project})).structuredContent;
+ showOptions($('revisions'),history.items.map(x=>['R'+x.revision+' · Ø '+x.design.diameter+' · '+x.design.material,x.revision]));
+ $('historyNote').textContent=history.skipped?'Skipped damaged revisions. Open an intact revision to recover it.':'Open an older revision and choose Restore as new to keep all later versions.'
+}
+$('libraryBtn').onclick=()=>{
+ if(!$('library').hidden){$('library').hidden=true;return}
+ run(async()=>{
+  const listing=(await call('project_list',{})).structuredContent;
+  showOptions($('projects'),listing.items.map(x=>[x.title+' · '+x.project.slice(0,6),x.project]));
+  if(listing.items.some(x=>x.project===job?.project))$('projects').value=job.project;
+  $('library').hidden=false;await revisions();
+  if(!listing.items.length&&listing.skipped)$('historyNote').textContent='No intact revisions found. The original files have been kept.'
+ })
+};
+$('projects').onchange=()=>run(revisions);
+$('open').onclick=()=>run(async()=>{
+ const data={project:$('projects').value,revision:Number($('revisions').value)};
+ update((await call('open_revision',data)).structuredContent);$('library').hidden=true
+});
+$('new').onclick=()=>run(async()=>{
+ update((await call('show_plate',{diameter:8})).structuredContent);$('library').hidden=true
+});
+$('commit').onclick=()=>run(async()=>{
+ const s=(await call('save_revision',{job_id:job.id,title:$('name').value.trim()})).structuredContent;
+ Object.assign(job,{source:s.revision,parent:s.revision,base:s.revision,manifest:s.manifest,title:s.title,recovered:false});
+ $('name').value=s.title;$('library').hidden=true;message('Saved revision '+s.revision+' on this PC.')
+});
+$('save').onclick=()=>run(async()=>{
+ const f=(await call('plate_file',{job_id:job.id,piece:$('piece').value}))._meta;
+ const saved=await window.exportCalibration(f,$('name').value,job.source,$('piece').value);
+ message(!window.xelStandalone&&saved.startsWith('STEP download accepted')?($('piece').value==='part'?'Download accepted by ChatGPT · location unconfirmed':'Section download accepted by ChatGPT · location unconfirmed'):saved);
+});
+$('read').onclick=()=>$('file').click();
+$('file').onchange=()=>run(async()=>{
+ const f=$('file').files[0];$('file').value='';if(!f)return;
+ if(f.size>49152)throw Error('Choose the unchanged STEP file from this build.');
+ const data=new Uint8Array(await f.arrayBuffer());
+ const blob=btoa(String.fromCharCode(...data));
+ update((await call('reopen_plate',{job_id:job.id,blob})).structuredContent);
+});
+function insets(c){const s=c?.safeAreaInsets;if(s)$('root').style.padding=[s.top,s.right,s.bottom,s.left].map(x=>(12+(Number(x)||0))+'px').join(' ')}
+window.addEventListener('message',e=>{
+ if(e.source!==parent||e.data?.jsonrpc!=='2.0')return;
+ const m=e.data;
+ if(m.id!==undefined&&pending.has(m.id)&&!m.method){pending.get(m.id)(m);pending.delete(m.id);return}
+ if(m.method==='ui/notifications/tool-result'&&m.params?.structuredContent){
+  const info=m.params.structuredContent;
+  window.xelStarted=true;
+  window.startXel?.(info);
+  if(info.run)return;
+  if(info.workspaceStart){window.launchXel(info.resume);return}
+  if(info.kind && info.project && info.revision){window.openDesign(info);return}
+  if(!info.id)return;
+  window.showCalibration();
+  $('dia').value=info.diameter;
+  run(async()=>update((await call('plate_job',{job_id:info.id,action:'status'})).structuredContent))
+ }
+ if(m.method==='ui/notifications/host-context-changed')insets(m.params);
+ if(m.method==='ui/resource-teardown'){clearTimeout(timer);window.stopXel?.();parent.postMessage({jsonrpc:'2.0',id:m.id,result:{}},'*')}
+});
+rpc('ui/initialize',{protocolVersion:'2026-01-26',appInfo:{name:'xel-3d-studio',version:'0.40.0'},appCapabilities:{availableDisplayModes:['inline','fullscreen']}})
+.then(r=>{
+ caps=r.hostCapabilities||{};insets(r.hostContext);ready=true;
+ const desktop=r.hostInfo?.version?.match(/^(\d+)\.(\d+)\.(\d+)/);
+ if(desktop && /desktop|codex/i.test(r.hostInfo.name) && desktop.slice(1).map(x=>x.padStart(6,'0')).join('')<'000026000928020710'){
+  $('root').insertAdjacentHTML('afterbegin','<p class="error">Update ChatGPT Desktop to enable the latest panel controls.</p>');
+ }
+ send('ui/notifications/initialized');controls();
+ setTimeout(()=>{if(!window.xelStarted){window.startXel?.();window.launchXel(true)}},750);
+ new ResizeObserver(()=>send('ui/notifications/size-changed',{height:Math.ceil(document.body.getBoundingClientRect().height)})).observe(document.body)
+}).catch(e=>{$('welcome').textContent=e.message;message(e.message,true)});
+</script></body></html>

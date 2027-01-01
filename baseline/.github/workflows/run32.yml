@@ -1,0 +1,87 @@
+name: Run 33 native desktop and standalone browser
+on:
+  push:
+    paths: ["native/**", "editor/**", "xel-3d-studio/**", "packaging/**", "tests/browser32.py", "tests/mcp32.py", "tests/desktop33.py", "tests/workflow.py", "tests/loader.py", "tests/assembly_check.py", "tests/atelier_check.py", "tests/view.py", ".github/workflows/run32.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      PYTHONIOENCODING: utf-8
+      XEL_TEST_CHROMIUM: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - run: python native/build.py
+      - run: python tests/workflow.py
+      - run: python packaging/package.py
+      - run: python -m pip install playwright lib3mf==2.5.0 mcp==1.29.0
+      - if: runner.os == 'Windows'
+        run: Expand-Archive -Path build/Xel-Windows-x64.zip -DestinationPath build/dist
+      - if: runner.os == 'Linux'
+        run: mkdir build/dist && tar xzf build/Xel-Linux-x64.tar.gz -C build/dist
+      - name: Discover all desktop tools and workspace in the native plugin loader
+        timeout-minutes: 4
+        shell: pwsh
+        run: |
+          $platform = if ($IsWindows) { 'win32' } else { 'linux' }
+          $exe = if ($IsWindows) { 'codex.exe' } else { 'codex' }
+          npm install --prefix build/cli --no-audit --no-fund --ignore-scripts "@openai/codex@0.180.0-$platform-x64"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $cli = Get-ChildItem build/cli -Recurse -File -Filter $exe | Where-Object { $_.FullName -match 'vendor' } | Select-Object -First 1
+          if (!$cli) { throw 'Missing Codex test executable' }
+          if ($IsLinux) { chmod +x $cli.FullName }
+          python tests/loader.py $cli.FullName
+      - run: python tests/mcp32.py
+        if: ${{ !cancelled() }}
+      - name: Local browser, STEP round trip and private MCP
+        if: ${{ !cancelled() }}
+        env:
+          XEL_AUTO_INSTALL: '0'
+        run: python -u tests/browser32.py
+      - if: ${{ !cancelled() && runner.os == 'Linux' }}
+        name: Install desktop libraries and verify Linux Save As
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libglu1-mesa libgtk-3-0t64 libgl1 libxrender1 libxkbcommon0 libwebkit2gtk-4.1-0 xvfb xdotool python3-tk
+          xvfb-run -a python -u tests/desktop33.py
+      - if: ${{ !cancelled() && runner.os == 'Windows' }}
+        name: Verify Windows Save As
+        run: python -u tests/desktop33.py
+      - name: Provision a fresh desktop profile and repair a missing library
+        if: ${{ !cancelled() }}
+        run: python -u tests/desktop33.py --engines
+      - name: Check all engines and correct two parts through HTTP
+        if: ${{ !cancelled() }}
+        env:
+          XEL_VERIFY_ENGINES: '1'
+        run: python -u tests/browser32.py
+      # Windows already runs these acceptance tests in run0.yml.
+      - name: Verify Linux STEP assemblies, motion, correction and recovery
+        if: runner.os == 'Linux'
+        run: python -u tests/assembly_check.py
+      - name: Render Coast on Linux and verify the manufacturing archive
+        if: runner.os == 'Linux'
+        run: python -u tests/view.py --atelier Coast
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Xel-browser-${{ runner.os }}-x64
+          path: |
+            build/Xel-*-x64.*
+            build/xel-3d-studio.zip
+            build/Browser-*.png
+            build/Atelier-Coast.png
+          if-no-files-found: error

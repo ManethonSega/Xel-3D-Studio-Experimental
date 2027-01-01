@@ -1,0 +1,39 @@
+[
+  {
+    "parameters": {
+      "height": 111
+    },
+    "silhouette": "Six leaves draw a clear enclosing curve with light between them.",
+    "proportion": "The long pointed leaves overpower the low base.",
+    "detail": "The copper cuff gives the leaf roots a clean boundary.",
+    "critique": "Lower the crown to bring the widest opening closer to the puck.",
+    "pairs": [
+      {
+        "winner": 2,
+        "why": "The arched gaps frame the light better than the vertical slots."
+      },
+      {
+        "winner": 3,
+        "why": "The open fan has a clearer upward gesture than the cylinder."
+      },
+      {
+        "winner": 2,
+        "why": "The return curve at the tips makes a more deliberate endpoint than the cut bars."
+      }
+    ],
+    "compared": [
+      "Beacon",
+      "Bloom",
+      "Orbit"
+    ]
+  },
+  {
+    "parameters": {
+      "height": 127
+    },
+    "silhouette": "The arch reads as a tighter bud.",
+    "proportion": "The low crown makes the rounded middle look heavy.",
+    "detail": "The opening at the upper edge now looks abrupt.",
+    "critique": "Recover a little height while retaining the broader luminous center."
+  }
+]

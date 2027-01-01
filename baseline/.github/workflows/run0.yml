@@ -1,0 +1,675 @@
+name: Windows plugin and project recovery
+on:
+  push:
+    paths-ignore: ["docs/Run35*", "tests/run35*", ".github/workflows/run35.yml", "docs/Run34*", "tests/run34*", ".github/workflows/run34.yml", "docs/Run31*", "tests/new31*", ".github/workflows/transfer31.yml", "tests/guard30.py", "tests/sections30.py", ".github/workflows/guards.yml", "docs/Run30*", ".github/workflows/intent.yml", "tests/fresh30.py", "tests/intent_check.py", "README.md", "CHANGELOG.md", "docs/screenshots/**", "tests/blind29.py", ".github/workflows/unseen.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 75
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Test the packaged server over Windows stdio
+        run: python tests/workflow.py
+      - name: Provision both engines and test closed-loop STEP inspection and correction
+        run: python -u tests/cad_check.py
+      - name: Verify two-hole exchange, restart, recovery and stale edits
+        run: python tests/projects.py
+      - name: Verify the packaged plugin through Codex discovery
+        timeout-minutes: 3
+        run: |
+          npm install --prefix build/cli --no-audit --no-fund --ignore-scripts @openai/codex@0.180.0-win32-x64
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $cli = Get-ChildItem build/cli -Recurse -Filter codex.exe | Select-Object -First 1
+          if (!$cli) { throw 'Missing Codex test executable' }
+          python tests/loader.py $cli.FullName
+      - name: Validate interactive workflow in a simulated host
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          python tests/view.py
+      - name: Verify one workspace, cross-process delivery and project restoration in Edge
+        run: python -u tests/view.py --workspace
+      - name: Live builds, progressive meshes, controls and one persistent workspace in Edge
+        run: python -u tests/view.py --live
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Xel-live-Windows-Edge
+          path: |
+            build/Live-*.png
+            build/Workspace-gallery.png
+            build/Workspace-engines.png
+          if-no-files-found: error
+      - name: Check Xel branding, responsive navigation and offline attribution
+        run: python -u tests/view.py --branding
+      - name: Mandatory Xel vise acceptance, motion and manufacturing exports
+        run: python -u tests/view.py --assembly
+      - name: Reinforce vise and toy car in Xel, check motion, maps and manufacturing files
+        run: python -u tests/view.py --structure
+      - name: Beam, column, paired panels, load scaling and study recovery
+        run: python -u tests/structural_check.py
+      - name: Optimize a failing bracket, compare budgets and verify revision recovery
+        run: python -u tests/improve_check.py
+      - name: Mechanical correction, rejected assemblies, generic mates and recovery
+        run: python -u tests/assembly_check.py
+      - name: Rebuild a checked part and verify exact STEP export in Edge
+        run: python -u tests/view.py --cad
+      - name: Exercise Xel Studio and Replay, pinned notes and CAD sketches
+        run: python -u tests/view.py --studio
+      - name: Test full-size editing, revision parity and six geometry imports in Edge
+        run: python tests/view.py --design
+      - name: Verify printer space and material changes
+        run: python tests/view.py --printer
+      - name: Repair a seam, retain printed observations, test cuts and section STL exports
+        run: python tests/view.py --sections
+      - name: Check interface, save behavior, keyboard and narrow views
+        run: python tests/view.py --interface
+      - name: Verify multi-plate manifests, 3MF and pause recovery
+        run: python tests/view.py --jobs
+      - name: Verify mixed parts, earlier reprints and placement constraints
+        run: python tests/view.py --cases
+      - name: Inspect STEP solids independently with Open CASCADE
+        if: ${{ !cancelled() && hashFiles('build/pair-8-part.step') != '' }}
+        run: |
+          python -m pip install cadquery==2.7.0
+          python tests/geometry.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Xel-3D-Studio-0.40.0
+          path: build/xel-3d-studio.zip
+
+  print-trials:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build Xel for independent DfAM trials
+        run: python native/build.py
+      - name: Exercise packaged DfAM, captive car, vise, CAD split and actual PrusaSlicer output
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          python tests/workflow.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --dfam
+      - name: Verify default round bores and unmodified mechanisms with supports
+        run: python -u tests/preservation.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Xel-DfAM-evidence
+          path: |
+            build/DfAM-*.png
+            build/DfAM-*.zip
+            build/Printable-details.step
+          if-no-files-found: error
+
+  mechanism-trials:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build Xel for gear and iris tests
+        run: python native/build.py
+      - name: Test two transmissions and two ring-operated apertures through the packaged Xel interface
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          python tests/workflow.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --drives
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Xel-Motion-evidence
+          path: |
+            build/Motion-*.png
+            build/Motion-*.zip
+          if-no-files-found: error
+
+  export-tests:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Check file integrity, failure handling and replacement safety
+        run: |
+          $env:GO111MODULE = "off"
+          go test -v ./native
+      - name: Drive native Save As and Xel in Windows Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --exports
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-exports-Windows
+          path: build/Export-*.png
+          if-no-files-found: warn
+
+  connector-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Verify six connector assemblies with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --joints
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-connectors-Windows
+          path: |
+            build/Joint-*.png
+            build/Joint-*.zip
+          if-no-files-found: warn
+
+  coupled-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Verify Coast 130 coupled motion with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tests/motion_test.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --coupled
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-coupled-Windows
+          path: |
+            build/Coupled-*.png
+            build/Coast-130.zip
+          if-no-files-found: warn
+
+  synthesis-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Synthesize and test Coast 130 Ackermann steering with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tests/synthesis_test.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --synthesis
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-synthesis-Windows
+          path: |
+            build/Synthesis-*.png
+            build/Ackermann.zip
+          if-no-files-found: warn
+
+  architecture-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Invent two layouts and jointly optimize Coast 130 with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tests/invention_test.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --invent
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-architecture-Windows
+          path: |
+            build/Invent-*.png
+            build/Invent-*.zip
+          if-no-files-found: warn
+
+  spatial-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Synthesize spatial transmissions and check inclined outputs with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tests/spatial_test.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --spatial
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-spatial-Windows
+          path: |
+            build/Spatial-*.png
+            build/Spatial-*.zip
+          if-no-files-found: warn
+
+  cam-tests:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Synthesize bevel meshes, cam tracks and linkages and check inclined outputs with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python tests/cam_test.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --cam
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-cam-Windows
+          path: |
+            build/Cam-*.png
+            build/Cam-*.zip
+          if-no-files-found: warn
+
+  art-tests:
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Build and revise three product studies with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --art
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-art-Windows
+          path: |
+            build/Art-*.png
+            build/Art-*.zip
+          if-no-files-found: warn
+
+  creative-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Review and refine ${{ matrix.product }} twice with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --creative ${{ matrix.product }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-creative-${{ matrix.product }}
+          path: |
+            build/Review-*.png
+            build/Review-*.zip
+          if-no-files-found: error
+
+  reference-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Reconstruct, check and export ${{ matrix.product }} with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --reference ${{ matrix.product }}
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if ("${{ matrix.product }}" -eq "Driver") { python -u tests/reference_gate.py }
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-reference-${{ matrix.product }}
+          path: |
+            build/Match-*.png
+            build/Match-*.zip
+          if-no-files-found: error
+
+  atelier-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock, Vise, Winch]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Shape, inspect and render ${{ matrix.product }} with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --atelier ${{ matrix.product }}
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-atelier-${{ matrix.product }}
+          path: |
+            build/Atelier-*.png
+            build/Atelier-*.zip
+          if-no-files-found: error
+
+  outside-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock, Vise, Winch]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Study the envelope, fit and verify ${{ matrix.product }} with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --outside ${{ matrix.product }}
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-outside-${{ matrix.product }}
+          path: |
+            build/Outside-*.png
+            build/Outside-*.zip
+          if-no-files-found: error
+
+  direction-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock, Vise, Winch, Guide]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Compare constructions and visually verify ${{ matrix.product }} with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --direction ${{ matrix.product }}
+      - name: Verify dimensioned equations, landmarks and correction
+        if: matrix.product == 'Guide'
+        run: python -u tests/param_check.py
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-direction-${{ matrix.product }}
+          path: |
+            build/Direction-*.png
+            build/Direction-*.zip
+          if-no-files-found: error
+
+  fidelity-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [Coast, Iris, Lamp, Driver, Clock, Sharpener, Stand, Flower]
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Test assembled geometry and review tools for ${{ matrix.product }} with packaged Xel and Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/view.py --fidelity ${{ matrix.product }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-fidelity-${{ matrix.product }}
+          path: |
+            build/Fidelity-*.png
+            build/Fidelity-*.zip
+          if-no-files-found: error
+
+  gallery-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        product: [f1-engine, wright-j5, lighthouse-lens, armillary-sphere, ship-screw, folding-fan, camera-iris, pleated-shade, pendant-lamp]
+    runs-on: windows-latest
+    timeout-minutes: 65
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Recompute published model, recover sections, compare surfaces and vary a dimension
+        run: python -u tests/gallery_check.py ${{ matrix.product }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: Xel-gallery-${{ matrix.product }}
+          path: build/Gallery-${{ matrix.product }}/
+          if-no-files-found: warn
+
+  recognition:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Recover an editable STEP from an anonymous STL and verify its bore in Edge
+        run: |
+          python -m pip install playwright lib3mf==2.5.0
+          python -u tests/view.py --recognition
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: Xel-Recognition
+          path: build/Recognition*

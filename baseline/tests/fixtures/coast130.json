@@ -1,0 +1,587 @@
+{
+  "sources": {
+    "Body": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Body",
+      "program": "front = cq.Workplane(\"XY\").box(81,108,4).edges(\"|Z\").fillet(10).edges(\">Z\").fillet(1.7).translate((61.5,0,52.6))\nhood = cq.Workplane(\"XY\").box(80,54,12).edges(\"|Z\").fillet(5).translate((61,0,46.6))\ntail = cq.Workplane(\"XY\").box(68,108,4).edges(\"|Z\").fillet(10).edges(\">Z\").fillet(1.7).translate((-68,0,52.6))\ntrunk = cq.Workplane(\"XY\").box(38,48,12.5).edges(\"|Z\").fillet(5).translate((-82,0,46.85))\nrearEdge = cq.Workplane(\"XY\").box(8,83,12).edges(\"|Z\").fillet(2).translate((-97,0,46.6))\nrearWall = cq.Workplane(\"XY\").box(6,87,39).edges(\"|Z\").fillet(1.4).translate((-37,0,33))\ndash = cq.Workplane(\"XY\").box(4,86,39).edges(\"|Z\").fillet(1).translate((23,0,33))\nfloor = cq.Workplane(\"XY\").box(61,62,5).translate((-6,0,15.5))\nstops = cq.Workplane(\"XY\").pushPoints([(-32,37),(-32,-37)]).box(9,8,19).edges(\"|Z\").fillet(1).translate((0,0,28))\ncaps = cq.Workplane(\"XY\").pushPoints([(19,41),(19,-41)]).box(22,12.5,3.8).edges(\"|Z\").fillet(5.5).translate((0,0,52.7))\ncapHole = cq.Workplane(\"XY\").pushPoints([(14,41),(14,-41)]).circle(3.55).extrude(8).translate((0,0,46))\nlimit = cq.Workplane(\"XY\").pushPoints([(24,48),(24,-48)]).box(5,8,9).edges(\"|Z\").fillet(1.2).translate((0,0,49))\nseat = cq.Workplane(\"XY\").pushPoints([(-7,15),(-7,-15)]).box(26,26,10).edges(\"|Z\").fillet(4).edges(\">Z\").fillet(2.4).translate((0,0,22))\nbacks = cq.Workplane(\"XY\").pushPoints([(-19,15),(-19,-15)]).box(7,25,24).edges(\"|X\").fillet(4).edges(\">Z\").fillet(1.4).translate((0,0,34))\npads = cq.Workplane(\"XY\").pushPoints([(-19,15),(-19,-15)]).box(6,15,10).edges(\"|X\").fillet(3).translate((0,0,48))\nframe = floor.union(dash).union(rearWall).union(front).union(hood).union(tail).union(trunk).union(rearEdge)\nbody = frame.union(stops).union(caps).cut(capHole).union(limit).union(seat).union(backs).union(pads)\nbearings = cq.Workplane(\"XY\").pushPoints([(65,16),(65,-16)]).circle(3.82).extrude(6).translate((0,0,39))\nslot = cq.Workplane(\"XY\").box(13,2*stroke+10,25).edges(\"|Z\").fillet(1).translate((83,0,49))\nboss = cq.Workplane(\"XY\").pushPoints([(28,34),(28,-34),(-46,34),(-46,-34)]).circle(5.7).extrude(6).translate((0,0,46.6))\nsockets = cq.Workplane(\"XY\").pushPoints([(28,34),(28,-34),(-46,34),(-46,-34)]).circle(3.35).extrude(9).translate((0,0,47.6))\nvents = cq.Workplane(\"XY\").pushPoints([(54,0),(59,0),(64,0),(69,0)]).slot2D(27,2.4,90).extrude(4).translate((0,0,52.9))\ntreads = cq.Workplane(\"XY\").pushPoints([(-70,31),(-70,-31)]).slot2D(31,4).extrude(3).translate((0,0,53.1))\ncheek = cq.Workplane(\"XY\").box(62,2.8,33).edges(\"|Y\").fillet(3).translate((-66,44,36.5))\narch = cq.Workplane(\"XZ\").moveTo(-65,24).circle(26.5).extrude(100,both=True)\nliner = cheek.cut(arch)\nflank = liner.union(liner.mirror(\"XZ\"))\ncrease = cq.Workplane(\"XY\").pushPoints([(69,29),(69,-29)]).slot2D(59,2).extrude(3).translate((0,0,53))\nbevel = cq.Workplane(\"XY\").polyline([(104,27),(104,60),(76,60)]).close().extrude(12).translate((0,0,47))\ncorners = bevel.union(bevel.mirror(\"XZ\"))\nscoops = cq.Workplane(\"XY\").pushPoints([(75,40),(75,-40)]).slot2D(29,9).extrude(3).translate((0,0,53.35))\nridges = cq.Workplane(\"XY\").pushPoints([(-67,17),(-67,-17),(-67,11),(-67,-11)]).slot2D(51,2.4).extrude(2.6).translate((0,0,53.25))\nfinished = body.union(flank).cut(corners).cut(crease).cut(scoops).cut(ridges)\npart = finished.union(boss).cut(sockets).cut(bearings).cut(slot).cut(vents).cut(treads)",
+      "checks": [
+        {
+          "metric": "width",
+          "target": 204
+        },
+        {
+          "metric": "height",
+          "target": 41.6
+        },
+        {
+          "metric": "depth",
+          "target": 108
+        }
+      ],
+      "parameters": {
+        "stroke": 7.6
+      }
+    },
+    "Link": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Link",
+      "program": "strap = cq.Workplane(\"XY\").slot2D(span+10,10,90).extrude(3.7)\npins = cq.Workplane(\"XY\").pushPoints([(0,span/2),(0,-span/2)]).circle(2.92).extrude(5)\nhandle = cq.Workplane(\"XY\").box(8,10,23).edges(\"|Z\").fillet(1.7).edges(\">Z\").fillet(1.6).translate((0,0,14))\ngrip = cq.Workplane(\"XY\").box(10,12,4).edges(\"|Z\").fillet(2).edges(\">Z\").fillet(1.4).translate((0,0,24))\npart = strap.cut(pins).union(handle).union(grip)",
+      "checks": [
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            0,
+            16
+          ],
+          "target": 5.84,
+          "span": [
+            0.2,
+            3.4
+          ],
+          "wall": 0.9
+        },
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            0,
+            -16
+          ],
+          "target": 5.84,
+          "span": [
+            0.2,
+            3.4
+          ],
+          "wall": 0.9
+        },
+        {
+          "metric": "height",
+          "target": 26
+        }
+      ],
+      "parameters": {
+        "span": 32
+      }
+    },
+    "Opposite": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Opposite",
+      "program": "arm = cq.Workplane(\"XY\").moveTo(armLen/2,offset).slot2D(armLen+11,11).extrude(24.4).translate((0,0,11.5))\njournal = cq.Workplane(\"XY\").moveTo(0,offset).circle(3.5).extrude(37.4).translate((0,0,7.1))\nboss = cq.Workplane(\"XY\").moveTo(0,offset).circle(5.5).extrude(4.1).translate((0,0,35.8))\nfollower = cq.Workplane(\"XY\").moveTo(armLen,offset).circle(2.6).extrude(4.2).translate((0,0,35.7))\naxle = cq.Workplane(\"XY\").box(19,19,19).edges(\"|Y\").fillet(3).translate((0,36.5,24))\nweb = cq.Workplane(\"XY\").box(16,18,4.7).edges(\"|Z\").fillet(2).translate((0,25,33.4))\nlower = cq.Workplane(\"XY\").box(14,18,4).edges(\"|Z\").fillet(2).translate((0,25,14.4))\npositive = arm.union(journal).union(boss).union(follower).union(axle).union(web).union(lower)\npart = positive.mirror(\"XZ\")",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 37.4
+        }
+      ],
+      "parameters": {
+        "armLen": 19,
+        "offset": 16
+      }
+    },
+    "Rim": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Rim",
+      "program": "tire = cq.Workplane(\"XZ\").circle(radius).extrude(thickness).edges(\"%Circle\").fillet(2.6)\nvalley = cq.Workplane(\"XZ\").circle(radius+1).circle(radius-1).extrude(1.5)\nribs = tire.cut(valley.translate((0,-4,0))).cut(valley.translate((0,-9.5,0)))\ndish = cq.Workplane(\"XZ\").circle(radius-5).circle(10).extrude(2.7).translate((0,0.2,0))\nvents = cq.Workplane(\"XZ\").polarArray(14.55,0,360,7).circle(3.2).extrude(20)\npart = ribs.cut(dish).cut(vents)",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 48
+        },
+        {
+          "metric": "depth",
+          "target": 15
+        }
+      ],
+      "parameters": {
+        "radius": 24,
+        "thickness": 15
+      }
+    },
+    "Starboard": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Starboard",
+      "program": "panel = cq.Workplane(\"XY\").box(46,6.6,34).edges(\"|Y\").fillet(4).edges(\">Y\").fillet(1.3).translate((-8,44.8,33.2))\nedge = cq.Workplane(\"XY\").box(46,6.6,4).edges(\"|Z\").fillet(1.5).edges(\">Z\").fillet(1.1).translate((-8,44.8,48))\npivot = cq.Workplane(\"XY\").moveTo(14,41).circle(5.6).extrude(34.4).translate((0,0,16))\nhole = cq.Workplane(\"XY\").moveTo(14,41).circle(3.52).extrude(64)\ninlay = cq.Workplane(\"XZ\").moveTo(-9,33).rect(33,18).extrude(4).edges(\"|Y\").fillet(3).translate((0,51,0))\nhandle = cq.Workplane(\"XY\").box(10,3.8,2.7).edges(\"|Y\").fillet(1).translate((-21,48.7,44))\nskin = panel.union(edge).union(pivot).cut(hole).cut(inlay).union(handle)\npart = skin.mirror(\"XZ\")",
+      "checks": [
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            14,
+            -41
+          ],
+          "target": 7.04,
+          "span": [
+            16.2,
+            50
+          ],
+          "wall": 0.9
+        },
+        {
+          "metric": "height",
+          "target": 34.4
+        }
+      ],
+      "parameters": {}
+    },
+    "Canopy": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Canopy",
+      "program": "top = cq.Workplane(\"XY\").box(76,80,5.6).edges(\"|Z\").fillet(8).edges(\">Z\").fillet(2.6).translate((-13,0,88))\nfront = cq.Workplane(\"XZ\").polyline([(22,54.6),(32,54.6),(18,87),(10,87)]).close().extrude(4.5,both=True)\nback = cq.Workplane(\"XZ\").polyline([(-51,54.6),(-39,54.6),(-33,87),(-48,87)]).close().extrude(4.5,both=True)\nside = front.translate((0,34,0)).union(back.translate((0,34,0)))\nlegs = side.union(side.mirror(\"XZ\"))\nbottom = cq.Workplane(\"XY\").pushPoints([(28,34),(28,-34),(-46,34),(-46,-34)]).box(13,11,3.6).edges(\"|Z\").fillet(2.6).translate((0,0,56.4))\npins = cq.Workplane(\"XY\").pushPoints([(28,34),(28,-34),(-46,34),(-46,-34)]).circle(3).extrude(7).edges(\"<Z\").chamfer(0.65).translate((0,0,48.6))\ntrim = cq.Workplane(\"XY\").pushPoints([(27,0),(-45,0)]).box(6,68,4.2).translate((0,0,56.7))\ngrooves = cq.Workplane(\"XY\").pushPoints([(-13,-23),(-13,-11.5),(-13,0),(-13,11.5),(-13,23)]).slot2D(55,4).extrude(3).translate((0,0,89.5))\nbar = cq.Workplane(\"XZ\").polyline([(26,57),(31,57),(18,87),(13,87)]).close().extrude(1.7,both=True)\npart = top.union(bar).union(legs).union(bottom).union(pins).union(trim).cut(grooves)",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 42.2
+        },
+        {
+          "metric": "depth",
+          "target": 80
+        }
+      ],
+      "parameters": {}
+    },
+    "Carrier": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Carrier",
+      "program": "arm = cq.Workplane(\"XY\").moveTo(armLen/2,offset).slot2D(armLen+11,11).extrude(24.4).translate((0,0,11.5))\njournal = cq.Workplane(\"XY\").moveTo(0,offset).circle(3.5).extrude(37.4).translate((0,0,7.1))\nboss = cq.Workplane(\"XY\").moveTo(0,offset).circle(5.5).extrude(4.1).translate((0,0,35.8))\nfollower = cq.Workplane(\"XY\").moveTo(armLen,offset).circle(2.6).extrude(4.2).translate((0,0,35.7))\naxle = cq.Workplane(\"XY\").box(19,19,19).edges(\"|Y\").fillet(3).translate((0,36.5,24))\nweb = cq.Workplane(\"XY\").box(16,18,4.7).edges(\"|Z\").fillet(2).translate((0,25,33.4))\nlower = cq.Workplane(\"XY\").box(14,18,4).edges(\"|Z\").fillet(2).translate((0,25,14.4))\npart = arm.union(journal).union(boss).union(follower).union(axle).union(web).union(lower)",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 37.4
+        },
+        {
+          "metric": "depth",
+          "target": 35.5
+        }
+      ],
+      "parameters": {
+        "armLen": 19,
+        "offset": 16
+      }
+    },
+    "Frame": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Frame",
+      "program": "pan = cq.Workplane(\"XY\").box(196,50,4.5).edges(\"|Z\").fillet(8).translate((0,0,8.75))\nsill = cq.Workplane(\"XY\").box(57,95,5.5).edges(\"|Z\").fillet(4).edges(\"<Z\").chamfer(1).translate((-7,0,9.25))\nbeam = cq.Workplane(\"XY\").box(23,92,7).edges(\"|Z\").fillet(2).translate((-ax,0,10))\nhubs = cq.Workplane(\"XY\").pushPoints([(-ax,36),(-ax,-36)]).box(20,20,25).edges(\"|Z\").fillet(1.7).translate((0,0,23.5))\nuprights = cq.Workplane(\"XY\").pushPoints([(39,0),(-84,0)]).circle(11).extrude(30).translate((0,0,10))\nbearings = cq.Workplane(\"XY\").pushPoints([(ax,16),(ax,-16)]).circle(3.82).extrude(20)\nfeet = cq.Workplane(\"XY\").pushPoints([(14,41),(14,-41)]).circle(5.5).extrude(4.5).translate((0,0,11))\nposts = cq.Workplane(\"XY\").pushPoints([(14,41),(14,-41)]).circle(3.2).extrude(39).translate((0,0,14.5))\nbumper = cq.Workplane(\"XY\").box(10,55,11).edges(\"|Z\").fillet(3).edges(\">Z\").fillet(1.5).translate((97,0,13))\nrear = cq.Workplane(\"XY\").box(10,88,11).edges(\"|Z\").fillet(3).edges(\">Z\").fillet(1.5).translate((-97,0,13))\nrearWall = cq.Workplane(\"XY\").box(6,84,24).edges(\"|Z\").fillet(1.2).translate((-95,0,27))\nface = cq.Workplane(\"XY\").box(6,51,26).edges(\"|Z\").fillet(2).translate((96,0,27))\nlamps = cq.Workplane(\"YZ\").pushPoints([(17,30),(-17,30)]).circle(6.6).extrude(6).edges(\">X\").fillet(1.6).translate((98,0,0))\nlenses = cq.Workplane(\"YZ\").pushPoints([(17,30),(-17,30)]).circle(4.5).extrude(3).translate((102.6,0,0))\nslots = cq.Workplane(\"YZ\").pushPoints([(-7,29),(-3.5,29),(0,29),(3.5,29),(7,29)]).slot2D(15,2.1,90).extrude(5).translate((96,0,0))\ntail = cq.Workplane(\"YZ\").pushPoints([(32,27),(-32,27)]).slot2D(13,7,90).extrude(4).translate((-101,0,0))\nrelief = cq.Workplane(\"XY\").pushPoints([(39,0),(-84,0)]).circle(8.7).extrude(12.5)\nblocks = cq.Workplane(\"XY\").pushPoints([(100,18),(100,-18)]).box(10,6,13).edges(\"|Y\").fillet(2).translate((0,0,13))\nintake = cq.Workplane(\"YZ\").moveTo(0,13).slot2D(24,5).extrude(6).translate((99,0,0))\npart = pan.union(sill).union(beam).union(hubs).union(uprights).cut(bearings).union(feet).union(posts).union(bumper).union(rear).union(rearWall).union(face).union(lamps).cut(lenses).cut(slots).union(tail).cut(relief).union(blocks).cut(intake)",
+      "checks": [
+        {
+          "metric": "width",
+          "target": 207
+        },
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            65,
+            16
+          ],
+          "target": 7.64,
+          "span": [
+            6.7,
+            10.8
+          ],
+          "wall": 0.9
+        },
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            65,
+            -16
+          ],
+          "target": 7.64,
+          "span": [
+            6.7,
+            10.8
+          ],
+          "wall": 0.9
+        }
+      ],
+      "parameters": {
+        "ax": 65
+      }
+    },
+    "Port": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Port",
+      "program": "panel = cq.Workplane(\"XY\").box(46,6.6,34).edges(\"|Y\").fillet(4).edges(\">Y\").fillet(1.3).translate((-8,44.8,33.2))\nedge = cq.Workplane(\"XY\").box(46,6.6,4).edges(\"|Z\").fillet(1.5).edges(\">Z\").fillet(1.1).translate((-8,44.8,48))\npivot = cq.Workplane(\"XY\").moveTo(14,41).circle(5.6).extrude(34.4).translate((0,0,16))\nhole = cq.Workplane(\"XY\").moveTo(14,41).circle(3.52).extrude(64)\ninlay = cq.Workplane(\"XZ\").moveTo(-9,33).rect(33,18).extrude(4).edges(\"|Y\").fillet(3).translate((0,51,0))\nhandle = cq.Workplane(\"XY\").box(10,3.8,2.7).edges(\"|Y\").fillet(1).translate((-21,48.7,44))\nskin = panel.union(edge).union(pivot).cut(hole).cut(inlay).union(handle)\npart = skin",
+      "checks": [
+        {
+          "metric": "bore",
+          "axis": "z",
+          "center": [
+            14,
+            41
+          ],
+          "target": 7.04,
+          "span": [
+            16.2,
+            50
+          ],
+          "wall": 0.9
+        },
+        {
+          "metric": "height",
+          "target": 34.4
+        }
+      ],
+      "parameters": {}
+    }
+  },
+  "assembly": {
+    "kind": "custom",
+    "title": "Coast 130",
+    "components": [
+      {
+        "name": "Frame",
+        "revision": 1,
+        "insert": "-Z",
+        "source": "Frame"
+      },
+      {
+        "name": "Carrier",
+        "revision": 1,
+        "insert": "-Z",
+        "offset": [
+          65,
+          0,
+          0
+        ],
+        "source": "Carrier"
+      },
+      {
+        "name": "Opposite",
+        "revision": 1,
+        "insert": "-Z",
+        "offset": [
+          65,
+          0,
+          0
+        ],
+        "source": "Opposite"
+      },
+      {
+        "name": "Link",
+        "revision": 1,
+        "insert": "-Z",
+        "offset": [
+          84,
+          0,
+          36.3
+        ],
+        "source": "Link"
+      },
+      {
+        "name": "Port",
+        "revision": 1,
+        "insert": "-Z",
+        "source": "Port"
+      },
+      {
+        "name": "Starboard",
+        "revision": 1,
+        "insert": "-Z",
+        "source": "Starboard"
+      },
+      {
+        "name": "Body",
+        "revision": 1,
+        "insert": "-Z",
+        "source": "Body"
+      },
+      {
+        "name": "FrontL",
+        "revision": 1,
+        "insert": "-Y",
+        "offset": [
+          65,
+          61.7,
+          24
+        ],
+        "source": "Rim"
+      },
+      {
+        "name": "FrontR",
+        "revision": 1,
+        "insert": "+Y",
+        "offset": [
+          65,
+          -61.7,
+          24
+        ],
+        "rotation": [
+          0,
+          0,
+          1,
+          180
+        ],
+        "source": "Rim"
+      },
+      {
+        "name": "RearL",
+        "revision": 1,
+        "insert": "-Y",
+        "offset": [
+          -65,
+          61.7,
+          24
+        ],
+        "source": "Rim"
+      },
+      {
+        "name": "RearR",
+        "revision": 1,
+        "insert": "+Y",
+        "offset": [
+          -65,
+          -61.7,
+          24
+        ],
+        "rotation": [
+          0,
+          0,
+          1,
+          180
+        ],
+        "source": "Rim"
+      },
+      {
+        "name": "Canopy",
+        "revision": 1,
+        "insert": "-Z",
+        "source": "Canopy"
+      }
+    ],
+    "bed": [
+      220,
+      220,
+      250
+    ],
+    "connections": {
+      "sites": [
+        {
+          "base": "Carrier",
+          "member": "FrontL",
+          "origin": [
+            65,
+            61.7,
+            24
+          ],
+          "axis": "-Y",
+          "grip": [
+            15,
+            0.7,
+            19
+          ],
+          "travel": 360,
+          "shear": 1.0,
+          "pull": 2
+        },
+        {
+          "base": "Opposite",
+          "member": "FrontR",
+          "origin": [
+            65,
+            -61.7,
+            24
+          ],
+          "axis": "+Y",
+          "grip": [
+            15,
+            0.7,
+            19
+          ],
+          "travel": -360,
+          "shear": 1.0,
+          "pull": 2
+        },
+        {
+          "base": "Frame",
+          "member": "RearL",
+          "origin": [
+            -65,
+            61.7,
+            24
+          ],
+          "axis": "-Y",
+          "grip": [
+            15,
+            0.7,
+            20
+          ],
+          "travel": 360,
+          "shear": 1.0,
+          "pull": 2
+        },
+        {
+          "base": "Frame",
+          "member": "RearR",
+          "origin": [
+            -65,
+            -61.7,
+            24
+          ],
+          "axis": "+Y",
+          "grip": [
+            15,
+            0.7,
+            20
+          ],
+          "travel": -360,
+          "shear": 1.0,
+          "pull": 2
+        },
+        {
+          "base": "Frame",
+          "member": "Body",
+          "origin": [
+            39,
+            0,
+            54.6
+          ],
+          "axis": "-Z",
+          "grip": [
+            14,
+            0.6,
+            27.5
+          ],
+          "travel": 0,
+          "shear": 0.8,
+          "pull": 2
+        },
+        {
+          "base": "Frame",
+          "member": "Body",
+          "origin": [
+            -84,
+            0,
+            54.6
+          ],
+          "axis": "-Z",
+          "grip": [
+            14,
+            0.6,
+            27.5
+          ],
+          "travel": 0,
+          "shear": 0.8,
+          "pull": 2
+        }
+      ],
+      "material": "PETG",
+      "nozzle": 0.4,
+      "layer": 0.2
+    },
+    "kinematics": {
+      "colors": {
+        "Frame": "#253748",
+        "Body": "#EF652A",
+        "Canopy": "#FFE9BF",
+        "Port": "#EF652A",
+        "Starboard": "#EF652A",
+        "Carrier": "#488481",
+        "Opposite": "#488481",
+        "Link": "#12B8AB",
+        "FrontL": "#263241",
+        "FrontR": "#263241",
+        "RearL": "#263241",
+        "RearR": "#263241"
+      },
+      "up": {
+        "Canopy": "-Z",
+        "Body": "-Z",
+        "Port": "+Z",
+        "Starboard": "+Z",
+        "Frame": "+Z",
+        "Link": "+Z",
+        "Carrier": "-Y",
+        "Opposite": "+Y",
+        "FrontL": "+Y",
+        "RearL": "+Y",
+        "FrontR": "-Y",
+        "RearR": "-Y"
+      },
+      "controls": [
+        {
+          "type": "fourbar",
+          "parts": [
+            "Frame",
+            "Carrier",
+            "Link",
+            "Opposite"
+          ],
+          "label": "Steering",
+          "range": [
+            -38,
+            38
+          ],
+          "required": [
+            -21,
+            21
+          ],
+          "margin": 2
+        },
+        {
+          "type": "hinge",
+          "parts": [
+            "Frame",
+            "Port"
+          ],
+          "label": "Left door",
+          "range": [
+            -100,
+            8
+          ],
+          "required": [
+            -70,
+            0
+          ],
+          "margin": 2.5
+        },
+        {
+          "type": "hinge",
+          "parts": [
+            "Frame",
+            "Starboard"
+          ],
+          "label": "Right door",
+          "range": [
+            -8,
+            100
+          ],
+          "required": [
+            0,
+            70
+          ],
+          "margin": 2.5
+        },
+        {
+          "type": "slide",
+          "parts": [
+            "Body",
+            "Canopy"
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "range": [
+            0,
+            48
+          ],
+          "label": "Roof lift"
+        }
+      ]
+    }
+  }
+}

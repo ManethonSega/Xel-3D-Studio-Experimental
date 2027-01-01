@@ -1,0 +1,42 @@
+<dialog id="ideaDialog" aria-labelledby="ideaHeading">
+<style>
+#ideaDialog{width:min(94vw,1040px);max-height:92vh;box-sizing:border-box;overflow:auto;background:#102527;color:#effbf9;border:1px solid #47716d;border-radius:16px;padding:20px}
+#ideaDialog::backdrop{background:#021113aa}
+#ideaDialog fieldset{margin:0;padding:0;border:0;min-width:0}
+#ideaDialog input,#ideaDialog textarea,#ideaDialog select{background:#071b1e;color:#effbf9;border:1px solid #58817a;border-radius:6px;max-width:100%;padding:8px;box-sizing:border-box;font:inherit}
+#ideaDialog textarea{width:100%;resize:vertical;min-height:76px;margin:6px 0}
+#ideaDialog p{color:#c3dfda;line-height:1.5;margin:10px 0}
+#ideaDialog .row{flex-wrap:wrap;gap:8px;margin:8px 0}
+#ideaDialog h2{margin:0 auto 0 0}
+#ideaDialog img{max-width:100%;max-height:48vh;display:block;margin:auto;border-radius:8px}
+#ideaDialog input{flex:1;min-width:130px}
+#ideaDialog #ideaProof{background:#0b1c20;border-radius:10px;padding:12px}
+#ideaDialog #ideaProof .diagram{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+#ideaPlot{width:100%;height:auto;max-height:180px;min-width:0}
+#ideaDialog #ideaPhase{width:100%;min-width:0;accent-color:#58d4bd}
+#ideaDialog #ideaProof p{margin:5px 0}
+#ideaDialog #ideaMeasure{color:#8cf0dc;font-weight:600}
+@media(max-width:580px){#ideaDialog #ideaProof .diagram{grid-template-columns:1fr}}
+</style>
+<div class="row"><h2 id="ideaHeading">Explore a product</h2><button id="ideaClose">Close</button></div>
+<fieldset id="ideaInputs">
+<div class="row"><label>Design method <select id="ideaMethod"><option value="explore">Explore fittings</option><option value="invent">Invent from a goal</option></select></label></div>
+<p id="ideaHelp">Describe 2 to 12 items accessed from above. Give the item size, then the engagement length. Use hold or drain for pockets, pass for openings and locate for pins. Allow 0.35 mm clearance per side. The default bed is 220 × 220 × 250 mm.</p>
+<p id="ideaGoal" hidden>Describe one required effect. Xel searches for a design, checks exports and saves the selected result as a new project. Elastic analysis assumes 1800 MPa unless specified.</p>
+<label><span id="ideaLabel">Fit requirements in mm</span>
+<textarea id="ideaBrief" maxlength="1600" placeholder="hold 2 tools 16 mm 12 mm deep; pass 1 strap 14 x 3 mm 6 mm through"></textarea></label>
+<details id="ideaExamples"><summary>More input examples</summary><p>drain 2 tools 18 mm 20 mm deep on 30 mm centers<br>locate 3 bores 8 mm 10 mm high<br>Separate each requirement with a new line or semicolon. Use short alphabetic item names. The solver uses dimensions and actions only.</p></details>
+<details id="ideaTargets" hidden><summary>Goal syntax and examples</summary><p>Move a marker 24 mm right in 34 degrees within 2 mm<br>Deflect a tab 3 mm under 2 N using 1800 MPa<br>Grip a panel 22 mm thick with 3 N per side<br>Hold 300 mL with a 58 mm opening under 150 mm</p><p>Specify the required effect in one line. The item name is a label. For another target, edit the goal and run again.</p></details>
+<div class="row"><button id="ideaRun" class="primary">Generate three concepts</button><input id="ideaKey" aria-label="Study ID" placeholder="Study ID to reopen later"><button id="ideaLoad">Reopen</button></div>
+<p role="status" id="ideaStatus"></p>
+<div id="ideaResult" hidden>
+<img id="ideaPhoto" alt="Checked products in perspective and plan, numbered from left to right">
+<div class="row"><select id="ideaPick" aria-label="Choose concept"></select><input id="ideaTitle" maxlength="64" aria-label="Project name" placeholder="Project name"><button id="ideaSave" class="primary">Save as new design</button><button id="ideaZip">Download STEP, STL and 3MF</button></div>
+<section id="ideaProof" hidden>
+<div class="diagram"><canvas id="ideaPlot" width="680" height="250" aria-label="Engineering schematic of the selected design"></canvas>
+<div><p id="ideaEvidence"></p><label><span id="ideaAxis"></span><input id="ideaPhase" type="range" min="0" max="100" step="1"></label>
+<output id="ideaMeasure"></output></div></div>
+<p id="ideaCaution"></p><details><summary>Build and test instructions</summary><ol id="ideaSteps"></ol></details>
+</section>
+<div class="row" id="ideaRefinement"><select id="ideaChange" aria-label="Refinement goal"><option value="softer">Smoother outline</option><option value="lighter">Less material</option><option value="stronger">Wider braces</option></select><input id="ideaNote" maxlength="600" placeholder="What did you see in the preview?" aria-label="Visual critique"><button id="ideaRevise">Refine selection</button><button id="ideaBack">Previous study</button></div>
+</div></fieldset></dialog>

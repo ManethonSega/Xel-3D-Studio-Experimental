@@ -1,0 +1,39 @@
+[
+  {
+    "parameters": {
+      "width": 85
+    },
+    "silhouette": "Twelve lobes echo the teeth and serve as the markers.",
+    "proportion": "The shallow scallops almost disappear behind the gears.",
+    "detail": "The thin cream hand stands out clearly on blue.",
+    "critique": "Pull the twelve lobes out to mark each hour from farther away.",
+    "pairs": [
+      {
+        "winner": 1,
+        "why": "The circular dial lets the movement dominate without conflicting eight-sided cues."
+      },
+      {
+        "winner": 3,
+        "why": "The repeated protrusions add twelve legible positions that the smooth rim lacks."
+      },
+      {
+        "winner": 3,
+        "why": "The lobe count follows time directly whereas eight corners suggest a different division."
+      }
+    ],
+    "compared": [
+      "Halo",
+      "Pavilion",
+      "Scallop"
+    ]
+  },
+  {
+    "parameters": {
+      "width": 82.5
+    },
+    "silhouette": "Each hour now has a distinct tab.",
+    "proportion": "The outer edge draws attention away from the hands.",
+    "detail": "The tabs look attached at narrow necks.",
+    "critique": "Move the lobes part way back into the dial so they read as a continuous edge."
+  }
+]

@@ -1,0 +1,10 @@
+Open3DBuilds
+Copyright 2026 The Open3DBuilds contributors
+
+This product includes software from other projects. See THIRD_PARTY_NOTICES.md.
+
+Xel 3D Studio adapts the Studio and Canvas user interfaces for the ChatGPT panel.
+Source: https://github.com/limin112/Open3DBuilds/tree/1086cc4c4dc6f7a3936d0eb2235c5d1f3f8c191e/skills/open3dbuilds/assets
+Modified files use the local Xel project and CAD tools. The web server, external
+navigation, release archive and remote actions are excluded. Three.js, cannon-es
+and fflate are bundled from the Xel lockfile. Their licenses follow in the plugin.

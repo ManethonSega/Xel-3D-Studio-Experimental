@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xel 3D Studio</title>
+<style>
+body{margin:0;background:#f6faf9;color:#064c48;font:16px/1.5 system-ui}
+iframe{display:block;width:100%;height:100dvh;border:0}
+p{margin:2rem auto;max-width:42rem;padding:1rem}
+[hidden]{display:none}
+</style></head>
+<body><p role="status">Opening Xel 3D Studio…</p>
+<iframe hidden sandbox="allow-scripts" title="Xel 3D Studio"></iframe>
+<script type="module">
+const frame=document.querySelector('iframe'), status=document.querySelector('p');
+const secret=location.hash.substring(1)||sessionStorage.xel;
+history.replaceState(null,'','/');
+let seq=0;
+async function request(method,params){
+  if(!secret)throw Error('Use the private link printed by Xel to open this session.');
+  const id=++seq;
+  const r=await fetch('/mcp',{method:'POST',headers:{Authorization:'Bearer '+secret,
+    'Content-Type':'application/json',Accept:'application/json, text/event-stream'},
+    body:JSON.stringify({jsonrpc:'2.0',id,method,params})});
+  if(!r.ok)throw Error('Connection refused. Open the current link from Xel.');
+  const reply=await r.json();
+  if(reply.id!==id||reply.error)throw Error(reply.error?.message||'Unexpected response');
+  return reply.result;
+}
+function download(p){
+  const file=p.contents?.[0]?.resource;
+  if(!/^file:\/\/\/[a-zA-Z0-9._ -]+\.(step|stl|zip|json|png|3mf)$/i.test(file?.uri))throw Error('Unsupported file name');
+  const bytes=Uint8Array.from(atob(file.blob),c=>c.charCodeAt(0));
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+  link.download=file.uri.slice(8);
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),60000);
+  return {};
+}
+function send(body){frame.contentWindow.postMessage({jsonrpc:'2.0',...body},'*')}
+function failed(e){status.textContent=e.message;status.hidden=false;frame.hidden=true}
+async function start(){
+  const {resources}=await request('resources/list',{});
+  const {contents}=await request('resources/read',{uri:resources[0].uri});
+  const initial=await request('tools/call',{name:'open_studio',arguments:{}});
+  if(initial.isError)throw Error(initial.content[0].text);
+  sessionStorage.xel=secret;
+  window.addEventListener('message',async event=>{
+    if(event.source!==frame.contentWindow||event.data?.jsonrpc!=='2.0')return;
+    const {id,method,params}=event.data;
+    if(method==='ui/notifications/initialized'){
+      status.hidden=true;frame.hidden=false;
+      send({method:'ui/notifications/tool-result',params:initial});
+      return;
+    }
+    if(id===undefined)return;
+    try{
+      let result;
+      switch(method){
+        case 'ui/initialize':
+          result={protocolVersion:params.protocolVersion,hostInfo:{name:'Xel Browser',version:'1.0.0'},
+            hostCapabilities:{serverTools:{},downloadFile:{}},hostContext:{displayMode:'fullscreen'}};
+          break;
+        case 'ui/request-display-mode':result={mode:'fullscreen'};break;
+        case 'ui/update-model-context':result={};break;
+        case 'ui/download-file':result=download(params);break;
+        case 'tools/call':result=await request(method,params);break;
+        default:throw Error('Unsupported browser action');
+      }
+      send({id,result});
+    }catch(e){send({id,error:{code:-32603,message:e.message}})}
+  });
+  frame.srcdoc=contents[0].text;
+}
+start().catch(failed);
+</script></body></html>

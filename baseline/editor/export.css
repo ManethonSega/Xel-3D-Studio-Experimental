@@ -1,0 +1,24 @@
+#saveDialog{color-scheme:light;width:min(472px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 28px);overflow:auto;border:1px solid #d5e0dc;border-radius:17px;background:#fff;color:#19352f;box-shadow:0 12px 65px #0e2e2640;padding:0;overscroll-behavior:contain}
+#saveDialog::backdrop{background:#102e2944}
+#saveDialog [hidden]{display:none!important}
+#saveDialog .saveHead,#saveDialog .saveActions,#saveDialog .saveMeter{display:flex;align-items:center;gap:12px}
+#saveDialog .saveHead{padding:21px 23px 14px}
+#saveIcon{width:44px;height:44px;border-radius:12px;color:#09675d;background:#e1f3ed;display:grid;place-items:center;flex-shrink:0}
+#saveIcon svg{width:24px}
+#saveDialog h2{margin:2px 0 0;font-size:20px;letter-spacing:-.03em;line-height:1.2}
+#saveKind{color:#48635e;font-weight:600;letter-spacing:.03em}
+#saveDialog .saveBody{padding:4px 23px 20px;overflow-wrap:anywhere}
+#saveName{display:block;font:600 14px/1.5 ui-monospace,Consolas,monospace;user-select:text}
+#saveDialog .saveMeter{justify-content:space-between;font-size:13px;margin-top:16px;color:#18554c}
+#saveSize{font-variant-numeric:tabular-nums;white-space:nowrap}
+#saveBar{margin:9px 0;height:7px;accent-color:#087267}
+#saveDetail,#saveAlert{color:#47615b;font-size:13px;line-height:1.55;margin:9px 0 0}
+#saveAlert{color:#9e3515}
+#saveAlert:empty{display:none}
+#saveLocation{margin-top:12px;font-size:12px;color:#435c58}
+#savePath{display:block;margin-top:5px;border:1px solid #ccdcd5;border-radius:8px;resize:vertical;color:#17302b;padding:9px;background:#f4f8f6;width:100%;font:13px/1.45 ui-monospace,Consolas,monospace;user-select:all;overflow-wrap:anywhere}
+#saveDialog .saveActions{justify-content:flex-end;flex-wrap:wrap;border-top:1px solid #dee8e4;padding:15px 20px;gap:8px}
+#saveDialog button{font-size:13px;min-height:38px}
+#saveClose{margin-right:auto;border-color:transparent;color:#36544f}
+#saveDialog :focus-visible{outline:2px solid #08786d;outline-offset:2px}
+@media(max-width:450px){#saveDialog .saveActions{flex-direction:column-reverse}#saveDialog button{width:100%}#saveDialog .saveHead{padding:16px}#saveDialog .saveBody{padding:4px 16px 16px}}

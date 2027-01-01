@@ -1,0 +1,853 @@
+<style>
+  #splitLab input[type='number'] {
+    width: 75px;
+  }
+  #splitLab .cutName {
+    width: 96px;
+  }
+  #splitLab .dragCut {
+    flex: 1;
+    min-width: 80px;
+  }
+  #splitLab textarea {
+    width: 100%;
+    font: inherit;
+    padding: 8px;
+    border: 1px solid #b5cdd1;
+    border-radius: 8px;
+  }
+  #splitLab label {
+    font-size: 12px;
+  }
+  #splitState,
+  #sequence,
+  #audit,
+  #fitLedger,
+  #mates {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    line-height: 1.75;
+    margin: 7px 0;
+  }
+  #fitLedger,
+  #mates {
+    max-height: 195px;
+    overflow: auto;
+    background: #f1f7f7;
+    border-radius: 9px;
+    padding: 8px;
+  }
+  #splitTitle,
+  .ok {
+    color: #006b62;
+  }
+  #splitState.blocked {
+    color: #943812;
+  }
+
+  #bedFields,
+  #stockFields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 7px;
+  }
+  #printer label {
+    font-size: 12px;
+  }
+  #printer label input {
+    display: block;
+    width: 100%;
+  }
+  .bedGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  #bedMap {
+    height: auto;
+    cursor: default;
+    background: #f3f7f8;
+    border-radius: 10px;
+  }
+  #fitTitle {
+    color: #006b62;
+  }
+  @media (max-width: 540px) {
+    .bedGrid {
+      grid-template-columns: 1fr;
+    }
+  }
+  #designer {
+    font-size: 13px;
+  }
+  #designer .row {
+    gap: 6px;
+    margin: 8px 0;
+  }
+  #designer :is(button, input, select) {
+    min-height: 32px;
+    padding: 5px 9px;
+    min-width: 0;
+  }
+  #designer input[type='text'] {
+    flex: 1;
+    min-width: 110px;
+  }
+  #designer .bench {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 215px;
+    gap: 12px;
+  }
+  #designer aside {
+    background: #f3f7f8;
+    border-radius: 12px;
+    padding: 11px;
+  }
+  #designer .scene {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 285px;
+  }
+  #designer .scene canvas {
+    height: clamp(280px, 44vw, 500px);
+  }
+  #designer .scene small {
+    position: absolute;
+    left: 11px;
+    top: 10px;
+    font-weight: 600;
+    pointer-events: none;
+  }
+  #designer #cadParams,
+  #designer #dims {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+  }
+  #cadParams label,
+  #dims label {
+    font-size: 12px;
+    color: #365865;
+    display: block;
+  }
+  #cadParams input,
+  #dims input {
+    width: 100%;
+    margin-top: 3px;
+  }
+  #designer summary {
+    font-weight: 600;
+    cursor: pointer;
+    padding: 9px 0;
+  }
+  #designer details {
+    border-top: 1px solid #dfe7ea;
+  }
+  #designer input[type='checkbox'] {
+    width: 15px;
+    min-height: 14px;
+    accent-color: #b95313;
+    vertical-align: middle;
+  }
+  #designer #paper {
+    aspect-ratio: 1.75;
+    height: auto;
+    cursor: crosshair;
+    border: 1px solid #dfe7ea;
+    border-radius: 10px;
+  }
+  #designer #note {
+    color: #00665f;
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+  }
+  #designer #note.error {
+    color: #ad3314;
+  }
+  #designer #old {
+    height: 240px;
+    background: #edf3f5;
+    border-radius: 10px;
+  }
+  #designer #changes {
+    white-space: pre-line;
+  }
+  #designer #pins {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  #designer #pins label {
+    font-size: 12px;
+  }
+  #designer #designList {
+    max-width: 210px;
+  }
+  #designer[data-working] button {
+    pointer-events: none;
+    opacity: 0.7;
+  }
+  @media (max-width: 620px) {
+    #designer .bench {
+      grid-template-columns: 1fr;
+    }
+    #designer #cadParams,
+  #designer #dims {
+      grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
+    }
+  }
+
+  #designer {
+    --ink: #13343d;
+    --accent: #00675f;
+    color: var(--ink);
+  }
+  #designer :where(div, aside, details, label, section) {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+  #designer :is(input, button, select, textarea) {
+    max-width: 100%;
+    border-radius: 6px;
+  }
+  #designer button {
+    font-size: 12px;
+  }
+  #designer button[aria-pressed='true'] {
+    background: #d8f3ec;
+    color: #094944;
+    border-color: #40877c;
+  }
+  #designer :focus-visible {
+    outline: 3px solid #147ab2;
+    outline-offset: 1px;
+  }
+  #designer canvas:focus-visible {
+    outline-offset: -4px;
+  }
+  #designer [aria-invalid='true'] {
+    border: 2px solid #af3915;
+  }
+  #designer .fieldError,
+  #designer #wholeStatus.warn,
+  #designer .blocked,
+  #designer #fitTitle.warn {
+    color: #963719;
+  }
+  #designer .fieldError {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  #designer #topBar {
+    margin: 0;
+  }
+  #designer #designName {
+    font-weight: 600;
+    background: #f4f8f8;
+    border-color: transparent;
+  }
+  #designer #note {
+    font-size: 12px;
+    min-height: 17px;
+  }
+  #designer #note.error {
+    position: sticky;
+    top: 0;
+    background: #fff0eb;
+    padding: 7px;
+    z-index: 5;
+  }
+  #designer #fileDrawer {
+    background: #f0f6f7;
+    padding: 2px 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+  }
+  #tabs {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #cddde0;
+    margin-bottom: 12px;
+  }
+  #designer #tabs button {
+    border: 0;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    font-size: 13px;
+    min-height: 36px;
+  }
+  #designer #tabs [aria-current='page'] {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+  #summarySize {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+  }
+  #designer .bench {
+    grid-template-columns: minmax(0, 1fr) clamp(265px, 36%, 360px);
+    gap: 14px;
+    align-items: start;
+  }
+  #stage {
+    position: sticky;
+    top: 4px;
+    align-self: start;
+    z-index: 1;
+    background: white;
+  }
+  #visual {
+    position: relative;
+  }
+  #designer #cube {
+    position: absolute;
+    top: 11px;
+    right: 9px;
+    display: grid;
+    grid-template-columns: 37px 24px;
+    transform: skewY(-6deg);
+  }
+  #designer #cube button {
+    font-size: 10px;
+    padding: 0;
+    min-height: 24px;
+    border-radius: 3px;
+    border-color: #9bbcc1;
+    color: #244950;
+  }
+  #designer #cube #upper {
+    grid-column: span 2;
+    background: #f5fbfb;
+  }
+  #designer #cube #front {
+    background: #d7e9ed;
+  }
+  #designer #cube #right {
+    background: #c3dce2;
+  }
+  #designer .scene small {
+    max-width: calc(100% - 93px);
+  }
+  #designer .scene canvas {
+    height: clamp(264px, 40vw, 445px);
+  }
+  #designer .scene {
+    min-height: 0;
+  }
+  #designer #navTools {
+    gap: 4px;
+  }
+  #designer #navTools button {
+    padding: 4px 8px;
+    min-width: 31px;
+  }
+  #designer #mapView {
+    background: #f1f6f7;
+    text-align: center;
+    padding: 8px;
+    border-radius: 10px;
+  }
+  #designer #sheetMap {
+    width: 100%;
+    height: auto;
+    max-height: 440px;
+    max-width: 440px;
+    margin: auto;
+    cursor: pointer;
+  }
+  #designer #pieceList {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    max-height: 82px;
+    overflow: auto;
+    padding: 2px;
+  }
+  #designer #selection,
+  #jobPanel,
+  #prepareTools,
+  #designer aside {
+    border-radius: 10px;
+    background: #f3f7f8;
+    padding: 12px;
+  }
+  #designer #selection {
+    padding: 9px;
+    background: #eff7f5;
+  }
+  #designer #selection .row {
+    margin: 5px 0;
+  }
+  #designer #selection button,
+  #designer #selection select {
+    min-height: 30px;
+  }
+  #designer #selection input[type='range'] {
+    width: 64px;
+  }
+  #designer #selection label {
+    font-size: 12px;
+  }
+  #designer #tools > div {
+    max-height: clamp(440px, 70vh, 760px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding-right: 10px;
+    scroll-padding: 8px;
+  }
+  #designer #tools details {
+    margin-top: 7px;
+  }
+  #designer .bedGrid {
+    grid-template-columns: 1fr;
+  }
+  #designer #bedMap {
+    max-height: 140px;
+    object-fit: contain;
+  }
+  #designer #jobPanel small,
+  #designer #machine {
+    display: block;
+    margin: 4px 0;
+  }
+  #designer #jobStatus,
+  #designer #sheetSummary {
+    margin: 6px 0;
+    font-weight: 600;
+  }
+  #designer #pieceMaterials {
+    width: 100%;
+  }
+  #designer #fitLedger {
+    background: white;
+  }
+  #designer #splitState {
+    line-height: 1.45;
+  }
+  #designer #pausePack {
+    pointer-events: auto;
+    opacity: 1;
+  }
+  #designer #faces {
+    max-width: 180px;
+  }
+  #designer #rev {
+    font-size: 12px;
+  }
+  #designer #chooser {
+    margin-top: 10px;
+  }
+  #designer #wholeStatus {
+    color: var(--accent);
+  }
+  @media (max-width: 660px) {
+    #designer .bench {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 6px;
+    }
+    #designer #stage {
+      position: static;
+    }
+    #designer #tools > div {
+      max-height: 390px;
+    }
+    #designer .scene canvas {
+      height: clamp(180px, 50vw, 260px);
+    }
+    #designer #sheetMap {
+      max-width: 235px;
+    }
+    #designer #cadParams,
+  #designer #dims {
+      grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
+    }
+    #designer #navTools button {
+      padding: 4px 6px;
+    }
+    #designer #sideView,
+    #designer #planView {
+      display: none;
+    }
+    #designer #pieceList {
+      max-height: 40px;
+    }
+    #designer #selection {
+      padding: 6px 9px;
+    }
+    #designer .hint {
+      font-size: 11px;
+    }
+  }
+
+  header small {
+    margin-left: auto;
+  }
+  #workspaceSwitch button {
+    font-size: 12px;
+    padding: 4px 8px;
+    min-height: 30px;
+  }
+  #workspaceSwitch button.primary {
+    display: none;
+  }
+  #designer #allowances {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  #designer #tabs {
+    margin-bottom: 10px;
+  }
+  #designer #splitLab #gridBox {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+  }
+  #designer #splitLab #gridBox input {
+    width: 100%;
+    display: block;
+  }
+  #designer #cube {
+    display: block;
+    width: 60px;
+    height: 63px;
+    transform: none;
+  }
+  #designer #cube button {
+    position: absolute;
+    height: 34px;
+    width: 32px;
+  }
+  #designer #cube #upper {
+    background: #fff;
+    clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+    width: 60px;
+    top: 0;
+    left: 0;
+  }
+  #designer #cube #front {
+    top: 24px;
+    left: 0;
+    transform: skewY(28deg);
+    width: 30px;
+  }
+  #designer #cube #right {
+    top: 24px;
+    right: 0;
+    transform: skewY(-28deg);
+    width: 30px;
+  }
+  #designer #cube button:hover,
+  #designer #cube button:focus-visible {
+    background: #b3f1e4 !important;
+  }
+  #designer #note {
+    min-height: 0;
+  }
+  #designer #note:empty {
+    margin: 0;
+  }
+  #designer #selection #choose {
+    align-items: center;
+  }
+  #designer #choose label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  #designer .scene .hint {
+    background: #edf3f5d9;
+    border-radius: 4px;
+    padding: 2px 3px;
+  }
+  #designer #stockPick {
+    max-width: 145px;
+  }
+  #designer #splitTitle {
+    color: inherit;
+  }
+  #designer #diagnosis {
+    font-size: 12px;
+  }
+  #designer #machine {
+    line-height: 1.55;
+  }
+  #designer .cutRow {
+    background: white;
+    padding: 5px;
+    border-radius: 5px;
+  }
+  #designer #tools > div {
+    overscroll-behavior: contain;
+  }
+  #designer [aria-invalid='true'] {
+    scroll-margin: 44px;
+  }
+  #designer[data-working] #pausePack {
+    pointer-events: auto;
+  }
+  @media (max-width: 410px) {
+    #designer #topBar {
+      gap: 4px;
+    }
+    #designer #designName {
+      min-width: 65px;
+    }
+    #designer #topBar button {
+      padding: 4px 7px;
+    }
+    #designer #tabs button {
+      padding: 4px 8px;
+    }
+    #designer #summarySize {
+      margin-left: 7px;
+      font-size: 11px;
+    }
+  }
+</style>
+<section hidden id="designer" data-tab="design">
+  <div id="topBar" class="row">
+    <button id="files" aria-expanded="true" aria-controls="fileDrawer">File ▾</button>
+    <input type="text" aria-label="Design name" id="designName" maxlength="72" /><strong id="rev"></strong>
+    <button class="primary" id="publish">Save changes</button>
+  </div>
+  <div id="fileDrawer">
+    <div class="row">
+      <button id="newDesign" aria-expanded="false">New design</button>
+      <button id="bring">Import model</button
+      ><input id="modelFile" type="file" accept=".step,.stp,.stl,.obj,.3mf,.dxf,.svg" hidden />
+      <button id="listModels">Open design</button><button id="refreshModel">Refresh</button>
+    </div>
+    <div class="row" id="templates" hidden>
+      <select id="typePick" aria-label="New design">
+        <option value="transmission">Two-speed planetary winch</option>
+        <option value="iris">Ring-operated iris</option>
+        <option value="vise">Self-centering vise</option>
+        <option value="car">Print-in-place car</option>
+        <option value="camera">Camera holder</option>
+        <option value="panel">Full-size panel</option>
+        <option value="box">Box</option>
+      </select>
+      <button id="createModel" class="primary">Create</button>
+    </div>
+    <div class="row" id="catalog" hidden>
+      <select id="designList" aria-label="Saved designs"></select
+      ><button id="loadDesign">Open selected</button>
+    </div>
+  </div>
+  <div id="note" role="status" tabindex="-1"></div>
+  <div id="work" hidden>
+    <nav id="tabs" aria-label="Design workflow">
+      <button id="designTab" aria-current="page">Design</button>
+      <button id="prepareTab">Prepare</button>
+      <button id="exportTab">Export</button>
+      <button id="openBuilds" title="Inspect, measure, pin notes and edit in Xel 3D Studio">Open Studio</button>
+      <small id="summarySize"></small>
+    </nav>
+    <div class="bench">
+      <div id="stage">
+        <div id="mapView" hidden>
+          <canvas
+            id="sheetMap"
+            aria-label="Plate layout. Select a piece in the list or on the plate."
+          ></canvas
+          ><button id="backAssembly">Show assembly</button>
+        </div>
+        <div id="visual">
+          <div id="solidScene">
+            <div class="scene">
+              <canvas
+                id="solidView"
+                aria-label="Rotate with drag, zoom with wheel, click to select a face"
+              ></canvas
+              ><small id="modelTag"></small
+              ><span class="hint">Drag to orbit · Scroll to zoom · Click a face</span>
+            </div>
+          </div>
+          <div id="assemblyScene" hidden></div>
+          <div id="cube" role="group" aria-label="View cube">
+            <button id="upper" aria-label="View from top">Top</button>
+            <button id="front" aria-label="View from front">Front</button>
+            <button id="right" aria-label="View from right">R</button>
+          </div>
+          <div class="row" id="navTools">
+            <button id="pan" aria-pressed="false" title="Drag to pan. Shift and drag works in orbit mode.">
+              Pan
+            </button>
+            <button id="zoomOut" aria-label="Zoom out">−</button
+            ><button id="zoomIn" aria-label="Zoom in">+</button>
+            <button id="fitView">Fit</button>
+            <button id="homeView">Isometric</button><button id="planView">Top view</button
+            ><button id="sideView">Front</button>
+          </div>
+        </div>
+        <div id="selection" hidden>
+          <strong id="selectedSize"></strong>
+          <div class="row" id="choose"></div>
+          <div class="row">
+            <label
+              >Material
+              <select id="stockPick" aria-label="Selection material"></select></label
+            ><button id="applyStock">Apply material</button>
+          </div>
+          <div id="pieceList" aria-label="Pieces"></div>
+        </div>
+        <div id="inspectTools">
+          <div class="row">
+            <select id="sectionAxis" aria-label="Section plane">
+              <option value="-1">Section off</option>
+              <option value="0">Section X</option>
+              <option value="1">Section Y</option>
+              <option value="2">Section Z</option>
+            </select>
+            <input type="range" id="sectionAt" aria-label="Section position" value="50" hidden />
+            <label>Explode <input id="spread" aria-label="Explode parts" type="range" value="0" /></label>
+          </div>
+          <div class="row">
+            <select id="faces" aria-label="Select face"></select
+            ><span id="faceName">No face selected</span><button id="faceEdit" hidden>Edit dimension</button
+            ><button id="guardFace" disabled>Protect face</button>
+          </div>
+        </div>
+      </div>
+      <div id="tools">
+        <div id="designTools">
+          <aside>
+            <div id="recoverPanel" hidden style="padding-bottom:12px">
+              <strong>Reverse engineering</strong>
+              <small>Measures the saved source at its original size. Changes stay separate.</small>
+              <button id="recognise">Inspect geometry</button>
+              <div id="recognitionResult" aria-live="polite"></div>
+              <button id="keepRecovered" hidden>Open STEP as new design</button>
+            </div>
+            <div id="cadPanel" hidden>
+              <strong id="cadSummary"></strong>
+              <small id="cadVolume"></small>
+              <div id="cadParams"></div>
+              <button id="cadBuild" class="primary">Rebuild and check</button>
+              <details><summary>Measured checks</summary><div id="cadChecks"></div></details>
+            </div>
+            <strong>Dimensions · mm</strong>
+            <div id="dims"></div>
+            <small id="measureHelp"></small>
+            <div class="row">
+              <button id="previewModel">Preview</button><button id="resetDraft">Reset edits</button>
+            </div>
+            <div id="guards" hidden>
+              <strong>Avoid cuts</strong>
+              <div id="pins"></div>
+              <small>Holes 1 and 2 start at front left and front right. 3 and 4 are at the back.</small>
+            </div>
+          </aside>
+
+          <details id="printObservations">
+            <summary>Print feedback</summary>
+            <p id="feedbackRevision"></p>
+            <label>Feature or failure <input id="feedbackNote" maxlength="72" placeholder="J1 socket too tight"></label>
+            <label>Measured minus nominal (mm) <input id="feedbackDelta" type="number" step="any"></label>
+            <label>Optional photo <input type="file" id="feedbackPhoto" accept="image/png,image/jpeg,image/webp"></label>
+            <div class="row"><button id="recordFeedback">Save observation</button><button id="listFeedback">Show observations</button></div>
+            <div id="observations"></div>
+          </details>
+          <details id="historyDesign" open>
+            <summary>Compare and restore</summary>
+            <div class="row">
+              <select id="past" aria-label="Earlier revision"></select
+              ><button id="compare">Compare</button><button id="openPast">Open for reprint</button
+              ><button id="restore">Restore as new</button>
+            </div>
+            <div id="changes"></div>
+            <canvas id="old" hidden aria-label="Earlier revision"></canvas>
+          </details>
+          <details id="actions">
+            <summary>Reusable commands</summary>
+            <div class="row">
+              <label for="commandTitle">Command name</label
+              ><input
+                type="text"
+                id="commandTitle"
+                maxlength="72"
+                placeholder="Name this dimension set"
+              /><button id="remember">Save command</button
+              ><select id="presets" aria-label="Saved commands"></select
+              ><button id="applyPreset">Apply and save</button>
+            </div>
+          </details>
+          <details id="refs">
+            <summary>Numbered views, photos and sketches</summary>
+            <div class="row">
+              <button id="capture">Capture model</button><button id="photo">Add reference</button
+              ><input id="photoFile" type="file" accept="image/png,image/jpeg,image/webp" hidden /><button
+                id="blank"
+              >
+                Blank sketch
+              </button>
+              <select id="pen" aria-label="Markup tool">
+                <option value="ink">Freehand</option>
+                <option value="circle">Circle</option>
+                <option value="pin">Numbered pin</option></select
+              ><button id="erase">Undo stroke</button>
+            </div>
+            <canvas id="paper" width="1050" height="600" aria-label="Reference sketch"></canvas>
+            <div class="row">
+              <label for="caption">Comment</label
+              ><input
+                type="text"
+                id="caption"
+                maxlength="72"
+                placeholder="Comment or missing measurement"
+              /><select id="missing" aria-label="Missing dimension"></select
+              ><button id="attach">Save view</button><button id="trace">Extrude last stroke</button>
+            </div>
+            <small
+              >Sketch one closed outline to create a new profile. Set its exact width, depth and height after
+              tracing.</small
+            >
+            <div class="row" id="gallery"></div>
+            <div class="row" id="answer" hidden>
+              <label id="question" for="measurement"></label
+              ><input id="measurement" type="number" step="any" min="0" placeholder="mm" /><button
+                id="answerView"
+              >
+                Apply measurement
+              </button>
+            </div>
+          </details>
+        </div>
+        <div id="prepareTools" hidden>
+          <strong id="wholeStatus"></strong><small id="machine"></small>
+          <div id="diagnosis"></div>
+          <div class="row">
+            <button id="suggest" class="primary">Suggest a split</button
+            ><button id="adjustJoint" hidden>Edit joint</button
+            ><button id="separate" hidden>Try a separate key</button
+            ><button id="toExport">Go to export</button>
+          </div>
+          <details id="printer"></details>
+          <details id="splitLab"></details>
+        </div>
+        <div id="exportTools" hidden>
+          <div id="jobPanel"></div>
+          <details id="assemblyFiles" open>
+            <summary>Assembly coordinates</summary>
+            <small id="exportScope"></small>
+            <div class="row">
+              <button hidden id="assembly3mf" class="primary">All plates 3MF</button><button hidden id="assemblyZip">Manufacturing ZIP</button><small id="archiveInfo" hidden></small>
+              <button hidden id="exportStep">Export checked STEP</button>
+              <button id="exportMesh">Export full model</button
+              ><button id="exportSelected">Export selection</button
+              ><button id="showLayout">Show plates</button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

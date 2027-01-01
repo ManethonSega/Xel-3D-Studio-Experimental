@@ -1,0 +1,58 @@
+body.showLive #root,body.showLive #studioHost{display:none!important}
+#liveBuild{color:#193531;background:#fff;--line:#d8e3df;--ink:#08645a}
+#liveBuild [hidden]{display:none!important}
+#liveBuild header{height:62px;padding:0 22px;gap:14px;margin:0;border-bottom:1px solid var(--line);font-size:13px}
+#liveBuild .brand{margin-right:auto}
+#liveBuild [data-about]{color:var(--ink);border:0}
+#liveBuild button:focus-visible,#liveBuild canvas:focus-visible{outline:3px solid #087c71;outline-offset:-3px}
+#liveBadge{display:flex;align-items:center;gap:8px;font-weight:600;background:#e6f4f0;border-radius:20px;padding:5px 13px;color:#075e56}
+#liveBadge:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+#liveBuild[data-state=failed] #liveBadge,#liveBuild[data-state=paused] #liveBadge{color:#924015;background:#fff0dd}
+#liveBuild .liveGrid{display:grid;grid-template-columns:minmax(0,1fr) clamp(284px,26vw,360px);height:clamp(520px,calc(96dvh - 62px),980px)}
+#liveBuild .liveView{position:relative;background:radial-gradient(#c9d8d5 .75px,transparent 1px) 0 0/21px 21px,linear-gradient(160deg,#f8fbfa,#ebf2f0);min-width:0}
+#liveCanvas{width:100%;height:100%;position:absolute;inset:0}
+#liveBuild .liveCaption{position:absolute;top:24px;left:26px;right:26px;pointer-events:none;overflow-wrap:anywhere}
+#liveBuild h1,#liveBuild h2{margin:0;letter-spacing:-.03em;line-height:1.24}
+#liveBuild h1{font-size:clamp(19px,2.1vw,28px);max-width:34ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#livePart{display:inline-block;font:13px ui-monospace,monospace;margin-top:8px;color:#3e5b55}
+#liveEmpty{position:absolute;inset:30% 10% 12%;display:grid;align-content:center;justify-items:center;text-align:center}
+#liveEmpty span{width:36px;height:36px;border:3px solid #c7e4dc;border-top-color:var(--ink);border-radius:50%;margin-bottom:16px}
+#liveBuild[data-state=running] #liveEmpty span,#liveBuild[data-state=waiting] #liveEmpty span{animation:xelSpin 1s linear infinite}
+@keyframes xelSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){#liveBuild #liveEmpty span{animation:none!important}}
+#liveBuild p{margin:6px 0;color:#435f5a;line-height:1.55;overflow-wrap:anywhere}
+#liveNav{position:absolute;bottom:18px;left:20px;box-shadow:0 3px 14px #18342d14;border-radius:9px;background:#fff;padding:3px}
+#liveNav button{border:0;min-width:36px;color:#104b45}
+#liveHelp{position:absolute;bottom:29px;right:20px;color:#415b56;pointer-events:none}
+#liveBuild aside{border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;min-width:0}
+#liveBuild h2{font-size:18px}
+#liveBuild .liveTop,#liveBuild .liveFoot{padding:24px 21px}
+#liveBuild .liveTop{border-bottom:1px solid var(--line)}
+#liveBuild .liveFoot{border-top:1px solid var(--line)}
+#liveBuild #liveNote{font-size:13px;margin:0 0 14px;max-height:140px;overflow:auto}
+#liveBuild #livePhase{font-weight:600;color:var(--ink);margin:9px 0 0}
+#liveLog{list-style:none;padding:14px;margin:0;overflow:auto;flex:1}
+#liveLog li{position:relative;padding-left:28px;color:#3c5650;font-size:13px;overflow-wrap:anywhere}
+#liveLog li:before{position:absolute;left:6px;top:15px;content:"";width:9px;height:9px;background:#147b6c;border-radius:50%}
+#liveLog li:not(:last-child):after{position:absolute;top:25px;bottom:-14px;left:10px;width:1px;content:"";background:#bdd9cf}
+#liveLog li:last-child:before{box-shadow:0 0 0 4px #dceee9}
+#liveLog li>*{display:block;width:100%;padding:10px 8px;text-align:left;border:none;font-size:inherit}
+#liveLog button{color:var(--ink)}
+#liveLog button[aria-current=true]{background:#e5f3ef}
+#liveLog button:after{content:"3D";float:right;font-size:11px;font-weight:650;letter-spacing:.04em}
+#liveBuild #liveCancel{color:#953825}
+@media(max-width:900px){#liveHelp{display:none}}
+@media(max-width:680px){
+ #liveBuild header{padding:0 12px;gap:5px;height:54px}
+ #liveBuild [data-about]{display:none}
+ #liveBuild .brand{font-size:15px;gap:6px}
+ #liveBuild .liveGrid{grid-template-columns:1fr;grid-template-rows:clamp(320px,47dvh,490px) minmax(316px,1fr);height:calc(97dvh - 54px)}
+ #liveBuild .liveCaption{left:16px;top:16px}
+ #liveBuild .liveTop,#liveBuild .liveFoot{padding:14px 16px}
+ #liveBuild aside{border-top:1px solid var(--line);border-left:none}
+ #liveBuild .liveTop{display:flex;align-items:center;gap:10px;justify-content:space-between}
+ #liveBuild h2{font-size:15px;flex-shrink:0}
+ #liveBuild #livePhase{margin:0;text-align:right;font-size:13px}
+ #liveLog{padding:6px 12px}
+ #liveNav{bottom:12px;left:12px}
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xel-3d-studio",
+  "version": "0.40.0",
+  "description": "Design printable parts and moving assemblies in ChatGPT Desktop. Check dimensions, test motion and export STEP, STL or 3MF on Windows and Linux.",
+  "repository": "https://github.com/ManethonSega/Xel-3D-Studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Xel 3D Studio",
+        "shortDescription": "Design and test 3D prints",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Open Xel 3D Studio and resume my last design.",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "category": "Creativity",
+        "websiteURL": "https://github.com/ManethonSega/Xel-3D-Studio/blob/main/docs/Gallery.md",
+        "supportURL": "https://github.com/ManethonSega/Xel-3D-Studio/issues",
+        "longDescription": "Describe a part, bring a sketch or open an existing model. Xel 3D Studio lets you change dimensions, inspect the geometry and prepare a print in one workspace.\n\nSelect Website below to see five workspace screenshots, including a planetary gearbox, a toy car and a self-centering vise.\n\nBuild a part that fits. Set wall thickness, hole sizes and clearances. Reopen a STEP file, measure a bore or cut a section to see inside. Save revisions so you can compare changes and return to an earlier design.\n\nTest a mechanism. Assemble a planetary gearbox, a self-centering vise or a mechanical iris. Move the joints, check where parts collide and compare how a change affects the assembly.\n\nPrepare a print. Review overhangs, reduce supports, split oversized parts and arrange them on build plates. Export STEP for CAD, STL for a mesh or 3MF for a print project.\n\nTry asking Xel to design a camera bracket with a 65 mm opening and a 6 mm pivot hole, then check whether the camera can tilt without hitting the base.\n\nOpen Xel in a local ChatGPT Desktop thread on Windows x64 or Linux x86-64. The first launch downloads the design engines. Projects stay on your computer. A separate standalone browser editor is available from the project website.",
+        "screenshots": [
+          "./assets/screenshots/Joint-gearbox.png",
+          "./assets/screenshots/Run31-Coast-workspace.png",
+          "./assets/screenshots/Run33-Linux.png",
+          "./assets/screenshots/DfAM-vise.png",
+          "./assets/screenshots/Run31-Driver-workspace.png"
+        ]
+      }
+    }
+  },
+  "homepage": "https://github.com/ManethonSega/Xel-3D-Studio",
+  "keywords": [
+    "CAD",
+    "3D printing",
+    "mechanical design",
+    "assemblies",
+    "STEP",
+    "STL",
+    "3MF"
+  ]
+}

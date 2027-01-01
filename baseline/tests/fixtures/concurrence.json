@@ -1,0 +1,78 @@
+{
+  "sources": {
+    "Carrier": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Carrier",
+      "program": "ends = cq.Workplane(\"XY\").pushPoints([(0,offset),(armLen,offset+spread)]).circle(5.5).extrude(24.4)\nrib = cq.Workplane(\"XY\").polyline([(0,offset-5),(armLen,offset+spread-5),(armLen,offset+spread+5),(0,offset+5)]).close().extrude(24.4)\narm = ends.union(rib).translate((0,0,11.5))\njournal = cq.Workplane(\"XY\").moveTo(0,offset).circle(3.5).extrude(37.4).translate((0,0,7.1))\nboss = cq.Workplane(\"XY\").moveTo(0,offset).circle(5.5).extrude(4.1).translate((0,0,35.8))\nfollower = cq.Workplane(\"XY\").moveTo(armLen,offset+spread).circle(2.6).extrude(4.2).translate((0,0,35.7))\naxle = cq.Workplane(\"XY\").box(19,19,19).edges(\"|Y\").fillet(3).translate((0,36.5,24))\nweb = cq.Workplane(\"XY\").box(16,18,4.7).edges(\"|Z\").fillet(2).translate((0,25,33.4))\nlower = cq.Workplane(\"XY\").box(14,18,4).edges(\"|Z\").fillet(2).translate((0,25,14.4))\npart = arm.union(journal).union(boss).union(follower).union(axle).union(web).union(lower)",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 37.4
+        },
+        {
+          "metric": "depth",
+          "target": 35.5
+        }
+      ],
+      "parameters": {
+        "armLen": 19,
+        "offset": 16,
+        "spread": 0
+      }
+    },
+    "Opposite": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Opposite",
+      "program": "ends = cq.Workplane(\"XY\").pushPoints([(0,offset),(armLen,offset+spread)]).circle(5.5).extrude(24.4)\nrib = cq.Workplane(\"XY\").polyline([(0,offset-5),(armLen,offset+spread-5),(armLen,offset+spread+5),(0,offset+5)]).close().extrude(24.4)\narm = ends.union(rib).translate((0,0,11.5))\njournal = cq.Workplane(\"XY\").moveTo(0,offset).circle(3.5).extrude(37.4).translate((0,0,7.1))\nboss = cq.Workplane(\"XY\").moveTo(0,offset).circle(5.5).extrude(4.1).translate((0,0,35.8))\nfollower = cq.Workplane(\"XY\").moveTo(armLen,offset+spread).circle(2.6).extrude(4.2).translate((0,0,35.7))\naxle = cq.Workplane(\"XY\").box(19,19,19).edges(\"|Y\").fillet(3).translate((0,36.5,24))\nweb = cq.Workplane(\"XY\").box(16,18,4.7).edges(\"|Z\").fillet(2).translate((0,25,33.4))\nlower = cq.Workplane(\"XY\").box(14,18,4).edges(\"|Z\").fillet(2).translate((0,25,14.4))\npositive = arm.union(journal).union(boss).union(follower).union(axle).union(web).union(lower)\npart = positive.mirror(\"XZ\")",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 37.4
+        }
+      ],
+      "parameters": {
+        "armLen": 19,
+        "offset": 16,
+        "spread": 0
+      }
+    },
+    "Link": {
+      "action": "build",
+      "engine": "cadquery",
+      "title": "Link",
+      "program": "strap = cq.Workplane(\"XY\").slot2D(span+2*spread+10,10,90).extrude(3.7)\npins = cq.Workplane(\"XY\").pushPoints([(0,span/2+spread),(0,-span/2-spread)]).circle(2.92).extrude(5)\nhandle = cq.Workplane(\"XY\").box(8,10,23).edges(\"|Z\").fillet(1.7).edges(\">Z\").fillet(1.6).translate((0,0,14))\ngrip = cq.Workplane(\"XY\").box(10,12,4).edges(\"|Z\").fillet(2).edges(\">Z\").fillet(1.4).translate((0,0,24))\npart = strap.cut(pins).union(handle).union(grip)",
+      "checks": [
+        {
+          "metric": "height",
+          "target": 26
+        },
+        {
+          "metric": "width",
+          "target": 10
+        }
+      ],
+      "parameters": {
+        "span": 32,
+        "spread": 0
+      }
+    }
+  },
+  "synthesis": {
+    "control": 0,
+    "parameter": "spread",
+    "bounds": [
+      -8,
+      8
+    ],
+    "precision": 0.05,
+    "tolerance": 0.12,
+    "concurrent": [
+      "FrontL",
+      "FrontR",
+      "RearL",
+      "RearR"
+    ]
+  }
+}

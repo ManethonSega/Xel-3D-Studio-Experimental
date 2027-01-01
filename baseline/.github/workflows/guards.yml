@@ -1,0 +1,39 @@
+name: Design brief guards and controlled revision on Windows
+on:
+  push:
+    paths: ["native/**", "tests/guard30.py", ".github/workflows/guards.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  control-tests:
+    runs-on: windows-latest
+    timeout-minutes: 50
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.4'
+          cache: false
+      - name: Build native Windows plugin
+        run: python native/build.py
+      - name: Exercise packaged Xel in an isolated profile
+        run: |
+          python -m pip install playwright lib3mf==2.5.0 numpy python-fcl==0.7.0.11 scipy shapely==2.1.2 pillow
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/guard31.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -u tests/guard30.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: Xel-guard-replay
+          path: |
+            build/Restored.png
+            build/Run30-Tide-*
+          if-no-files-found: error
