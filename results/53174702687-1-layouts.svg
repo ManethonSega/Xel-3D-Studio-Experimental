@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="355" viewBox="0 0 1250 355" role="img">
+<title>Five selected linkages at 30 degrees on the same scale</title>
+<rect width="1250" height="355" fill="#101e2c"/>
+<g font-family="system-ui, sans-serif" fill="#f3f6f7">
+<text x="28" y="36" font-size="21" font-weight="650">E1   /   Five retained layouts</text>
+<text x="1220" y="36" font-size="15" fill="#bed0dd" text-anchor="end">30° input angle     ·     shared scale     ·     mm</text>
+<g transform="translate(125,0)"><text y="73" text-anchor="middle" font-size="17" font-weight="600">#535</text>
+<g transform="translate(-81.1495,223) scale(2.14,-2.14)">
+<path d="M0 0 H64.37422" stroke="#abbaCA" stroke-width="0.7" stroke-dasharray="2 2"/>
+<g transform="translate(0,0) rotate(29.999999999999996)"><rect x="-4.82737" y="-4.82737" width="33.738420000000005" height="9.65474" fill="#ee9455" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(20.85707869661521,12.04184) rotate(32.45859213660104)"><rect x="-4.82737" y="-4.82737" width="74.81815" height="9.65474" fill="#40b8b2" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(64.37422,0) rotate(76.29362936460862)"><rect x="-4.82737" y="-4.82737" width="58.04721000000001" height="9.65474" fill="#98aee7" stroke="#102231" stroke-width=".45"/></g>
+<circle cx="0" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="64.37422" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="20.85707869661521" cy="12.04184" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="75.84063041133628" cy="47.01438699993545" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+</g>
+<text x="-94" y="267" font-size="15" fill="#b9cedd">Travel</text><text x="94" y="267" text-anchor="end" font-size="15">19.46 mm</text>
+<text x="-94" y="295" font-size="15" fill="#b9cedd">Deflection</text><text x="94" y="295" text-anchor="end" font-size="15">0.130 mm</text>
+<text x="-94" y="323" font-size="15" fill="#b9cedd">Blank</text><text x="94" y="323" text-anchor="end" font-size="15">1.01 cm³</text>
+</g>
+<g transform="translate(375,0)"><text y="73" text-anchor="middle" font-size="17" font-weight="600">#567</text>
+<g transform="translate(-79.8149,223) scale(2.14,-2.14)">
+<path d="M0 0 H58.94935" stroke="#abbaCA" stroke-width="0.7" stroke-dasharray="2 2"/>
+<g transform="translate(0,0) rotate(29.999999999999996)"><rect x="-6.36185" y="-6.36185" width="37.05879" height="12.7237" fill="#ee9455" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(21.07480614338066,12.167545) rotate(34.602856839625254)"><rect x="-6.36185" y="-6.36185" width="77.74383999999999" height="12.7237" fill="#40b8b2" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(58.94935,0) rotate(72.32440493779205)"><rect x="-6.36185" y="-6.36185" width="64.24759" height="12.7237" fill="#98aee7" stroke="#102231" stroke-width=".45"/></g>
+<circle cx="0" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="58.94935" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="21.07480614338066" cy="12.167545" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="74.59340705660723" cy="49.09149335212484" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+</g>
+<text x="-94" y="267" font-size="15" fill="#b9cedd">Travel</text><text x="94" y="267" text-anchor="end" font-size="15">19.98 mm</text>
+<text x="-94" y="295" font-size="15" fill="#b9cedd">Deflection</text><text x="94" y="295" text-anchor="end" font-size="15">0.026 mm</text>
+<text x="-94" y="323" font-size="15" fill="#b9cedd">Blank</text><text x="94" y="323" text-anchor="end" font-size="15">3.26 cm³</text>
+</g>
+<g transform="translate(625,0)"><text y="73" text-anchor="middle" font-size="17" font-weight="600">#863</text>
+<g transform="translate(-80.3757,223) scale(2.14,-2.14)">
+<path d="M0 0 H59.27011" stroke="#abbaCA" stroke-width="0.7" stroke-dasharray="2 2"/>
+<g transform="translate(0,0) rotate(29.999999999999996)"><rect x="-3.739165" y="-3.739165" width="30.62294" height="7.47833" fill="#ee9455" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(20.043820220683358,11.572305) rotate(31.4895189725753)"><rect x="-3.739165" y="-3.739165" width="72.06294999999999" height="7.47833" fill="#40b8b2" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(59.27011,0) rotate(70.72160071675248)"><rect x="-3.739165" y="-3.739165" width="55.47746" height="7.47833" fill="#98aee7" stroke="#102231" stroke-width=".45"/></g>
+<circle cx="0" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="59.27011" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="20.043820220683358" cy="11.572305" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="75.11743329887767" cy="45.30760228722934" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+</g>
+<text x="-94" y="267" font-size="15" fill="#b9cedd">Travel</text><text x="94" y="267" text-anchor="end" font-size="15">19.78 mm</text>
+<text x="-94" y="295" font-size="15" fill="#b9cedd">Deflection</text><text x="94" y="295" text-anchor="end" font-size="15">0.134 mm</text>
+<text x="-94" y="323" font-size="15" fill="#b9cedd">Blank</text><text x="94" y="323" text-anchor="end" font-size="15">1.35 cm³</text>
+</g>
+<g transform="translate(875,0)"><text y="73" text-anchor="middle" font-size="17" font-weight="600">#377</text>
+<g transform="translate(-80.1617,223) scale(2.14,-2.14)">
+<path d="M0 0 H58.78801" stroke="#abbaCA" stroke-width="0.7" stroke-dasharray="2 2"/>
+<g transform="translate(0,0) rotate(29.999999999999996)"><rect x="-5.8922" y="-5.8922" width="35.249840000000006" height="11.7844" fill="#ee9455" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(20.321667150979522,11.73272) rotate(29.120097751422765)"><rect x="-5.8922" y="-5.8922" width="74.27949000000001" height="11.7844" fill="#40b8b2" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(58.78801,0) rotate(69.0576722991184)"><rect x="-5.8922" y="-5.8922" width="56.910869999999996" height="11.7844" fill="#98aee7" stroke="#102231" stroke-width=".45"/></g>
+<circle cx="0" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="58.78801" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="20.321667150979522" cy="11.73272" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="74.91747629735391" cy="42.14544591795683" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+</g>
+<text x="-94" y="267" font-size="15" fill="#b9cedd">Travel</text><text x="94" y="267" text-anchor="end" font-size="15">20.61 mm</text>
+<text x="-94" y="295" font-size="15" fill="#b9cedd">Deflection</text><text x="94" y="295" text-anchor="end" font-size="15">0.046 mm</text>
+<text x="-94" y="323" font-size="15" fill="#b9cedd">Blank</text><text x="94" y="323" text-anchor="end" font-size="15">1.88 cm³</text>
+</g>
+<g transform="translate(1125,0)"><text y="73" text-anchor="middle" font-size="17" font-weight="600">#428</text>
+<g transform="translate(-83.9685,223) scale(2.14,-2.14)">
+<path d="M0 0 H65.0864" stroke="#abbaCA" stroke-width="0.7" stroke-dasharray="2 2"/>
+<g transform="translate(0,0) rotate(29.999999999999996)"><rect x="-6.16256" y="-6.16256" width="37.22688" height="12.32512" fill="#ee9455" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(21.565556758943185,12.45088) rotate(28.89831056492009)"><rect x="-6.16256" y="-6.16256" width="77.32921" height="12.32512" fill="#40b8b2" stroke="#102231" stroke-width=".45"/></g>
+<g transform="translate(65.0864,0) rotate(73.02613517668749)"><rect x="-6.16256" y="-6.16256" width="58.18750999999999" height="12.32512" fill="#98aee7" stroke="#102231" stroke-width=".45"/></g>
+<circle cx="0" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="65.0864" cy="0" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="21.565556758943185" cy="12.45088" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+<circle cx="78.47525795801499" cy="43.864533499083265" r="2.5" fill="#101e2c" stroke="#f6fffe" stroke-width=".45"/>
+</g>
+<text x="-94" y="267" font-size="15" fill="#b9cedd">Travel</text><text x="94" y="267" text-anchor="end" font-size="15">21.21 mm</text>
+<text x="-94" y="295" font-size="15" fill="#b9cedd">Deflection</text><text x="94" y="295" text-anchor="end" font-size="15">0.042 mm</text>
+<text x="-94" y="323" font-size="15" fill="#b9cedd">Blank</text><text x="94" y="323" text-anchor="end" font-size="15">2.34 cm³</text>
+</g>
+</g></svg>
