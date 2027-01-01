@@ -27,7 +27,7 @@ These are medians of three timed rounds per system. Small differences between co
 
 ## What was validated
 
-The two sets of five per brief produced 30 plate evaluations per host covering 25 distinct brief and candidate pairs. The audit checked 60 retained plate packages across both hosts. 10 of 30 paired 3MF model XML entries were byte-identical. Estimated print times differed by up to 349 seconds between systems. Both estimates are retained.
+The two sets of five per brief produced 30 plate evaluations per host covering 25 distinct brief and candidate pairs. The audit checked 60 retained plate packages across both hosts. 10 of 30 paired 3MF model XML entries were byte-identical. Estimated print times differed by up to 349 seconds between systems. Both estimates and the [identical-input retests](verification.md) are retained.
 
 The design spaces are a three-moving-link mechanism, five cross-section types for a cantilever and an 85 mL vessel with variable radii. Results concern constrained parametric exploration. These are engineering screening models. No physical load test, print, leakage test or production deployment took place.
 
