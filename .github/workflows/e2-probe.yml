@@ -1,0 +1,43 @@
+name: E2 geometry environment
+on:
+  push:
+    paths: ['.github/workflows/e2-probe.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adapters:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: e2/requirements.txt
+      - run: python -m pip install -r e2/requirements.txt
+      - name: Confirm native libraries and execute a minimal solid or triangle
+        shell: bash
+        run: |
+          python - <<'PY'
+          import importlib.metadata as m
+          import cadquery as cq, build123d as bd, manifold3d as mf
+          from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox
+          from CGAL.CGAL_Kernel import Point_2
+          from CGAL.CGAL_Triangulation_2 import Constrained_Delaunay_triangulation_2
+          for p in ['cadquery','cadquery-ocp','build123d','manifold3d','cgal']: print(p,m.version(p))
+          print(cq.Shape.cast(BRepPrimAPI_MakeBox(1.,2.,3.).Shape()).Volume(),cq.Workplane().box(1,2,3).val().Volume(),bd.Box(1,2,3).volume)
+          a=mf.Manifold.cube((5.,5.,2.))-mf.Manifold.cylinder(4.,1.,1.,64).translate((2.,2.,-1.))
+          print(a.volume(),a.to_mesh().tri_verts.shape)
+          ct=Constrained_Delaunay_triangulation_2()
+          ps=[ct.insert(Point_2(x,y)) for x,y in [(0.,0.),(1.,0.),(0.,1.)]]
+          for i in range(3): ct.insert_constraint(ps[i-1],ps[i])
+          print('CGAL faces',[[f.vertex(j).point().x() for j in range(3)] for f in ct.finite_faces()])
+          PY
