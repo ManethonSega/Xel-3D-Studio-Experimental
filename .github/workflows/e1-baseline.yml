@@ -1,0 +1,37 @@
+name: E1 baseline
+on:
+  push:
+    paths: ['.github/workflows/e1-baseline.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Preserve Xel history and freeze the original tree under baseline
+        shell: bash
+        env:
+          BASE: 37f5ca36058468fcdbf282f654da2dfbcbe9504a
+        run: |
+          set -eu
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! test -d baseline; then
+            git -c http.https://github.com/.extraheader= fetch --no-tags https://github.com/ManethonSega/Xel-3D-Studio.git "$BASE"
+            test "$(git rev-parse FETCH_HEAD)" = "$BASE"
+            git read-tree --prefix=baseline/ "$BASE"
+            TREE=$(git write-tree)
+            test "$(git rev-parse "$TREE:baseline")" = "$(git rev-parse "$BASE^{tree}")"
+            COMMIT=$(git commit-tree "$TREE" -p HEAD -p "$BASE" -m "Import pinned Xel 0.40.0 and complete parent history without enabling production workflows")
+            git push origin "$COMMIT:refs/heads/main"
+          fi
+      - name: Inspect toolchain release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/anomalyco/blood/releases/tags/v0.0.30 --jq '.assets[]|[.name,.digest]|@tsv'
