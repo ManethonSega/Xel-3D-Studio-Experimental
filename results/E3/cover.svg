@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1010" width="1240" height="1010" role="img">
+<title>Fifteen shortlisted designs, same scale within each row</title>
+<rect width="1240" height="1010" fill="#f3f5f6"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="44" text-anchor="start" font-weight="700" font-size="28" fill="#162c44">E3   /   Five options for mixed priorities</text>
+<text x="1206" y="43" text-anchor="end" font-weight="600" font-size="14" fill="#49647a">SEED 3101     /     DIMENSIONS IN MM</text>
+<text x="32" y="90" text-anchor="start" font-weight="700" font-size="20" fill="#156b89">01     Linkages at the starting pose</text>
+<text x="1206" y="90" text-anchor="end" font-weight="400" font-size="15" fill="#415468">Measured travel between endpoints</text>
+<rect x="33" y="108" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="146" y="135" text-anchor="middle" font-weight="700" font-size="16" fill="#156b89">Balanced</text>
+<g transform="translate(62,268) scale(2.08,-2.08)">
+<path d="M0 0H58.0" fill="none" stroke="#8ba0b1" stroke-dasharray="2 2"/>
+<g transform="translate(0.0 0.0) rotate(29.999999999999993)"><rect x="-5.45" y="-5.45" width="35.9" height="10.9" fill="#efad45" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(21.65063509461097 12.499999999999998) rotate(22.37927074321303)"><rect x="-5.45" y="-5.45" width="76.9" height="10.9" fill="#237e9b" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(58.0 0.0) rotate(56.7399915682717)"><rect x="-5.45" y="-5.45" width="55.9" height="10.9" fill="#384969" stroke="#17334b" stroke-width=".34"/></g>
+<circle cx="0.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="58.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="21.65063509461097" cy="12.499999999999998" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="82.67976866615086" cy="37.62856652312546" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+</g>
+<text x="146" y="319" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">25.34 mm travel</text>
+<text x="146" y="341" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 2510   /   5.16 cm³ solid</text>
+<rect x="270" y="108" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="383" y="135" text-anchor="middle" font-weight="700" font-size="16" fill="#156b89">Option 2</text>
+<g transform="translate(299,268) scale(2.08,-2.08)">
+<path d="M0 0H58.0" fill="none" stroke="#8ba0b1" stroke-dasharray="2 2"/>
+<g transform="translate(0.0 0.0) rotate(29.999999999999993)"><rect x="-6.5" y="-6.5" width="38.0" height="13.0" fill="#efad45" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(21.65063509461097 12.499999999999998) rotate(22.786114678883834)"><rect x="-6.5" y="-6.5" width="78.8" height="13.0" fill="#237e9b" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(58.0 0.0) rotate(57.37459309738828)"><rect x="-6.5" y="-6.5" width="58.100000000000016" height="13.0" fill="#384969" stroke="#17334b" stroke-width=".34"/></g>
+<circle cx="0.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="58.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="21.65063509461097" cy="12.499999999999998" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="82.31540811705646" cy="37.98382455863266" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+</g>
+<text x="383" y="319" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">25.15 mm travel</text>
+<text x="383" y="341" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 2776   /   7.98 cm³ solid</text>
+<rect x="507" y="108" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="620" y="135" text-anchor="middle" font-weight="700" font-size="16" fill="#156b89">Option 3</text>
+<g transform="translate(536,268) scale(2.08,-2.08)">
+<path d="M0 0H58.8" fill="none" stroke="#8ba0b1" stroke-dasharray="2 2"/>
+<g transform="translate(0.0 0.0) rotate(29.999999999999996)"><rect x="-4.4" y="-4.4" width="33.400000000000006" height="8.8" fill="#efad45" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(21.304224933097192 12.299999999999999) rotate(23.55463996154575)"><rect x="-4.4" y="-4.4" width="74.8" height="8.8" fill="#237e9b" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(58.8 0.0) rotate(59.25462835117558)"><rect x="-4.4" y="-4.4" width="53.80000000000001" height="8.8" fill="#384969" stroke="#17334b" stroke-width=".34"/></g>
+<circle cx="0.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="58.8" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="21.304224933097192" cy="12.299999999999999" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="81.80506477143349" cy="38.675146992120794" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+</g>
+<text x="620" y="319" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">24.27 mm travel</text>
+<text x="620" y="341" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 3681   /   3.92 cm³ solid</text>
+<rect x="744" y="108" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="857" y="135" text-anchor="middle" font-weight="700" font-size="16" fill="#156b89">Option 4</text>
+<g transform="translate(773,268) scale(2.08,-2.08)">
+<path d="M0 0H58.0" fill="none" stroke="#8ba0b1" stroke-dasharray="2 2"/>
+<g transform="translate(0.0 0.0) rotate(29.999999999999996)"><rect x="-6.5" y="-6.5" width="34.6" height="13.0" fill="#efad45" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(18.706148721743876 10.799999999999999) rotate(29.500749484727805)"><rect x="-6.5" y="-6.5" width="76.5" height="13.0" fill="#237e9b" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(58.0 0.0) rotate(69.20883498404372)"><rect x="-6.5" y="-6.5" width="58.00000000000001" height="13.0" fill="#384969" stroke="#17334b" stroke-width=".34"/></g>
+<circle cx="0.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="58.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="18.706148721743876" cy="10.799999999999999" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="73.973326381514" cy="42.0696190178807" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+</g>
+<text x="857" y="319" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">19.00 mm travel</text>
+<text x="857" y="341" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 2003   /   6.24 cm³ solid</text>
+<rect x="981" y="108" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="1094" y="135" text-anchor="middle" font-weight="700" font-size="16" fill="#156b89">Option 5</text>
+<g transform="translate(1010,268) scale(2.08,-2.08)">
+<path d="M0 0H58.0" fill="none" stroke="#8ba0b1" stroke-dasharray="2 2"/>
+<g transform="translate(0.0 0.0) rotate(29.999999999999993)"><rect x="-6.35" y="-6.35" width="37.7" height="12.7" fill="#efad45" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(21.65063509461097 12.499999999999998) rotate(22.37927074321303)"><rect x="-6.35" y="-6.35" width="78.7" height="12.7" fill="#237e9b" stroke="#17334b" stroke-width=".34"/></g>
+<g transform="translate(58.0 0.0) rotate(56.7399915682717)"><rect x="-6.35" y="-6.35" width="57.7" height="12.7" fill="#384969" stroke="#17334b" stroke-width=".34"/></g>
+<circle cx="0.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="58.0" cy="0.0" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="21.65063509461097" cy="12.499999999999998" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+<circle cx="82.67976866615086" cy="37.62856652312546" r="2.5" fill="#fff" stroke="#17334b" stroke-width=".45"/>
+</g>
+<text x="1094" y="319" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">25.34 mm travel</text>
+<text x="1094" y="341" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1237   /   14.65 cm³ solid</text>
+<text x="32" y="392" text-anchor="start" font-weight="700" font-size="20" fill="#126b5c">02     Arm cross-sections</text>
+<text x="1206" y="392" text-anchor="end" font-weight="400" font-size="15" fill="#415468">Deflection under the vertical load</text>
+<rect x="33" y="410" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="146" y="437" text-anchor="middle" font-weight="700" font-size="16" fill="#126b5c">Balanced</text>
+<g transform="translate(146,522) scale(6.32)">
+<rect x="-11.0" y="-11.0" width="22.0" height="22.0" fill="#126b5c"/>
+<rect x="-9.8" y="-9.8" width="19.6" height="19.6" fill="white"/>
+</g>
+<text x="146" y="621" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">box  ·  0.158 mm</text>
+<text x="146" y="643" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1493   /   7.99 cm³ solid</text>
+<rect x="270" y="410" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="383" y="437" text-anchor="middle" font-weight="700" font-size="16" fill="#126b5c">Option 2</text>
+<g transform="translate(383,522) scale(6.32)">
+<rect x="-11.0" y="-11.0" width="22.0" height="22.0" fill="#126b5c"/>
+<rect x="-7.8" y="-7.8" width="15.6" height="15.6" fill="white"/>
+</g>
+<text x="383" y="621" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">box  ·  0.078 mm</text>
+<text x="383" y="643" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1670   /   19.25 cm³ solid</text>
+<rect x="507" y="410" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="620" y="437" text-anchor="middle" font-weight="700" font-size="16" fill="#126b5c">Option 3</text>
+<g transform="translate(620,522) scale(6.32)">
+<rect x="-0.6" y="-11.0" width="1.2" height="22.0" fill="#126b5c"/>
+<rect x="-11.0" y="-11.0" width="22.0" height="1.2" fill="#126b5c"/>
+<rect x="-11.0" y="9.8" width="22.0" height="1.2" fill="#126b5c"/>
+</g>
+<text x="620" y="621" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">I  ·  0.177 mm</text>
+<text x="620" y="643" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1194   /   6.11 cm³ solid</text>
+<rect x="744" y="410" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="857" y="437" text-anchor="middle" font-weight="700" font-size="16" fill="#126b5c">Option 4</text>
+<g transform="translate(857,522) scale(6.32)">
+<rect x="-11.0" y="-11.0" width="22.0" height="22.0" fill="#126b5c"/>
+</g>
+<text x="857" y="621" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">solid  ·  0.059 mm</text>
+<text x="857" y="643" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1204   /   38.72 cm³ solid</text>
+<rect x="981" y="410" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="1094" y="437" text-anchor="middle" font-weight="700" font-size="16" fill="#126b5c">Option 5</text>
+<g transform="translate(1094,522) scale(6.32)">
+<rect x="-11.0" y="-11.0" width="22.0" height="22.0" fill="#126b5c"/>
+<rect x="-9.2" y="-9.2" width="18.4" height="18.4" fill="white"/>
+</g>
+<text x="1094" y="621" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">box  ·  0.115 mm</text>
+<text x="1094" y="643" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 1146   /   11.64 cm³ solid</text>
+<text x="32" y="694" text-anchor="start" font-weight="700" font-size="20" fill="#9c5028">03     Vessel sections</text>
+<text x="1206" y="694" text-anchor="end" font-weight="400" font-size="15" fill="#415468">Height including the base</text>
+<rect x="33" y="712" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="146" y="739" text-anchor="middle" font-weight="700" font-size="16" fill="#9c5028">Balanced</text>
+<g transform="translate(146,898) scale(1.58,-1.58)">
+<polygon fill="#9c5028" points="-29.8000,0.0000 29.8000,0.0000 29.8000,2.4000 29.8000,12.8500 29.4000,23.3000 25.2000,33.7500 17.8000,44.2000 -17.8000,44.2000 -25.2000,33.7500 -29.4000,23.3000 -29.8000,12.8500 -29.8000,2.4000"/>
+<polygon fill="#e1f1f3" points="28.0000,2.4000 28.0000,12.8500 27.6000,23.3000 23.4000,33.7500 16.0000,44.2000 -16.0000,44.2000 -23.4000,33.7500 -27.6000,23.3000 -28.0000,12.8500 -28.0000,2.4000"/>
+</g>
+<text x="146" y="923" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">44.2 mm tall</text>
+<text x="146" y="945" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 3213   /   19.06 cm³ solid</text>
+<rect x="270" y="712" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="383" y="739" text-anchor="middle" font-weight="700" font-size="16" fill="#9c5028">Option 2</text>
+<g transform="translate(383,898) scale(1.58,-1.58)">
+<polygon fill="#9c5028" points="-20.1000,0.0000 20.1000,0.0000 20.1000,2.4000 20.0000,24.5000 20.0000,46.6000 18.2000,68.7000 17.8000,90.8000 -17.8000,90.8000 -18.2000,68.7000 -20.0000,46.6000 -20.0000,24.5000 -20.1000,2.4000"/>
+<polygon fill="#e1f1f3" points="18.3000,2.4000 18.2000,24.5000 18.2000,46.6000 16.4000,68.7000 16.0000,90.8000 -16.0000,90.8000 -16.4000,68.7000 -18.2000,46.6000 -18.2000,24.5000 -18.3000,2.4000"/>
+</g>
+<text x="383" y="923" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">90.8 mm tall</text>
+<text x="383" y="945" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 952   /   21.43 cm³ solid</text>
+<rect x="507" y="712" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="620" y="739" text-anchor="middle" font-weight="700" font-size="16" fill="#9c5028">Option 3</text>
+<g transform="translate(620,898) scale(1.58,-1.58)">
+<polygon fill="#9c5028" points="-19.2000,0.0000 19.2000,0.0000 19.2000,2.4000 28.1000,14.6000 27.2000,26.8000 26.9000,39.0000 17.8000,51.2000 -17.8000,51.2000 -26.9000,39.0000 -27.2000,26.8000 -28.1000,14.6000 -19.2000,2.4000"/>
+<polygon fill="#e1f1f3" points="17.4000,2.4000 26.3000,14.6000 25.4000,26.8000 25.1000,39.0000 16.0000,51.2000 -16.0000,51.2000 -25.1000,39.0000 -25.4000,26.8000 -26.3000,14.6000 -17.4000,2.4000"/>
+</g>
+<text x="620" y="923" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">51.2 mm tall</text>
+<text x="620" y="945" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 2783   /   16.18 cm³ solid</text>
+<rect x="744" y="712" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="857" y="739" text-anchor="middle" font-weight="700" font-size="16" fill="#9c5028">Option 4</text>
+<g transform="translate(857,898) scale(1.58,-1.58)">
+<polygon fill="#9c5028" points="-23.5000,0.0000 23.5000,0.0000 23.5000,2.4000 23.5000,17.7000 23.3000,33.0000 23.7000,48.3000 17.8000,63.6000 -17.8000,63.6000 -23.7000,48.3000 -23.3000,33.0000 -23.5000,17.7000 -23.5000,2.4000"/>
+<polygon fill="#e1f1f3" points="21.7000,2.4000 21.7000,17.7000 21.5000,33.0000 21.9000,48.3000 16.0000,63.6000 -16.0000,63.6000 -21.9000,48.3000 -21.5000,33.0000 -21.7000,17.7000 -21.7000,2.4000"/>
+</g>
+<text x="857" y="923" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">63.6 mm tall</text>
+<text x="857" y="945" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 2852   /   19.31 cm³ solid</text>
+<rect x="981" y="712" width="226" height="248" rx="9" fill="#fff" stroke="#d9e0e6"/>
+<text x="1094" y="739" text-anchor="middle" font-weight="700" font-size="16" fill="#9c5028">Option 5</text>
+<g transform="translate(1094,898) scale(1.58,-1.58)">
+<polygon fill="#9c5028" points="-21.8000,0.0000 21.8000,0.0000 21.8000,2.4000 29.8000,13.5500 29.8000,24.7000 25.5000,35.8500 17.8000,47.0000 -17.8000,47.0000 -25.5000,35.8500 -29.8000,24.7000 -29.8000,13.5500 -21.8000,2.4000"/>
+<polygon fill="#e1f1f3" points="20.0000,2.4000 28.0000,13.5500 28.0000,24.7000 23.7000,35.8500 16.0000,47.0000 -16.0000,47.0000 -23.7000,35.8500 -28.0000,24.7000 -28.0000,13.5500 -20.0000,2.4000"/>
+</g>
+<text x="1094" y="923" text-anchor="middle" font-weight="600" font-size="16" fill="#162c44">47.0 mm tall</text>
+<text x="1094" y="945" text-anchor="middle" font-weight="400" font-size="13" fill="#53677c">ID 3833   /   16.36 cm³ solid</text>
+<text x="32" y="998" text-anchor="start" font-weight="400" font-size="14" fill="#53677c">Same scale within each row. Material volumes describe the CAD solids before slicing.</text>
+</g></svg>
