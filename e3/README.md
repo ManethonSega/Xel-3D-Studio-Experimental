@@ -36,6 +36,10 @@ A panel of 64 weight vectors evaluates both search strategies on the full feasib
 
 The [CAD checks](models.py) use analytical volumes, actual cylinder locations and sizes, arm section moments and vessel ring positions, with adaptive volume integration for arm and vessel solids. [Slicing](slicing.py) uses a coarse preview mesh and a separate fine mesh, with a shared STL and 3MF index. The print material assumption is 1.24 g/cm³ at €20/kg. The 0.4 mm nozzle, 0.2 mm layers, 15% infill and three perimeters define a generic comparison profile. Arms stand on their section, vessels on their base, and the links lie flat separately. Slicing one common set per selector and host avoids attributing the same slicer work to six different languages. Filament and time inform comparison after screening. They are not direct search objectives. No print or physical certification is claimed.
 
+## Matched slicing retest
+
+The Windows and Linux timing estimates differed for four vessel designs. [The follow-up](recheck.py) uses the original plate bytes from both sources, twice each on both hosts. [The surface audit](surfaces.py) checks the saved STL files with bidirectional nearest-surface sampling. It does not depend on triangle ordering. The reported distances are sampled values. They are separate from the CAD solid volume, dimensions and axis checks.
+
 ## Reproduction and isolation
 
 Run the E3 compare and delivery workflows in this experimental repository. The coverage follow-up replays the pinned comparison archive 53214054485. The report job verifies the committed files before publishing. The same workloads run on Windows Server 2025 and Ubuntu 24.04 with two logical CPUs, single-thread BLAS and OpenMP settings, and Python 3.12. The comparison uses seed 3199 for a separate warm-up. Numerical medians span three seeds. Delivery medians use the same seed across three timed rounds after warm-up. These short hosted trials do not reliably distinguish near ties.
@@ -50,6 +54,7 @@ E2_OUT=out3/compare python e3/compare.py
 E2_OUT=out3/delivery python e3/delivery.py
 E2_OUT=out3/delivery python e3/slicing.py
 E2_OUT=out3/cover python e3/cover.py
+E2_OUT=out3/recheck python e3/recheck.py
 python e3/report.py
 ```
 

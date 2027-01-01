@@ -1,5 +1,40 @@
 # Xel 3D Studio Experimental
 
+## E3 · Finding and comparing five design alternatives
+
+**Which five designs should Xel show?** E3 tested a linkage, a load-bearing arm and an 85 mL vessel. Each search evaluated 4,096 unique candidates for one brief. Windows and Linux ran all six numerical implementations. All six agreed on feasibility, the non-dominated alternatives and the five selected IDs for every matched search.
+
+[Full E3 report](results/E3/summary.md) · [Search quality](results/E3/quality.md) · [Speed by brief](results/E3/speed.md) · [STEP, STL and 3MF models](results/E3/finalists.md) · [Cross-platform audit](results/E3/verification.md) · [Code and method](e3/README.md)
+
+### How well did the five represent the available choices?
+
+With identical budgets and the same shortlist method, adaptive search beat uniform random sampling in 1,948 of 2,304 paired preference comparisons, tied 93 and lost 263. This follow-up used 256 test profiles across three briefs and three seeds. The two platforms produced the same decisions and count only once.
+
+A separate comparison held the adaptive catalogue fixed. Keeping the balanced design and choosing four others to cover varied priorities reduced the average score gap from the full frontier by **59.5%** compared with five fixed priorities. It improved 885 cases, tied 1,090 and worsened 329. The recommendation is to show the mixed set when priorities remain open and let the user return to the full frontier for a specific need.
+
+![Fifteen alternatives drawn from the archived dimensions](results/E3/cover.svg)
+
+### Speed at identical output
+
+Each timed round searched 12,288 designs across the three briefs and returned 15 verified STEP results with the original fixed priorities. The table shows medians of three rounds in milliseconds. Each method used the same E2 profile construction and warm worker pool. The timings exclude common slicing and the coverage follow-up.
+
+| Numerical implementation | Windows | Linux |
+| --- | ---: | ---: |
+| Xel control | 1,592.21 | 1,190.90 |
+| Python | 1,706.44 | 1,434.66 |
+| NumPy | 609.58 | 410.74 |
+| Go | 596.82 | 372.41 |
+| Rust | 563.89 | 362.38 |
+| Blood | 563.38 | 360.89 |
+
+Blood and Rust finished within 1.5 ms of one another on both systems. Their three-round ranges overlap. The NumPy workflow took about 46 ms more on Windows and 50 ms more on Linux than Blood. The largest numerical gains came from the motion task.
+
+### A practical trade-off
+
+In the fixed arm set, design 3197 used an estimated 5.65 g of filament and took 52 minutes to print in the slicer. Design 1493 used 9.55 g but sliced to a shorter estimated print of 48 minutes 32 seconds. Its predicted vertical deflection was 0.158 mm compared with 0.527 mm. These predictions assume homogeneous solid sections. The slicing profile used 15% infill. Physical performance and fit remain untested.
+
+The [CSV](results/E3/finalists.csv) lists both platforms’ estimates. The largest difference was 349 seconds on vessel 952. In 32 repeat slices of eight archived files, both systems reproduced the estimate for each file exactly. The difference followed the exported 3MF. Use the same 3MF bytes for a direct slicer comparison. The [audit](results/E3/verification.md) preserves the initial failed slicer invocation and the corrected runs. E3 does not install or change the production plugin.
+
 ## E2 · Comparing 1,000 designs and delivering five verified STEP layouts
 
 **Optimise CAD first.** With the same NumPy calculations, extruding the two bores with each profile and using a warm two-worker pool cut total fresh-build time by 35.6% on Windows and 35.4% on Linux. Reusing the five unchanged files saved 62.5% and 54.3% on repeats. Each repeat includes a new search and a full check of all five reopened layouts.

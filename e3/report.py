@@ -3,6 +3,7 @@ from statistics import median
 import csv
 from audit import *
 from diagrams import svg
+from surfaces import compare_meshes
 
 NAMES=['Xel control','Python','NumPy','Go','Rust','Blood']
 BRIEFS=dict(motion='Linkage',arm='Arm',vessel='Vessel')
@@ -160,7 +161,7 @@ def exchanges():
       'The audit recomputes feasible sets, Pareto fronts, weighted choices, profile comparisons and coverage selections from the saved numerical archives. It compares all six numerical result matrices between systems and against the analytical reference. Every retained plate is checked against its STEP geometry, STL triangles and 3MF mesh. Changed STEP files are remeasured, and unchanged files must retain their bytes. Both execution jobs also challenge the cache with mismatched geometry in each direction.',
       '',f'{count} archived files matched their recorded SHA-256 digests, including failed attempts. Metrics below use successful runs only.','',
       '## PrusaSlicer estimates','',
-      'A shared model can receive a different time estimate on different platforms. The table shows every nonzero time difference. The XML comparison uses the uncompressed 3D model entry, so ZIP creation time is irrelevant. Coordinate differences are the maximum absolute difference in corresponding STL coordinates when the triangle order matches. An ordering difference alone can increase that value. These times are estimates, not physical measurements.']
+      'A shared model can receive a different time estimate on different platforms. The table shows every nonzero time difference. The XML comparison uses the uncompressed 3D model entry, so ZIP creation time is irrelevant. For surface distance we project points from one mesh onto the nearest triangle of the other mesh with VTK, then reverse direction. This avoids comparing unrelated triangles by their file position. These times are estimates, not physical measurements.']
     table_rows=[];deltas=[];unique=set()
     for kind in KINDS:
         for task in TASKS:
@@ -176,16 +177,38 @@ def exchanges():
                     match=xml(w)==xml(l)
                     disp=0.
                     for j in range(a['solids']):
-                        x,y=[stl_read(z.read(f'{i}/part{j}.stl')) for z in pair]
-                        if x.shape!=y.shape:disp=None;break
-                        disp=max(disp,float(np.max(abs(x-y))))
+                        x,y=[z.read(f'{i}/part{j}.stl') for z in pair]
+                        disp=max(disp,compare_meshes(x,y,stl_read))
                     dt=abs(a['seconds']-b['seconds'])
                     dm=abs(a['grams']-b['grams'])
                     deltas.append((dt,dm,match,disp))
                     if dt:
                         table_rows.append([KINDS[kind],BRIEFS[task],a['id'],a['seconds'],b['seconds'],dt,
                                            'same' if match else 'different',f'{disp:.4g}' if disp is not None else 'different count',f'{dm:.6f}'])
-    lines+=table(['Selector','Brief','ID','Win s','Linux s','Delta s','3MF XML','STL delta (mm)','Mass delta (g)'],table_rows)
+    lines+=table(['Selector','Brief','ID','Win s','Linux s','Delta s','3MF XML','Surface sample (mm)','Mass delta (g)'],table_rows)
+    worst=max(v[3] for v in deltas)
+    lines+=['Across all 30 paired plates, the largest sampled surface distance was '+f'{worst:.7g}'+' mm. This samples vertices, edge midpoints and triangle centres in both directions. It is not a continuous upper bound.','',
+        '## Reslicing the same bytes','',
+        'We sent each affected vessel file to both systems twice. Input hashes must match the archived 3MF data, including its ZIP container. Each cell reports the two independent slicer estimates in seconds. A difference within a row cannot be explained by changing the model file. Differences between rows for the same design may reflect how a reader processes the mesh.']
+    from recheck import inputs
+    tests={o:read(OUT3/files('recheck',o,'recheck.json')) for o in SYS}
+    cases=inputs()
+    check(all(len(tests[o])==2*len(cases) for o in SYS),'reslice coverage')
+    results=[];host_delta=[];repeat_delta=[]
+    for ident,origin,initial,blob in cases:
+        values=[]
+        for o in SYS:
+            both=[one(tests[o],id=ident,origin=origin,repeat=r) for r in range(2)]
+            check(all(t['plate_hash']==hashlib.sha256(blob).hexdigest() and t['original_s']==initial for t in both),'changed plate')
+            values.append([t['seconds'] for t in both])
+            repeat_delta.append(abs(values[-1][0]-values[-1][1]))
+        host_delta.append(abs(median(values[0])-median(values[1])))
+        results.append([ident,origin,initial,*[' / '.join(map(str,v)) for v in values]])
+    lines+=table(['Vessel','3MF source','Original (s)','Windows reruns (s)','Linux reruns (s)'],results)
+    lines+=['Largest difference between repeat estimates on a single system was '+str(max(repeat_delta))+' s. The largest difference between platform medians on identical input was '+fmt(max(host_delta))+' s.','',
+        ' · '.join(source('recheck',o,'recheck.json',label+' reruns') for o,label in zip(SYS,HOSTS)),'']
+    if max(host_delta)==max(repeat_delta)==0 and all(r['original_s']==r['seconds'] for records in tests.values() for r in records):
+        lines+=['For these plates, the timing difference followed the generated 3MF. Both systems reproduced each file’s original estimate exactly. This isolates an input-file effect. The test does not determine which detail of the tessellation or toolpath changed the estimate.','']
     lines+=['## Run history','',
             'A name collision between E1 and the frozen native build script interrupted the original slicer invocation. The corrected workflow resolves the E1 module explicitly. Both the failed run and its successful replacement remain accessible.']
     data=[]
@@ -195,7 +218,7 @@ def exchanges():
     lines+=table(['Job','Status','Actions','Archive','Revision'],data)
     lines+=['## Host records']
     data=[]
-    for lane in ('compare','delivery','cover'):
+    for lane in ('compare','delivery','cover','recheck'):
         for o in SYS:
             host=read(OUT3/files(lane,o,'host.json'))
             data.append([lane,source(lane,o,'host.json',o),host['cpu'],host['py'].split()[0],source(lane,o,'packages.txt','Packages')])
@@ -221,7 +244,7 @@ def publish():
     lines+=table(['Numerical implementation','Windows (ms)','Linux (ms)'],times)
     lines+=['These are medians of three timed rounds per system. Small differences between compiled implementations fall within the observed timing variability. The [full table](speed.md) separates numerical work, search, warm reissue and one-model edits.',
         '','## What was validated','',
-        f'The two sets of five per brief produced 30 plate evaluations per host covering {n} distinct brief and candidate pairs. The audit checked 60 retained plate packages across both hosts. {identical} of 30 paired 3MF model XML entries were byte-identical. Estimated print times differed by up to {dt} seconds between systems. Both estimates are retained.',
+        f'The two sets of five per brief produced 30 plate evaluations per host covering {n} distinct brief and candidate pairs. The audit checked 60 retained plate packages across both hosts. {identical} of 30 paired 3MF model XML entries were byte-identical. Estimated print times differed by up to {dt} seconds between systems. Both estimates and the [identical-input retests](verification.md) are retained.',
         '', 'The design spaces are a three-moving-link mechanism, five cross-section types for a cantilever and an 85 mL vessel with variable radii. Results concern constrained parametric exploration. These are engineering screening models. No physical load test, print, leakage test or production deployment took place.',
         '','[Finalist data as CSV](finalists.csv) · [All code](../../e3/) · [Raw archives](./)']
     save_md('summary',lines)

@@ -2,7 +2,7 @@ name: E3 evidence verification
 on:
   workflow_dispatch:
   push:
-    paths: ['e3/audit.py', 'e3/report.py', 'e3/diagrams.py', '.github/workflows/e3-review.yml']
+    paths: ['e3/audit.py', 'e3/report.py', 'e3/diagrams.py', 'e3/surfaces.py', '.github/workflows/e3-review.yml']
 permissions:
   contents: read
 jobs:
