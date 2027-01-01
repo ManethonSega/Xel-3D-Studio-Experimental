@@ -2,8 +2,11 @@
 from statistics import median
 import csv
 from audit import *
-from diagrams import svg
-from surfaces import compare_meshes
+# The frozen native tree also contains surfaces.py. Use the E3 namespace for this report.
+sys.path.insert(0,str(ROOT))
+from e3.diagrams import svg
+from e3.surfaces import compare_meshes
+from e3.recheck import inputs
 
 NAMES=['Xel control','Python','NumPy','Go','Rust','Blood']
 BRIEFS=dict(motion='Linkage',arm='Arm',vessel='Vessel')
@@ -190,7 +193,6 @@ def exchanges():
     lines+=['Across all 30 paired plates, the largest sampled surface distance was '+f'{worst:.7g}'+' mm. This samples vertices, edge midpoints and triangle centres in both directions. It is not a continuous upper bound.','',
         '## Reslicing the same bytes','',
         'We sent each affected vessel file to both systems twice. Input hashes must match the archived 3MF data, including its ZIP container. Each cell reports the two independent slicer estimates in seconds. A difference within a row cannot be explained by changing the model file. Differences between rows for the same design may reflect how a reader processes the mesh.']
-    from recheck import inputs
     tests={o:read(OUT3/files('recheck',o,'recheck.json')) for o in SYS}
     cases=inputs()
     check(all(len(tests[o])==2*len(cases) for o in SYS),'reslice coverage')
@@ -210,7 +212,7 @@ def exchanges():
     if max(host_delta)==max(repeat_delta)==0 and all(r['original_s']==r['seconds'] for records in tests.values() for r in records):
         lines+=['For these plates, the timing difference followed the generated 3MF. Both systems reproduced each file’s original estimate exactly. This isolates an input-file effect. The test does not determine which detail of the tessellation or toolpath changed the estimate.','']
     lines+=['## Run history','',
-            'A name collision between E1 and the frozen native build script interrupted the original slicer invocation. The corrected workflow resolves the E1 module explicitly. Both the failed run and its successful replacement remain accessible.']
+            'A name collision between E1 and the frozen native build script interrupted the original slicer invocation. The corrected workflow resolves the E1 module explicitly. Both the failed run and its successful replacement remain accessible. A [follow-up report check](https://github.com/ManethonSega/Xel-3D-Studio-Experimental/actions/runs/53216286547) also found a duplicate module name for the mesh comparison helper. The report now imports E3 helpers by their qualified module names.']
     data=[]
     for h in history:
         run=h['GITHUB_RUN_ID'];attempt=h['GITHUB_RUN_ATTEMPT']
