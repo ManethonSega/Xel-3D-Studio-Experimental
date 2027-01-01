@@ -1,0 +1,12 @@
+{
+  "affinity": [
+    0,
+    1
+  ],
+  "cpu": "AMD64 Family 25 Model 1 Stepping 1, AuthenticAMD",
+  "os": "Windows-2025Server-10.0.26100-SP0",
+  "py": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "ram_gib": 15.994869232177734,
+  "run": "53214054485",
+  "sha": "2d9ccda4cfcb1d151addaf8c7589474e9d30f63a"
+}
