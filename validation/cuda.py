@@ -8,8 +8,12 @@ from kernels import source,OPS
 dist=distribution('nvidia-cuda-nvrtc-cu12')
 win=os.name=='nt'
 libpath=next(Path(dist.locate_file(p)) for p in dist.files if
-             (p.name.startswith('nvrtc64_') and p.name.endswith('.dll') if win else p.name=='libnvrtc.so.12'))
-if win: handle=os.add_dll_directory(str(libpath.parent))
+             (p.name.startswith('nvrtc64_') and 'alt' not in p.name and p.name.endswith('.dll') if win else p.name=='libnvrtc.so.12'))
+if win:
+    print('NVRTC files',sorted(p.name for p in libpath.parent.glob('*.dll')))
+    handle=os.add_dll_directory(str(libpath.parent))
+    os.environ['PATH']=str(libpath.parent)+os.pathsep+os.environ['PATH']
+    builtins=[c.CDLL(str(p)) for p in libpath.parent.glob('nvrtc-builtins*.dll')]
 lib=c.CDLL(str(libpath))
 def check(err):
     if err: raise RuntimeError(f'NVRTC status {err}')

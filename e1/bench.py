@@ -1,5 +1,6 @@
 """Measure wall time, process CPU and resident memory on identical batches."""
 import time,os,json,sys,platform,subprocess,threading,statistics,hashlib,multiprocessing
+from functools import lru_cache
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import psutil
