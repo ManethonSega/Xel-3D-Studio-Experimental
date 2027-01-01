@@ -1,0 +1,42 @@
+{
+  "run": 53174702699,
+  "commit": "f3c9fecdf2c04cdaf1568cc93ef4915ba264c7ac",
+  "measurements": [
+    {
+      "job": 164664547442,
+      "platform": "windows-2025",
+      "compiler": "12.9.86",
+      "target": "compute_75",
+      "exports": [
+        "beam",
+        "clearance",
+        "frustum",
+        "geometry",
+        "motion"
+      ],
+      "ptx_bytes": 16016,
+      "ptx_sha256": "b6e7e203fdbf8499670b8b190bba9619422bd824278b9a1a57767f4898ddd203",
+      "source_sha256": "a84ebd795ad8e27ecf2b1053e42b8fc1701d18dbf99d79af4745b83dda9d3e80",
+      "probe": "nvidia-smi unavailable",
+      "backend": "compile only"
+    },
+    {
+      "job": 164664547870,
+      "platform": "ubuntu-24.04",
+      "compiler": "12.9.86",
+      "target": "compute_75",
+      "exports": [
+        "beam",
+        "clearance",
+        "frustum",
+        "geometry",
+        "motion"
+      ],
+      "ptx_bytes": 16016,
+      "ptx_sha256": "b6e7e203fdbf8499670b8b190bba9619422bd824278b9a1a57767f4898ddd203",
+      "source_sha256": "a84ebd795ad8e27ecf2b1053e42b8fc1701d18dbf99d79af4745b83dda9d3e80",
+      "probe": "nvidia-smi unavailable",
+      "backend": "compile only"
+    }
+  ]
+}

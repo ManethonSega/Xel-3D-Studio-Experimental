@@ -1,0 +1,47 @@
+name: E1 evidence verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['validation/review.py','.github/workflows/e1-review.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  verify:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Verify ancestry, exported data, decisions, checksums and retained models
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -eu
+          base=37f5ca36058468fcdbf282f654da2dfbcbe9504a
+          git merge-base --is-ancestor "$base" HEAD
+          test "$(git rev-parse HEAD:baseline)" = "$(git rev-parse "$base^{tree}")"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for report in results/*/README.md; do
+            dest=$(dirname "$report")
+            if ! test -f "$dest-original-text.zip" && ! (cd "$dest" && sha256sum --quiet --check SHA256SUMS 2>/dev/null); then
+              run=$(basename "$dest" | cut -d- -f1)
+              stage="$RUNNER_TEMP/archive-$run"
+              gh run download "$run" -n E1-windows-2025 -D "$stage"
+              python validation/preserve.py "$dest" "$stage"
+              if test -f "$dest-original-text.zip"; then git add -- "$dest-original-text.zip"; fi
+            fi
+            if ! grep -q '^## Cross-platform checks passed' "$report"; then continue; fi
+            dest=$(dirname "$report")
+            python validation/review.py "$dest" > "$dest-review.md"
+            python validation/layouts.py "$dest" > "$dest-layouts.svg"
+            git add -- "$dest-review.md" "$dest-layouts.svg"
+          done
+          test -n "$(ls results/*-review.md)"
+          if ! git diff --cached --quiet; then
+            git commit -m "Recompute all candidate decisions and verify archived E1 models"
+            git push origin HEAD:refs/heads/main
+          fi
