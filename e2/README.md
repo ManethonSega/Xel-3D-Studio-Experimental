@@ -26,6 +26,10 @@ The time budget uses batches of ten and counts only batches completing verificat
 
 [Ten additional families](families.py) test two complexity levels, repeat requests and separate edits. They include a vent with 1,000 through-bores and a 150-part assembly. Dimensions, volume and solid count are checked after STEP exchange. The models are geometry fixtures. Functional design qualification, slicer validation and physical prints are outside E2.
 
+## Precision follow-up
+
+The default volume estimate for the three-turn threaded parts differed across platforms even though local STEP checks passed. [The thread experiment](threads.py) reads the original STEP files from both hosts on each system. It also regenerates both lengths and pitch edits, checks both solids before and after exchange and records adaptive integration at two precisions. The [thread report](../results/E2/threads.md) keeps the original measurements alongside the follow-up. It uses the same cross-platform volume tolerances, now applied per body as well as to the total. The additional integrations are outside the original end-to-end times.
+
 ## Timing and evidence
 
 The Windows Server 2025 and Ubuntu 24.04 jobs use Python 3.12. The benchmark process is restricted to two logical CPUs, with single-thread settings for OpenMP and BLAS. The initial round is retained separately. Medians use three more rounds, with seeded rotation or alternating order. Family edits are single verification observations. Read times within the same job. Runner hardware and host load can vary between jobs. The clocks exclude dependency installation, imports and compilation. Parallel steady-state measurements use a warm pool. The numbers are elapsed time to checked output on the runner, excluding end-user UI and network latency.
@@ -43,8 +47,9 @@ E2_OUT=out2/matrix python e2/matrix.py
 E2_OUT=out2/techniques python e2/techniques.py
 E2_OUT=out2/combined python e2/combined.py
 E2_OUT=out2/families python e2/families.py
+E2_OUT=out2/threads python e2/threads.py
 ```
 
-These commands use Bash, including Git Bash on Windows. The [Actions workflows](../.github/workflows/) are the reference run instructions. Run the four E2 measurements and wait for each archive job to finish before starting E2 evidence verification. The workflows guard the repository name and only archive to the experimental main branch.
+These commands use Bash, including Git Bash on Windows. The [Actions workflows](../.github/workflows/) are the reference run instructions. Run the four main E2 measurements and the thread follow-up, then wait for the archives before starting E2 evidence verification. The thread remeasurement reads the fixed original family archive from run 53182474347 for comparison. The workflows guard the repository name and only archive to the experimental main branch.
 
 Run `python e2/report.py` on a complete checkout to recompute the tables with the standard library. Run `python e2/check_samples.py` with the dependencies installed to also verify retained geometry, test negative controls and refresh the audit.

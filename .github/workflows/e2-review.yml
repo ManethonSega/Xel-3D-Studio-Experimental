@@ -21,14 +21,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
-      - name: Include the first family archive if its job is still finishing
+      - name: Include the helical audit if its archive job is still finishing
         run: |
           for i in {1..50}; do
-            if test -f results/E2/53182474347-1/run.json; then exit 0; fi
+            if test -f results/E2/53184324084-1/run.json; then exit 0; fi
             git fetch origin main
             git diff --exit-code HEAD origin/main -- . ':(exclude)results/E2/**'
             git merge --ff-only origin/main
-            if test -f results/E2/53182474347-1/run.json; then exit 0; fi
+            if test -f results/E2/53184324084-1/run.json; then exit 0; fi
             sleep 12
           done
           exit 1
@@ -53,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f -- results/E2/{summary,matrix,techniques,families,verification}.md
+          git add -f -- results/E2/{summary,matrix,techniques,families,threads,verification}.md
           if ! git diff --cached --quiet; then
             git commit -m "Publish E2 tables and independent checks of the Windows and Linux models"
             git push origin HEAD:refs/heads/main

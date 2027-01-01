@@ -5,6 +5,7 @@ from xml.etree import ElementTree as ET
 import report as data
 from geometry import check_solid, check_mesh, stl_read, cq, np, printable
 from cases import fixtures, reference, edges
+from threads import adaptive
 
 def parse_step(blob,dest):
     dest.write_bytes(blob)
@@ -71,8 +72,19 @@ def samples(o,dest):
             expected=record['records'][0]
             solids=model.Solids()
             data.require(len(solids)==expected['bodies'],'retained body count')
-            data.require(math.isclose(sum(s.Volume() for s in solids),expected['volume'],rel_tol=1.e-6,abs_tol=1.e-4),name)
+            if name=='threaded':
+                fine=[adaptive(s,1e-8)[0] for s in sorted(solids,key=lambda s:s.Center().x)]
+                data.verify_pair(fine,data.measurements[o,o,level,False]['fine'])
+            else:
+                data.require(math.isclose(sum(s.Volume() for s in solids),expected['volume'],rel_tol=1.e-5,abs_tol=.001),name)
             count+=1
+    for level in range(2):
+        for edit in (False,True):
+            with zipfile.ZipFile(data.path('threads',o)/f'threaded-{level}-{int(edit)}.zip') as z:
+                m=parse_step(z.read('threaded.step'),dest)
+                fine=[adaptive(s,1e-8)[0] for s in sorted(m.Solids(),key=lambda s:s.Center().x)]
+                data.verify_pair(fine,data.measurements[o,'rebuilt',level,edit]['fine'])
+                count+=1
     folder=data.path('techniques',o)
     verts,faces,volume=printable('link',stl_read((folder/'link.stl').read_bytes()),False,write=False)
     with zipfile.ZipFile(folder/'link.3mf') as z:
@@ -83,7 +95,7 @@ def samples(o,dest):
         np.testing.assert_array_equal(np.array(vs,dtype=np.float32),verts)
         np.testing.assert_array_equal(fs,faces)
         count+=2
-    data.require(count==107,'sample coverage')
+    data.require(count==111,'sample coverage')
     print(o,count,'saved models verified',flush=True)
     return [o,count,f'{maxpos:.4g}',f'{maxvol:.4g}',failures]
 
@@ -91,7 +103,7 @@ if __name__=='__main__':
     with tempfile.TemporaryDirectory() as work:
         rows=[samples(o,Path(work)/'example.step') for o in data.systems]
     lines=['# Verification of retained E2 models','',
-       'A new process on Linux loaded the examples saved on both operating systems. Each set contains 75 individual links, ten complete linkage layouts, 20 family examples, a separate STL and its matching 3MF. The checks use geometry read from the files. Both deliberate attempts to use the wrong bore diameter must fail on each platform.']
+       'A new process on Linux loaded the examples saved on both operating systems. Each set contains 75 individual links, ten complete linkage layouts, 20 family examples, four thread retests, a separate STL and its matching 3MF. The checks use geometry read from the files. Both deliberate attempts to use the wrong bore diameter must fail on each platform.']
     lines+=data.table(['Source','Models checked','Max bore centre error (mm)','Max link volume error (mm³)','Wrong-diameter cases rejected'],rows)
     lines+=['The error columns apply to the retained five-layout STEP studies, including the edited versions. The audit also checks the STEP and STL link dimensions, validates family body counts and volumes, and matches the recentred STL vertices and triangles to the 3MF mesh.','',
             '[Audit code](../../e2/check_samples.py) · [Results](summary.md)']

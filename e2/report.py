@@ -124,10 +124,66 @@ for o in systems:
         require(med(s['records'],cached=True)==s['reuse_ms'] and med(s['records'],cached=False)==s['control_ms'],key)
         stress[o][key]=s
     require(set(stress[o])==set(itertools.product(families,range(2))),'family omissions')
+def closevol(x,y):return math.isclose(x,y,rel_tol=1.e-5,abs_tol=.001)
+def verify_pair(left,right):
+    require(len(left)==len(right)==2,'screw and nut required')
+    require(all(closevol(x,y) for x,y in zip(left,right)) and closevol(sum(left),sum(right)),(left,right))
+measurements={}
+for o in systems:
+    records_t=records('threads',o,'threads')
+    require(len(records_t)==8,'thread coverage')
+    for r in records_t:
+        key=o,r['source'],r['level'],r['edit']
+        require(key not in measurements,key)
+        measurements[key]=r['step']
+        for target in ['step']+(['model'] if 'model' in r else []):
+            value=r[target]
+            require(len(value['fine'])==2 and all(abs(x-y)<.002 for x,y in zip(value['fine'],value['coarse'])),key)
+        if 'model' in r:
+            verify_pair(r['model']['fine'],r['step']['fine'])
+            ref=stress[o]['threaded',r['level']]
+            entry=ref['edited'] if r['edit'] else ref['records'][0]
+            require(entry['parameters']==r['parameters'],key)
+            require(closevol(sum(r['step']['default']),entry['volume']),('reproduce original measurement',key))
+        else:
+            require(r['source'] in systems and not r['edit'],key)
+    for l in range(2):
+        for origin in systems:
+            verify_pair(measurements[o,origin,l,False]['fine'],measurements[o,'rebuilt',l,False]['fine'])
 for k in stress[systems[0]]:
     a,b=[stress[o][k] for o in systems]
-    for ref,other in zip(a['records']+[a['edited']],b['records']+[b['edited']]):
-        require(ref['bodies']==other['bodies'] and math.isclose(ref['volume'],other['volume'],rel_tol=1e-5,abs_tol=.001),k)
+    for j,(ref,other) in enumerate(zip(a['records']+[a['edited']],b['records']+[b['edited']])):
+        require(ref['bodies']==other['bodies'],k)
+        if k[0]=='threaded':
+            # Integrate each solid adaptively at the same pass criteria used for all families.
+            verify_pair(*(measurements[o,'rebuilt',k[1],j==8]['fine'] for o in systems))
+        else: require(closevol(ref['volume'],other['volume']),k)
+lines=['# E2 · Screw and nut volume audit','',
+       'The [first cross-platform review](https://github.com/ManethonSega/Xel-3D-Studio-Experimental/actions/runs/53183942393) flagged the default three-turn screw and nut volume. Reopening the file on the same host had passed. The original measurements are preserved below and in the family logs.',
+       '', 'Each host reopened both original STEP archives. Both hosts also regenerated all four cases, including the two edits, from the same dimensions. Each body was measured using OCCT adaptive volume integration at requested relative precisions of 0.000001 and 0.00000001. The two estimates must differ by less than 0.002 mm³ per body. The tighter estimate is compared between systems separately for screw, nut and total with the original relative tolerance of 0.00001 or absolute tolerance of 0.001 mm³. The new measurements are outside the original timing window.',
+       '', '## Generated on each system','',
+       'Volumes and absolute differences are in mm³. Links in the adaptive columns contain the regenerated STEP models. A difference in a default numerical volume estimate alone does not establish a dimensional fault.']
+rows=[]
+for l,edit in itertools.product(range(2),(False,True)):
+    raw_vol=[];fine=[];links=[]
+    for o in systems:
+        x=stress[o]['threaded',l]
+        raw_vol.append((x['edited'] if edit else x['records'][0])['volume'])
+        fine.append(sum(measurements[o,'rebuilt',l,edit]['fine']))
+        links.append('['+f'{fine[-1]:.7f}'+']('+rlink('threads',o,f'threaded-{l}-{int(edit)}.zip')+')')
+    rows.append([str([3,8][l])+' turns',3.25 if edit else 3.0,*[f'{x:.7f}' for x in raw_vol],f'{abs(raw_vol[0]-raw_vol[1]):.7g}',
+                 'Pass' if closevol(*raw_vol) else 'Fail',*links,f'{abs(fine[0]-fine[1]):.7g}','Pass' if closevol(*fine) else 'Fail'])
+lines+=table(['Case','Pitch (mm)','Win default','Linux default','Difference','Default','Win adaptive','Linux adaptive','Difference','Adaptive'],rows)
+lines+=['## Cross-read of original STEP files','',
+        'Each row refers to one archived file evaluated by both readers. The elapsed time covers two adaptive integrations of both bodies.']
+rows=[]
+for origin,l in itertools.product(systems,range(2)):
+    a,b=[measurements[o,origin,l,False] for o in systems]
+    verify_pair(a['fine'],b['fine'])
+    rows.append([origin,[3,8][l],*[f"{sum(s['fine']):.7f}" for s in (a,b)],num(a['integration_ms']),num(b['integration_ms'])])
+lines+=table(['Source','Turns','Win read (mm³)','Linux read (mm³)','Win (ms)','Linux (ms)'],rows)
+lines+=['[Source](../../e2/threads.py) · '+ ' · '.join('['+o+']('+rlink('threads',o,'threads.json')+')' for o in systems)+' · [Summary](summary.md)']
+publish('threads.md',lines)
 def tr(o,i,l=1):return subset(tech[o],id=i,level=l)[0]
 for o in systems:
     require(all(x['rebuilt']==2 and x['verified']==150 for x in subset(tr(o,3)['records'],variant='trial')),'incremental')
@@ -211,7 +267,7 @@ for o in systems:
     lines+=['['+o+' paired data]('+rlink('techniques',o,'techniques.json')+') · [Profile]('+rlink('techniques',o,'profile-1.txt')+') · [STL]('+rlink('techniques',o,'link.stl')+') · [3MF]('+rlink('techniques',o,'link.3mf')+')','']
 publish('techniques.md',lines)
 
-lines=['# E2 · Ten design families','',
+lines=['# E2 · Ten design families','','See the [helical volume audit](threads.md) for a cross-platform measurement discrepancy, the retained default measurements and the adaptive integration results.','',
        'Each size has four full builds and four repeats including one warm-up for each. The repeat writes saved STEP bytes and reopens the file for checks. A separate edit forces a rebuild. The edited time is one observation. All times are in milliseconds. Each linked ZIP contains the original STEP example for that case.',
        '', 'These fixtures test geometric complexity and file exchange. The planetary teeth are simplified, the iris is a static assembly, and the PackDock model is a tray and dock study. These trials do not establish strength, gearing, fit, printability or physical function.']
 for o in systems:
@@ -242,7 +298,7 @@ def describe(fn):
     return ' and '.join(pct(*fn(o))+' on '+s for o,s in zip(systems,['Windows','Linux']))
 phases=['new','repeat','edit']
 lines=['# Experimental Run E2 · Speed at the same checked outcome','',
-       '[Full matrix and time budgets](matrix.md) · [15 optimisation tests](techniques.md) · [Ten design families](families.md) · [Model audit](verification.md) · [Protocol and reproduction](../../e2/README.md) · [E1 results](../53174702687-1/README.md)','',
+       '[Full matrix and time budgets](matrix.md) · [15 optimisation tests](techniques.md) · [Ten design families](families.md) · [Model audit](verification.md) · [Thread discrepancy](threads.md) · [Protocol and reproduction](../../e2/README.md) · [E1 results](../53174702687-1/README.md)','',
        '**Start with the CAD workflow.** With NumPy held constant, constructing the holes in the profile, using two workers and reusing unchanged STEP data saved '+describe(lambda o:workflow(o,'new'))+' for new layouts. Repeating the request saved '+describe(lambda o:workflow(o,'repeat'))+'. Changing one layout saved '+describe(lambda o:workflow(o,'edit'))+'. Each comparison includes a fresh numerical search and verification of every STEP file.',
        '', 'Both systems reproduced E1’s '+str(len(e1data['feasible']))+' feasible designs, '+str(len(e1data['pareto']))+' Pareto candidates and five selected IDs ('+', '.join(map(str,ids))+'). All 30 implementation and geometry pairs ran on each system. CAD and mesh routes have separate accuracy criteria. The 15 experiments run where their operations apply. The 150-component edit and the ten design families are separate tests.',
        '','## Same process, same five checked STEP layouts','',
@@ -298,12 +354,13 @@ for o in systems:
     rows.append([o,*summary(s['control_ms'],s['reuse_ms']),num(checktime)])
 lines+=table(['1,000 holes','Fresh (ms)','Repeat (ms)','Saved','Repeat check (ms)'],rows)
 lines+=['## Verification and limits','',
-        'The audit recomputed the tables from the raw records, checked '+str(files)+' file digests and opened '+str(zips)+' ZIP or 3MF containers including samples. It confirmed the E1 choices, the analytical volume of each combined layout, the exact cache invalidation pattern and the body counts and volumes across systems for 20 family cases and their edits.',
+        '**The default volume estimate failed the cross-platform tolerance on the three-turn screw and nut.** The [thread review](threads.md) shows the default values, remeasurement of the two systems’ files and results from rebuilding both pitch variants with adaptive integration. This follow-up kept the original comparison threshold and added a check per body. The family timing data retain the original measurement cost.',
+        '', 'The audit recomputed the tables from the raw records, checked '+str(files)+' file digests and opened '+str(zips)+' ZIP or 3MF containers including samples. It confirmed the E1 choices, the analytical volume of each combined layout, the exact cache invalidation pattern and the body counts and volumes across systems for 20 family cases and their edits.',
         '', 'The comparison uses two logical CPUs per job. Timings are local to each hosted runner. Small differences between languages can be runner noise. Memory in the combined records describes the parent, excluding pool workers. The separate memory trial measures a child directly. The frozen source was checked for changes. This benchmark does not exercise every plugin feature or certify a physical design.',
         '', '## Raw data and run history','',
         'Failed attempts are included for diagnosis and excluded from timing tables. The initial matrix run stopped because the spacing test was missing a math import. The corrected run repeated all cells.']
 hosts=[]
-for lane in ('matrix','techniques','combined','families'):
+for lane in ('matrix','techniques','combined','families','threads'):
     for o in systems:
         h=records(lane,o,'host')
         hosts.append(['['+lane+']('+rlink(lane,o,'host.json')+')',o,h['cpu'],h['py'].split()[0],num(h['ram_gib'])])
