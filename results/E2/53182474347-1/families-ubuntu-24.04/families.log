@@ -1,0 +1,40 @@
+bracket False
+Verified bracket 0 28.695989 12.552579
+bracket True
+Verified bracket 1 55.517581 22.250318
+vent False
+Verified vent 0 487.693898 281.661277
+vent True
+Verified vent 1 16176.371667 13073.465148
+threaded False
+Verified threaded 0 948.747586 166.437253
+threaded True
+Verified threaded 1 2115.155269 303.8091
+gear False
+Verified gear 0 428.827971 221.226691
+gear True
+Verified gear 1 886.781916 460.194259
+iris False
+Verified iris 0 85.194645 47.206728
+iris True
+Verified iris 1 146.170059 86.752535
+flex False
+Verified flex 0 84.299568 43.190632
+flex True
+Verified flex 1 220.66296 109.620607
+lamp False
+Verified lamp 0 270.616267 124.118472
+lamp True
+Verified lamp 1 824.364191 383.842505
+weave False
+Verified weave 0 1810.031145 1097.648058
+weave True
+Verified weave 1 5180.385474 3217.574301
+assembly False
+Verified assembly 0 183.063567 120.273381
+assembly True
+Verified assembly 1 1923.227839 1250.538711
+packdock False
+Verified packdock 0 91.420732 41.895656
+packdock True
+Verified packdock 1 172.977063 74.557074

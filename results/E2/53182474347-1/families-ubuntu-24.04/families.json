@@ -1,0 +1,3490 @@
+[
+  {
+    "control_ms": 28.695989,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 11.390978,
+      "bytes": 30761,
+      "check_ms": 11.573478,
+      "cpu_ms": 32.199555,
+      "end_mib": 575.89453125,
+      "error_mm3": 7.275957614183426e-12,
+      "export_ms": 3.046854,
+      "ms": 28.459809,
+      "parameters": {
+        "holes": 2
+      },
+      "start_mib": 575.87890625,
+      "volume": 4616.782316442637
+    },
+    "level": 0,
+    "name": "bracket",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 14.397363,
+        "bytes": 30759,
+        "cached": false,
+        "check_ms": 11.62232,
+        "cpu_ms": 36.881165,
+        "end_mib": 575.62109375,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 4.223318,
+        "ms": 32.843555,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 0,
+        "start_mib": 558.83203125,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 30759,
+        "cached": true,
+        "check_ms": 12.228529,
+        "cpu_ms": 12.408487,
+        "end_mib": 575.625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.162721,
+        "ms": 12.400143,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 0,
+        "start_mib": 575.62109375,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 30759,
+        "cached": true,
+        "check_ms": 12.143663,
+        "cpu_ms": 12.343721,
+        "end_mib": 575.66015625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.31726,
+        "ms": 12.468885,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 1,
+        "start_mib": 575.66015625,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 11.765994,
+        "bytes": 30759,
+        "cached": false,
+        "check_ms": 11.445739,
+        "cpu_ms": 32.503094,
+        "end_mib": 575.81640625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 3.025222,
+        "ms": 28.695989,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 1,
+        "start_mib": 575.66015625,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 11.696911,
+        "bytes": 30759,
+        "cached": false,
+        "check_ms": 11.37896,
+        "cpu_ms": 32.187247,
+        "end_mib": 575.8359375,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 2.990301,
+        "ms": 28.48728,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 2,
+        "start_mib": 575.81640625,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 30759,
+        "cached": true,
+        "check_ms": 12.234889,
+        "cpu_ms": 12.420875,
+        "end_mib": 575.8359375,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.309058,
+        "ms": 12.552579,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 2,
+        "start_mib": 575.8359375,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 30759,
+        "cached": true,
+        "check_ms": 12.344731,
+        "cpu_ms": 12.539121,
+        "end_mib": 575.8359375,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.31739,
+        "ms": 12.670403,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 3,
+        "start_mib": 575.8359375,
+        "volume": 4642.920367320506
+      },
+      {
+        "bodies": 1,
+        "build_ms": 12.038898,
+        "bytes": 30759,
+        "cached": false,
+        "check_ms": 11.719665,
+        "cpu_ms": 33.231957,
+        "end_mib": 575.875,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 3.147864,
+        "ms": 29.467782,
+        "parameters": {
+          "holes": 2
+        },
+        "round": 3,
+        "start_mib": 575.8359375,
+        "volume": 4642.920367320506
+      }
+    ],
+    "reuse_ms": 12.552579,
+    "saved_pct": 56.256677544725854
+  },
+  {
+    "control_ms": 55.517581,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 23.581822,
+      "bytes": 56267,
+      "check_ms": 21.361221,
+      "cpu_ms": 67.069526,
+      "end_mib": 576.6875,
+      "error_mm3": 1.4551915228366852e-11,
+      "export_ms": 4.531324,
+      "ms": 54.416129,
+      "parameters": {
+        "holes": 8
+      },
+      "start_mib": 576.68359375,
+      "volume": 18467.129265770564
+    },
+    "level": 1,
+    "name": "bracket",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 24.790001,
+        "bytes": 56257,
+        "cached": false,
+        "check_ms": 21.754453,
+        "cpu_ms": 68.536061,
+        "end_mib": 576.3203125,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 4.58272,
+        "ms": 56.200953,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 0,
+        "start_mib": 575.89453125,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 56257,
+        "cached": true,
+        "check_ms": 21.967359,
+        "cpu_ms": 22.178932,
+        "end_mib": 576.32421875,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 0.360153,
+        "ms": 22.336366,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 0,
+        "start_mib": 576.3203125,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 56257,
+        "cached": true,
+        "check_ms": 21.928341,
+        "cpu_ms": 22.156077,
+        "end_mib": 576.328125,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 0.341185,
+        "ms": 22.27886,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 1,
+        "start_mib": 576.32421875,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 24.253646,
+        "bytes": 56257,
+        "cached": false,
+        "check_ms": 21.445436,
+        "cpu_ms": 68.394333,
+        "end_mib": 576.6484375,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 4.692423,
+        "ms": 55.376812,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 1,
+        "start_mib": 576.328125,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 24.541424,
+        "bytes": 56257,
+        "cached": false,
+        "check_ms": 21.098813,
+        "cpu_ms": 68.232409,
+        "end_mib": 576.671875,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 4.733363,
+        "ms": 55.517581,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 2,
+        "start_mib": 576.6484375,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 56257,
+        "cached": true,
+        "check_ms": 21.837036,
+        "cpu_ms": 22.051121,
+        "end_mib": 576.67578125,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 0.339262,
+        "ms": 22.185402,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 2,
+        "start_mib": 576.671875,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 56257,
+        "cached": true,
+        "check_ms": 21.92094,
+        "cpu_ms": 22.124502,
+        "end_mib": 576.6796875,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 0.320455,
+        "ms": 22.250318,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 3,
+        "start_mib": 576.67578125,
+        "volume": 18571.681469282037
+      },
+      {
+        "bodies": 1,
+        "build_ms": 24.739116,
+        "bytes": 56257,
+        "cached": false,
+        "check_ms": 21.474899,
+        "cpu_ms": 68.802135,
+        "end_mib": 576.68359375,
+        "error_mm3": 1.4551915228366852e-11,
+        "export_ms": 4.709288,
+        "ms": 56.018162,
+        "parameters": {
+          "holes": 8
+        },
+        "round": 3,
+        "start_mib": 576.6796875,
+        "volume": 18571.681469282037
+      }
+    ],
+    "reuse_ms": 22.250318,
+    "saved_pct": 59.922032626025256
+  },
+  {
+    "control_ms": 487.693898,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 55.102447,
+      "bytes": 395781,
+      "check_ms": 256.633132,
+      "cpu_ms": 401.247786,
+      "end_mib": 581.4921875,
+      "error_mm3": 2.319211489520967e-11,
+      "export_ms": 105.579546,
+      "ms": 477.135117,
+      "parameters": {
+        "holes": 100
+      },
+      "start_mib": 581.45703125,
+      "volume": 3391.504561362032
+    },
+    "level": 0,
+    "name": "vent",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 57.303567,
+        "bytes": 395481,
+        "cached": false,
+        "check_ms": 253.74144,
+        "cpu_ms": 397.100524,
+        "end_mib": 581.06640625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 28.2513,
+        "ms": 397.282075,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 0,
+        "start_mib": 576.6953125,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 395481,
+        "cached": true,
+        "check_ms": 255.133592,
+        "cpu_ms": 255.506053,
+        "end_mib": 581.06640625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.537767,
+        "ms": 255.682366,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 0,
+        "start_mib": 581.06640625,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 395481,
+        "cached": true,
+        "check_ms": 256.015139,
+        "cpu_ms": 256.350716,
+        "end_mib": 581.06640625,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 0.466261,
+        "ms": 256.490634,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 1,
+        "start_mib": 581.06640625,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 55.23376,
+        "bytes": 395481,
+        "cached": false,
+        "check_ms": 256.032214,
+        "cpu_ms": 400.158279,
+        "end_mib": 581.453125,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 136.382659,
+        "ms": 506.786608,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 1,
+        "start_mib": 581.06640625,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 54.18699,
+        "bytes": 395481,
+        "cached": false,
+        "check_ms": 258.927804,
+        "cpu_ms": 399.42521,
+        "end_mib": 581.453125,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 116.37921,
+        "ms": 487.693898,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 2,
+        "start_mib": 581.453125,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 395481,
+        "cached": true,
+        "check_ms": 282.309179,
+        "cpu_ms": 282.734886,
+        "end_mib": 581.453125,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 117.998969,
+        "ms": 400.321407,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 2,
+        "start_mib": 581.453125,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 395481,
+        "cached": true,
+        "check_ms": 258.887051,
+        "cpu_ms": 259.231932,
+        "end_mib": 581.453125,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 22.765152,
+        "ms": 281.661277,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 3,
+        "start_mib": 581.453125,
+        "volume": 3586.2833058845854
+      },
+      {
+        "bodies": 1,
+        "build_ms": 54.063957,
+        "bytes": 395481,
+        "cached": false,
+        "check_ms": 257.799792,
+        "cpu_ms": 397.479314,
+        "end_mib": 581.45703125,
+        "error_mm3": 4.547473508864641e-12,
+        "export_ms": 53.621151,
+        "ms": 423.104969,
+        "parameters": {
+          "holes": 100
+        },
+        "round": 3,
+        "start_mib": 581.453125,
+        "volume": 3586.2833058845854
+      }
+    ],
+    "reuse_ms": 281.661277,
+    "saved_pct": 42.24629872240067
+  },
+  {
+    "control_ms": 16176.371667,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 548.002034,
+      "bytes": 3995030,
+      "check_ms": 12863.953327,
+      "cpu_ms": 15884.983657,
+      "end_mib": 628.10546875,
+      "error_mm3": 5.311449058353901e-10,
+      "export_ms": 309.646702,
+      "ms": 15891.131192,
+      "parameters": {
+        "holes": 1000
+      },
+      "start_mib": 628.05078125,
+      "volume": 33915.04561362044
+    },
+    "level": 1,
+    "name": "vent",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 554.176074,
+        "bytes": 3992030,
+        "cached": false,
+        "check_ms": 12942.870031,
+        "cpu_ms": 15991.969434,
+        "end_mib": 624.21875,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 439.596684,
+        "ms": 16096.95305,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 0,
+        "start_mib": 581.4921875,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 3992030,
+        "cached": true,
+        "check_ms": 13080.650287,
+        "cpu_ms": 13081.442444,
+        "end_mib": 624.22265625,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 1.902925,
+        "ms": 13082.565531,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 0,
+        "start_mib": 624.22265625,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 3992030,
+        "cached": true,
+        "check_ms": 12949.947367,
+        "cpu_ms": 12950.545151,
+        "end_mib": 624.22265625,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 1.599188,
+        "ms": 12951.560105,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 1,
+        "start_mib": 624.22265625,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 551.200245,
+        "bytes": 3992030,
+        "cached": false,
+        "check_ms": 13004.433312,
+        "cpu_ms": 16083.736667,
+        "end_mib": 628.04296875,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 333.263793,
+        "ms": 16085.873005,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 1,
+        "start_mib": 624.22265625,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 550.35978,
+        "bytes": 3992030,
+        "cached": false,
+        "check_ms": 13197.007862,
+        "cpu_ms": 16272.467821,
+        "end_mib": 628.046875,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 343.386271,
+        "ms": 16273.764433,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 2,
+        "start_mib": 628.04296875,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 3992030,
+        "cached": true,
+        "check_ms": 13071.717429,
+        "cpu_ms": 13072.504462,
+        "end_mib": 628.046875,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 1.733237,
+        "ms": 13073.465148,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 2,
+        "start_mib": 628.046875,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 3992030,
+        "cached": true,
+        "check_ms": 13083.992045,
+        "cpu_ms": 13084.439171,
+        "end_mib": 628.046875,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 1.825073,
+        "ms": 13085.831359,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 3,
+        "start_mib": 628.046875,
+        "volume": 35862.833058846256
+      },
+      {
+        "bodies": 1,
+        "build_ms": 552.219242,
+        "bytes": 3992030,
+        "cached": false,
+        "check_ms": 13075.516166,
+        "cpu_ms": 16165.728966,
+        "end_mib": 628.05078125,
+        "error_mm3": 9.094947017729282e-10,
+        "export_ms": 362.2804,
+        "ms": 16176.371667,
+        "parameters": {
+          "holes": 1000
+        },
+        "round": 3,
+        "start_mib": 628.046875,
+        "volume": 35862.833058846256
+      }
+    ],
+    "reuse_ms": 13073.465148,
+    "saved_pct": 19.181721234372773
+  },
+  {
+    "control_ms": 948.747586,
+    "edited": {
+      "bodies": 2,
+      "build_ms": 687.304164,
+      "bytes": 384034,
+      "check_ms": 167.269298,
+      "cpu_ms": 1438.226806,
+      "end_mib": 636.9921875,
+      "error_mm3": 1.2148034329584334e-06,
+      "export_ms": 15.045026,
+      "ms": 972.635748,
+      "parameters": {
+        "pitch": 3.25,
+        "turns": 3
+      },
+      "start_mib": 636.75,
+      "volume": 3418.342022880988
+    },
+    "level": 0,
+    "name": "threaded",
+    "records": [
+      {
+        "bodies": 2,
+        "build_ms": 660.193871,
+        "bytes": 372168,
+        "cached": false,
+        "check_ms": 165.561989,
+        "cpu_ms": 1404.593033,
+        "end_mib": 636.1328125,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 14.937646,
+        "ms": 943.239241,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 0,
+        "start_mib": 628.10546875,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 372168,
+        "cached": true,
+        "check_ms": 164.838707,
+        "cpu_ms": 165.176944,
+        "end_mib": 636.1328125,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 0.491358,
+        "ms": 165.34002,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 0,
+        "start_mib": 636.1328125,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 372168,
+        "cached": true,
+        "check_ms": 165.951825,
+        "cpu_ms": 166.277316,
+        "end_mib": 636.1328125,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 0.476666,
+        "ms": 166.437253,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 1,
+        "start_mib": 636.1328125,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 663.688957,
+        "bytes": 372168,
+        "cached": false,
+        "check_ms": 167.916777,
+        "cpu_ms": 1403.988788,
+        "end_mib": 636.73046875,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 15.807095,
+        "ms": 950.608844,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 1,
+        "start_mib": 636.1328125,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 662.559273,
+        "bytes": 372168,
+        "cached": false,
+        "check_ms": 167.722139,
+        "cpu_ms": 1402.37639,
+        "end_mib": 636.75,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 15.441704,
+        "ms": 948.747586,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 2,
+        "start_mib": 636.73046875,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 372168,
+        "cached": true,
+        "check_ms": 170.044441,
+        "cpu_ms": 170.379221,
+        "end_mib": 636.75,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 0.468224,
+        "ms": 170.522419,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 2,
+        "start_mib": 636.75,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 372168,
+        "cached": true,
+        "check_ms": 165.093594,
+        "cpu_ms": 165.411101,
+        "end_mib": 636.75,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 0.450398,
+        "ms": 165.554697,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 3,
+        "start_mib": 636.75,
+        "volume": 3210.4943264639332
+      },
+      {
+        "bodies": 2,
+        "build_ms": 664.711563,
+        "bytes": 372168,
+        "cached": false,
+        "check_ms": 165.32044,
+        "cpu_ms": 1409.075753,
+        "end_mib": 636.75,
+        "error_mm3": 1.318767317570746e-10,
+        "export_ms": 14.31923,
+        "ms": 948.166555,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 3
+        },
+        "round": 3,
+        "start_mib": 636.75,
+        "volume": 3210.4943264639332
+      }
+    ],
+    "reuse_ms": 166.437253,
+    "saved_pct": 82.45716189890786
+  },
+  {
+    "control_ms": 2115.155269,
+    "edited": {
+      "bodies": 2,
+      "build_ms": 1591.889478,
+      "bytes": 627378,
+      "check_ms": 302.351704,
+      "cpu_ms": 3252.295425,
+      "end_mib": 638.61328125,
+      "error_mm3": 7.594280759803951e-11,
+      "export_ms": 22.575473,
+      "ms": 2113.522115,
+      "parameters": {
+        "pitch": 3.25,
+        "turns": 8
+      },
+      "start_mib": 638.609375,
+      "volume": 7914.618424801803
+    },
+    "level": 1,
+    "name": "threaded",
+    "records": [
+      {
+        "bodies": 2,
+        "build_ms": 1607.295775,
+        "bytes": 626623,
+        "cached": false,
+        "check_ms": 304.500241,
+        "cpu_ms": 3265.281112,
+        "end_mib": 638.59375,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 24.111723,
+        "ms": 2133.567775,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 0,
+        "start_mib": 636.9921875,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 626623,
+        "cached": true,
+        "check_ms": 304.991318,
+        "cpu_ms": 305.433939,
+        "end_mib": 638.59375,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 0.653719,
+        "ms": 305.655833,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 0,
+        "start_mib": 638.59375,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 626623,
+        "cached": true,
+        "check_ms": 303.87259,
+        "cpu_ms": 304.266908,
+        "end_mib": 638.59375,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 0.518038,
+        "ms": 304.399862,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 1,
+        "start_mib": 638.59375,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 1595.691228,
+        "bytes": 626623,
+        "cached": false,
+        "check_ms": 303.442349,
+        "cpu_ms": 3263.455347,
+        "end_mib": 638.59765625,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 23.125937,
+        "ms": 2119.116052,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 1,
+        "start_mib": 638.59375,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 1591.825563,
+        "bytes": 626623,
+        "cached": false,
+        "check_ms": 303.070356,
+        "cpu_ms": 3248.063245,
+        "end_mib": 638.59765625,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 23.325384,
+        "ms": 2115.155269,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 2,
+        "start_mib": 638.59765625,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 626623,
+        "cached": true,
+        "check_ms": 303.215982,
+        "cpu_ms": 303.66874,
+        "end_mib": 638.59765625,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 0.583425,
+        "ms": 303.8091,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 2,
+        "start_mib": 638.59765625,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 626623,
+        "cached": true,
+        "check_ms": 302.607701,
+        "cpu_ms": 302.996794,
+        "end_mib": 638.59765625,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 0.529233,
+        "ms": 303.146849,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 3,
+        "start_mib": 638.59765625,
+        "volume": 7360.539256085682
+      },
+      {
+        "bodies": 2,
+        "build_ms": 1587.015019,
+        "bytes": 626623,
+        "cached": false,
+        "check_ms": 302.318832,
+        "cpu_ms": 3266.544299,
+        "end_mib": 638.609375,
+        "error_mm3": 2.53749021794647e-10,
+        "export_ms": 23.244975,
+        "ms": 2109.827498,
+        "parameters": {
+          "pitch": 3.0,
+          "turns": 8
+        },
+        "round": 3,
+        "start_mib": 638.59765625,
+        "volume": 7360.539256085682
+      }
+    ],
+    "reuse_ms": 303.8091,
+    "saved_pct": 85.63655801289546
+  },
+  {
+    "control_ms": 428.827971,
+    "edited": {
+      "bodies": 5,
+      "build_ms": 97.051418,
+      "bytes": 876106,
+      "check_ms": 220.690165,
+      "cpu_ms": 451.318955,
+      "end_mib": 638.6796875,
+      "error_mm3": 4.4615262595470995e-09,
+      "export_ms": 61.074928,
+      "ms": 426.683469,
+      "parameters": {
+        "planets": 3,
+        "sun_teeth": 12
+      },
+      "start_mib": 638.6796875,
+      "volume": 6445.491436784058
+    },
+    "level": 0,
+    "name": "gear",
+    "records": [
+      {
+        "bodies": 5,
+        "build_ms": 97.457782,
+        "bytes": 875438,
+        "cached": false,
+        "check_ms": 221.48882,
+        "cpu_ms": 460.797478,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 66.649991,
+        "ms": 435.850542,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 0,
+        "start_mib": 638.61328125,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 0.0,
+        "bytes": 875438,
+        "cached": true,
+        "check_ms": 233.592031,
+        "cpu_ms": 234.08778,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 0.665318,
+        "ms": 234.266723,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 0,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 0.0,
+        "bytes": 875438,
+        "cached": true,
+        "check_ms": 227.34456,
+        "cpu_ms": 227.796788,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 0.58581,
+        "ms": 227.939623,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 1,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 97.606673,
+        "bytes": 875438,
+        "cached": false,
+        "check_ms": 229.916687,
+        "cpu_ms": 469.937688,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 67.224134,
+        "ms": 445.150083,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 1,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 96.208147,
+        "bytes": 875438,
+        "cached": false,
+        "check_ms": 220.97673,
+        "cpu_ms": 450.816699,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 60.870565,
+        "ms": 425.829331,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 2,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 0.0,
+        "bytes": 875438,
+        "cached": true,
+        "check_ms": 219.629441,
+        "cpu_ms": 220.196412,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 0.681481,
+        "ms": 220.324652,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 2,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 0.0,
+        "bytes": 875438,
+        "cached": true,
+        "check_ms": 220.618328,
+        "cpu_ms": 221.041727,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 0.599009,
+        "ms": 221.226691,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 3,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      },
+      {
+        "bodies": 5,
+        "build_ms": 96.882158,
+        "bytes": 875438,
+        "cached": false,
+        "check_ms": 222.864662,
+        "cpu_ms": 453.749243,
+        "end_mib": 638.6796875,
+        "error_mm3": 4.053617885801941e-09,
+        "export_ms": 61.455413,
+        "ms": 428.827971,
+        "parameters": {
+          "planets": 3,
+          "sun_teeth": 12
+        },
+        "round": 3,
+        "start_mib": 638.6796875,
+        "volume": 5859.537669803687
+      }
+    ],
+    "reuse_ms": 221.226691,
+    "saved_pct": 48.4113196991061
+  },
+  {
+    "control_ms": 886.781916,
+    "edited": {
+      "bodies": 7,
+      "build_ms": 168.569422,
+      "bytes": 1792556,
+      "check_ms": 471.371692,
+      "cpu_ms": 949.295109,
+      "end_mib": 638.6875,
+      "error_mm3": 4.856701707467437e-09,
+      "export_ms": 163.599312,
+      "ms": 912.265362,
+      "parameters": {
+        "planets": 5,
+        "sun_teeth": 20
+      },
+      "start_mib": 638.68359375,
+      "volume": 18908.3218994375
+    },
+    "level": 1,
+    "name": "gear",
+    "records": [
+      {
+        "bodies": 7,
+        "build_ms": 164.992617,
+        "bytes": 1791208,
+        "cached": false,
+        "check_ms": 454.573208,
+        "cpu_ms": 908.801636,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 152.09091,
+        "ms": 873.991475,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 0,
+        "start_mib": 638.6796875,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 1791208,
+        "cached": true,
+        "check_ms": 454.267244,
+        "cpu_ms": 455.096647,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 0.969098,
+        "ms": 455.245946,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 0,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 1791208,
+        "cached": true,
+        "check_ms": 458.267506,
+        "cpu_ms": 458.937468,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 0.86258,
+        "ms": 459.140241,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 1,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 157.458593,
+        "bytes": 1791208,
+        "cached": false,
+        "check_ms": 466.214698,
+        "cpu_ms": 921.335094,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 155.153487,
+        "ms": 882.432839,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 1,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 159.045509,
+        "bytes": 1791208,
+        "cached": false,
+        "check_ms": 461.781101,
+        "cpu_ms": 925.823986,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 159.384352,
+        "ms": 886.781916,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 2,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 1791208,
+        "cached": true,
+        "check_ms": 460.395587,
+        "cpu_ms": 461.177448,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 0.973554,
+        "ms": 461.379486,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 2,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 1791208,
+        "cached": true,
+        "check_ms": 459.354744,
+        "cpu_ms": 460.034402,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 0.82921,
+        "ms": 460.194259,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 3,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      },
+      {
+        "bodies": 7,
+        "build_ms": 158.78949,
+        "bytes": 1791208,
+        "cached": false,
+        "check_ms": 476.670259,
+        "cpu_ms": 939.502014,
+        "end_mib": 638.68359375,
+        "error_mm3": 4.432877176441252e-09,
+        "export_ms": 158.91062,
+        "ms": 900.638853,
+        "parameters": {
+          "planets": 5,
+          "sun_teeth": 20
+        },
+        "round": 3,
+        "start_mib": 638.68359375,
+        "volume": 17189.38354494317
+      }
+    ],
+    "reuse_ms": 460.194259,
+    "saved_pct": 48.105137159788455
+  },
+  {
+    "control_ms": 85.194645,
+    "edited": {
+      "bodies": 7,
+      "build_ms": 15.501084,
+      "bytes": 127884,
+      "check_ms": 51.45034,
+      "cpu_ms": 92.354607,
+      "end_mib": 638.6875,
+      "error_mm3": 1.1732481652870774e-10,
+      "export_ms": 9.540276,
+      "ms": 90.18812,
+      "parameters": {
+        "leaves": 6
+      },
+      "start_mib": 638.6875,
+      "volume": 6641.721669423017
+    },
+    "level": 0,
+    "name": "iris",
+    "records": [
+      {
+        "bodies": 7,
+        "build_ms": 16.018152,
+        "bytes": 127874,
+        "cached": false,
+        "check_ms": 46.530835,
+        "cpu_ms": 88.677592,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 10.147547,
+        "ms": 86.361856,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 0,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 127874,
+        "cached": true,
+        "check_ms": 49.557703,
+        "cpu_ms": 49.820426,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.425231,
+        "ms": 49.993079,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 0,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 127874,
+        "cached": true,
+        "check_ms": 46.853614,
+        "cpu_ms": 47.103656,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.373814,
+        "ms": 47.237193,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 1,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 15.754631,
+        "bytes": 127874,
+        "cached": false,
+        "check_ms": 46.112706,
+        "cpu_ms": 87.540545,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 9.503913,
+        "ms": 85.194645,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 1,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 15.865705,
+        "bytes": 127876,
+        "cached": false,
+        "check_ms": 46.581331,
+        "cpu_ms": 88.254702,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 9.616339,
+        "ms": 85.950526,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 2,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 127874,
+        "cached": true,
+        "check_ms": 46.822618,
+        "cpu_ms": 47.073122,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.375266,
+        "ms": 47.206728,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 2,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 0.0,
+        "bytes": 127874,
+        "cached": true,
+        "check_ms": 46.82397,
+        "cpu_ms": 47.061504,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.3573,
+        "ms": 47.190794,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 3,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      },
+      {
+        "bodies": 7,
+        "build_ms": 15.584868,
+        "bytes": 127881,
+        "cached": false,
+        "check_ms": 46.205233,
+        "cpu_ms": 87.04028,
+        "end_mib": 638.6875,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 9.350404,
+        "ms": 84.780291,
+        "parameters": {
+          "leaves": 6
+        },
+        "round": 3,
+        "start_mib": 638.6875,
+        "volume": 6650.769456265357
+      }
+    ],
+    "reuse_ms": 47.206728,
+    "saved_pct": 44.58955959027706
+  },
+  {
+    "control_ms": 146.170059,
+    "edited": {
+      "bodies": 13,
+      "build_ms": 17.03544,
+      "bytes": 246410,
+      "check_ms": 86.462906,
+      "cpu_ms": 149.423825,
+      "end_mib": 638.69140625,
+      "error_mm3": 1.1732481652870774e-10,
+      "export_ms": 17.468052,
+      "ms": 147.085646,
+      "parameters": {
+        "leaves": 12
+      },
+      "start_mib": 638.69140625,
+      "volume": 7854.771233442756
+    },
+    "level": 1,
+    "name": "iris",
+    "records": [
+      {
+        "bodies": 13,
+        "build_ms": 17.235908,
+        "bytes": 246404,
+        "cached": false,
+        "check_ms": 86.642792,
+        "cpu_ms": 149.98283,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 17.721988,
+        "ms": 147.66161,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 0,
+        "start_mib": 638.6875,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 0.0,
+        "bytes": 246404,
+        "cached": true,
+        "check_ms": 86.779104,
+        "cpu_ms": 87.082984,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.432481,
+        "ms": 87.22119,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 0,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 0.0,
+        "bytes": 246404,
+        "cached": true,
+        "check_ms": 86.31694,
+        "cpu_ms": 86.603423,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.425911,
+        "ms": 86.752535,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 1,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 17.295645,
+        "bytes": 246404,
+        "cached": false,
+        "check_ms": 85.466058,
+        "cpu_ms": 148.441397,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 17.100296,
+        "ms": 146.170059,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 1,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 17.123891,
+        "bytes": 246404,
+        "cached": false,
+        "check_ms": 86.946393,
+        "cpu_ms": 150.061651,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 17.3723,
+        "ms": 147.812114,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 2,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 0.0,
+        "bytes": 246404,
+        "cached": true,
+        "check_ms": 86.614351,
+        "cpu_ms": 86.914233,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.419712,
+        "ms": 87.042826,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 2,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 0.0,
+        "bytes": 246404,
+        "cached": true,
+        "check_ms": 85.973591,
+        "cpu_ms": 86.248277,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 0.406112,
+        "ms": 86.389246,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 3,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      },
+      {
+        "bodies": 13,
+        "build_ms": 17.063862,
+        "bytes": 246404,
+        "cached": false,
+        "check_ms": 85.88604,
+        "cpu_ms": 148.307407,
+        "end_mib": 638.69140625,
+        "error_mm3": 1.1732481652870774e-10,
+        "export_ms": 17.040077,
+        "ms": 145.985425,
+        "parameters": {
+          "leaves": 12
+        },
+        "round": 3,
+        "start_mib": 638.69140625,
+        "volume": 7872.866807127434
+      }
+    ],
+    "reuse_ms": 86.752535,
+    "saved_pct": 40.64958610983389
+  },
+  {
+    "control_ms": 84.299568,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 20.98092,
+      "bytes": 175958,
+      "check_ms": 42.621122,
+      "cpu_ms": 89.016822,
+      "end_mib": 640.76171875,
+      "error_mm3": 3.637978807091713e-12,
+      "export_ms": 11.497452,
+      "ms": 84.161307,
+      "parameters": {
+        "branches": 1,
+        "linear_deflection_mm": 1.3956352382020312,
+        "peak_strain": 0.0009559214832241863
+      },
+      "start_mib": 640.76171875,
+      "volume": 1813.000000000004
+    },
+    "level": 0,
+    "name": "flex",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 29.271103,
+        "bytes": 175968,
+        "cached": false,
+        "check_ms": 42.46093,
+        "cpu_ms": 97.286968,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 11.733308,
+        "ms": 92.554769,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 0,
+        "start_mib": 638.69140625,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 175968,
+        "cached": true,
+        "check_ms": 43.875307,
+        "cpu_ms": 44.136104,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 0.394235,
+        "ms": 44.277865,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 0,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 175968,
+        "cached": true,
+        "check_ms": 42.418848,
+        "cpu_ms": 42.661026,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 0.362938,
+        "ms": 42.790359,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 1,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 21.238241,
+        "bytes": 175968,
+        "cached": false,
+        "check_ms": 42.473469,
+        "cpu_ms": 89.079045,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 11.517878,
+        "ms": 84.290314,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 1,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 21.335716,
+        "bytes": 175968,
+        "cached": false,
+        "check_ms": 42.364838,
+        "cpu_ms": 89.097515,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 11.580993,
+        "ms": 84.299568,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 2,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 175968,
+        "cached": true,
+        "check_ms": 43.029684,
+        "cpu_ms": 43.285854,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 0.391821,
+        "ms": 43.430899,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 2,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 175968,
+        "cached": true,
+        "check_ms": 42.809747,
+        "cpu_ms": 43.048801,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 0.371311,
+        "ms": 43.190632,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 3,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      },
+      {
+        "bodies": 1,
+        "build_ms": 21.418959,
+        "bytes": 175968,
+        "cached": false,
+        "check_ms": 42.432918,
+        "cpu_ms": 89.509444,
+        "end_mib": 640.76171875,
+        "error_mm3": 6.821210263296962e-13,
+        "export_ms": 11.645157,
+        "ms": 84.646071,
+        "parameters": {
+          "branches": 1,
+          "linear_deflection_mm": 1.8524327917000283,
+          "peak_strain": 0.0011564175653229884
+        },
+        "round": 3,
+        "start_mib": 640.76171875,
+        "volume": 1750.0000000000005
+      }
+    ],
+    "reuse_ms": 43.190632,
+    "saved_pct": 48.765298536286686
+  },
+  {
+    "control_ms": 220.66296,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 56.297491,
+      "bytes": 471493,
+      "check_ms": 110.437811,
+      "cpu_ms": 236.959828,
+      "end_mib": 640.85546875,
+      "error_mm3": 2.8558133635669947e-10,
+      "export_ms": 31.480008,
+      "ms": 223.677765,
+      "parameters": {
+        "branches": 3,
+        "linear_deflection_mm": 0.09982018129655672,
+        "peak_strain": 0.00020774874366203205
+      },
+      "start_mib": 640.85546875,
+      "volume": 5438.9999999997135
+    },
+    "level": 1,
+    "name": "flex",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 56.83734,
+        "bytes": 471523,
+        "cached": false,
+        "check_ms": 109.122759,
+        "cpu_ms": 234.421003,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 30.585872,
+        "ms": 221.1624,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 0,
+        "start_mib": 640.76171875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 471523,
+        "cached": true,
+        "check_ms": 109.306377,
+        "cpu_ms": 109.693406,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 0.516755,
+        "ms": 109.832546,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 0,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 471523,
+        "cached": true,
+        "check_ms": 109.13052,
+        "cpu_ms": 109.465358,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 0.479731,
+        "ms": 109.620607,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 1,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 56.730113,
+        "bytes": 471523,
+        "cached": false,
+        "check_ms": 108.613946,
+        "cpu_ms": 233.948093,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 30.24247,
+        "ms": 220.66296,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 1,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 56.854305,
+        "bytes": 471523,
+        "cached": false,
+        "check_ms": 109.072045,
+        "cpu_ms": 234.475268,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 30.876797,
+        "ms": 221.920667,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 2,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 471523,
+        "cached": true,
+        "check_ms": 108.964087,
+        "cpu_ms": 109.376957,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 0.54046,
+        "ms": 109.51374,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 2,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 471523,
+        "cached": true,
+        "check_ms": 109.301279,
+        "cpu_ms": 109.636271,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 0.464388,
+        "ms": 109.774501,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 3,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      },
+      {
+        "bodies": 1,
+        "build_ms": 55.987969,
+        "bytes": 471523,
+        "cached": false,
+        "check_ms": 109.503456,
+        "cpu_ms": 233.63484,
+        "end_mib": 640.85546875,
+        "error_mm3": 1.4279066817834973e-10,
+        "export_ms": 30.087414,
+        "ms": 220.2802,
+        "parameters": {
+          "branches": 3,
+          "linear_deflection_mm": 0.13063323301830487,
+          "peak_strain": 0.0002434602113734418
+        },
+        "round": 3,
+        "start_mib": 640.85546875,
+        "volume": 5249.999999999857
+      }
+    ],
+    "reuse_ms": 109.620607,
+    "saved_pct": 50.32215329659313
+  },
+  {
+    "control_ms": 270.616267,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 44.933175,
+      "bytes": 34448,
+      "check_ms": 123.303284,
+      "cpu_ms": 287.313989,
+      "end_mib": 640.859375,
+      "error_mm3": 1.949956640601158e-08,
+      "export_ms": 2.950691,
+      "ms": 270.801842,
+      "parameters": {
+        "sections": 5
+      },
+      "start_mib": 640.859375,
+      "volume": 76308.20980598294
+    },
+    "level": 0,
+    "name": "lamp",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 44.472392,
+        "bytes": 34445,
+        "cached": false,
+        "check_ms": 123.226157,
+        "cpu_ms": 287.453432,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 2.945824,
+        "ms": 271.109212,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 0,
+        "start_mib": 640.85546875,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 34445,
+        "cached": true,
+        "check_ms": 123.979638,
+        "cpu_ms": 124.16287,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 0.324344,
+        "ms": 124.314046,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 34445,
+        "cached": true,
+        "check_ms": 123.765795,
+        "cpu_ms": 123.954061,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 0.324834,
+        "ms": 124.103018,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 43.974701,
+        "bytes": 34445,
+        "cached": false,
+        "check_ms": 123.095099,
+        "cpu_ms": 285.993081,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 2.769964,
+        "ms": 270.28682,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 43.818804,
+        "bytes": 34445,
+        "cached": false,
+        "check_ms": 123.728033,
+        "cpu_ms": 286.49041,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 2.812727,
+        "ms": 270.885136,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 34445,
+        "cached": true,
+        "check_ms": 123.768654,
+        "cpu_ms": 123.978617,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 0.339603,
+        "ms": 124.118472,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 34445,
+        "cached": true,
+        "check_ms": 129.514245,
+        "cpu_ms": 129.683079,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 0.308987,
+        "ms": 129.833458,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      },
+      {
+        "bodies": 1,
+        "build_ms": 44.129574,
+        "bytes": 34445,
+        "cached": false,
+        "check_ms": 123.241673,
+        "cpu_ms": 286.252104,
+        "end_mib": 640.859375,
+        "error_mm3": 1.949956640601158e-08,
+        "export_ms": 2.832466,
+        "ms": 270.616267,
+        "parameters": {
+          "sections": 5
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 78562.30253493364
+      }
+    ],
+    "reuse_ms": 124.118472,
+    "saved_pct": 54.13488132995346
+  },
+  {
+    "control_ms": 824.364191,
+    "edited": {
+      "bodies": 1,
+      "build_ms": 72.585155,
+      "bytes": 46908,
+      "check_ms": 382.454526,
+      "cpu_ms": 847.035853,
+      "end_mib": 640.859375,
+      "error_mm3": 1.733133103698492e-08,
+      "export_ms": 3.21039,
+      "ms": 819.295761,
+      "parameters": {
+        "sections": 10
+      },
+      "start_mib": 640.859375,
+      "volume": 75267.54450767265
+    },
+    "level": 1,
+    "name": "lamp",
+    "records": [
+      {
+        "bodies": 1,
+        "build_ms": 72.651718,
+        "bytes": 46905,
+        "cached": false,
+        "check_ms": 384.317276,
+        "cpu_ms": 855.313964,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 3.259899,
+        "ms": 827.240353,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 46905,
+        "cached": true,
+        "check_ms": 391.397394,
+        "cpu_ms": 391.588888,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 0.385761,
+        "ms": 391.794223,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 46905,
+        "cached": true,
+        "check_ms": 383.269994,
+        "cpu_ms": 383.458658,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 0.358741,
+        "ms": 383.638331,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 72.117296,
+        "bytes": 46905,
+        "cached": false,
+        "check_ms": 383.446216,
+        "cpu_ms": 854.122045,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 3.340279,
+        "ms": 824.364191,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 72.975828,
+        "bytes": 46905,
+        "cached": false,
+        "check_ms": 383.359732,
+        "cpu_ms": 850.587184,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 3.14303,
+        "ms": 820.748369,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 46905,
+        "cached": true,
+        "check_ms": 383.4868,
+        "cpu_ms": 383.680574,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 0.345079,
+        "ms": 383.842505,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 0.0,
+        "bytes": 46905,
+        "cached": true,
+        "check_ms": 383.552928,
+        "cpu_ms": 383.756928,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 0.326712,
+        "ms": 383.888934,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      },
+      {
+        "bodies": 1,
+        "build_ms": 72.47998,
+        "bytes": 46905,
+        "cached": false,
+        "check_ms": 388.370279,
+        "cpu_ms": 854.616963,
+        "end_mib": 640.859375,
+        "error_mm3": 1.733133103698492e-08,
+        "export_ms": 3.205572,
+        "ms": 825.589703,
+        "parameters": {
+          "sections": 10
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 77521.63723662334
+      }
+    ],
+    "reuse_ms": 383.842505,
+    "saved_pct": 53.43775127660779
+  },
+  {
+    "control_ms": 1810.031145,
+    "edited": {
+      "bodies": 12,
+      "build_ms": 68.36086,
+      "bytes": 4223263,
+      "check_ms": 1084.284068,
+      "cpu_ms": 1764.238176,
+      "end_mib": 640.859375,
+      "error_mm3": 1.5063505998114124e-12,
+      "export_ms": 327.915301,
+      "ms": 1764.532916,
+      "parameters": {
+        "crossings": 36,
+        "strips": 12
+      },
+      "start_mib": 640.859375,
+      "volume": 725.7599999999825
+    },
+    "level": 0,
+    "name": "weave",
+    "records": [
+      {
+        "bodies": 12,
+        "build_ms": 75.725651,
+        "bytes": 4223242,
+        "cached": false,
+        "check_ms": 1119.171439,
+        "cpu_ms": 1807.383122,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 321.629212,
+        "ms": 1807.643219,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 0.0,
+        "bytes": 4223242,
+        "cached": true,
+        "check_ms": 1095.127123,
+        "cpu_ms": 1096.832109,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 1.866676,
+        "ms": 1097.006588,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 0.0,
+        "bytes": 4223242,
+        "cached": true,
+        "check_ms": 1087.037145,
+        "cpu_ms": 1088.350629,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 95.879098,
+        "ms": 1182.931104,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 68.453188,
+        "bytes": 4223242,
+        "cached": false,
+        "check_ms": 1140.058783,
+        "cpu_ms": 1837.936918,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 335.645948,
+        "ms": 1839.492554,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 1,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 67.768673,
+        "bytes": 4223140,
+        "cached": false,
+        "check_ms": 1138.84693,
+        "cpu_ms": 1808.637925,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 317.265485,
+        "ms": 1808.881834,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 0.0,
+        "bytes": 4223242,
+        "cached": true,
+        "check_ms": 1093.214697,
+        "cpu_ms": 1094.843029,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 1.819002,
+        "ms": 1095.044665,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 2,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 0.0,
+        "bytes": 4223242,
+        "cached": true,
+        "check_ms": 1096.177361,
+        "cpu_ms": 1097.426368,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 1.45973,
+        "ms": 1097.648058,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      },
+      {
+        "bodies": 12,
+        "build_ms": 67.797707,
+        "bytes": 4223242,
+        "cached": false,
+        "check_ms": 1096.719384,
+        "cpu_ms": 1809.789823,
+        "end_mib": 640.859375,
+        "error_mm3": 1.4779288903810084e-12,
+        "export_ms": 358.859242,
+        "ms": 1810.031145,
+        "parameters": {
+          "crossings": 36,
+          "strips": 12
+        },
+        "round": 3,
+        "start_mib": 640.859375,
+        "volume": 663.5520000000176
+      }
+    ],
+    "reuse_ms": 1097.648058,
+    "saved_pct": 39.35750437045657
+  },
+  {
+    "control_ms": 5180.385474,
+    "edited": {
+      "bodies": 20,
+      "build_ms": 135.628191,
+      "bytes": 11812895,
+      "check_ms": 3182.713848,
+      "cpu_ms": 5148.176653,
+      "end_mib": 714.3984375,
+      "error_mm3": 2.7284841053187847e-12,
+      "export_ms": 1016.816672,
+      "ms": 5179.433924,
+      "parameters": {
+        "crossings": 100,
+        "strips": 20
+      },
+      "start_mib": 714.3984375,
+      "volume": 2015.999999999953
+    },
+    "level": 1,
+    "name": "weave",
+    "records": [
+      {
+        "bodies": 20,
+        "build_ms": 134.829141,
+        "bytes": 11812785,
+        "cached": false,
+        "check_ms": 3164.547763,
+        "cpu_ms": 5170.313227,
+        "end_mib": 703.12890625,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 1041.561665,
+        "ms": 5200.46772,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 0,
+        "start_mib": 640.859375,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 0.0,
+        "bytes": 11812785,
+        "cached": true,
+        "check_ms": 3167.062825,
+        "cpu_ms": 3171.376972,
+        "end_mib": 703.12890625,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 42.890612,
+        "ms": 3209.970292,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 0,
+        "start_mib": 703.12890625,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 0.0,
+        "bytes": 11812785,
+        "cached": true,
+        "check_ms": 3181.740982,
+        "cpu_ms": 3185.039332,
+        "end_mib": 703.12890625,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 207.38863,
+        "ms": 3389.151333,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 1,
+        "start_mib": 703.12890625,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 135.318478,
+        "bytes": 11812785,
+        "cached": false,
+        "check_ms": 3182.588807,
+        "cpu_ms": 5164.513216,
+        "end_mib": 714.3984375,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 1020.772039,
+        "ms": 5180.385474,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 1,
+        "start_mib": 703.12890625,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 135.504857,
+        "bytes": 11812785,
+        "cached": false,
+        "check_ms": 3178.856169,
+        "cpu_ms": 5142.132377,
+        "end_mib": 714.3984375,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 1016.387377,
+        "ms": 5168.38499,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 2,
+        "start_mib": 714.3984375,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 0.0,
+        "bytes": 11812785,
+        "cached": true,
+        "check_ms": 3186.725951,
+        "cpu_ms": 3190.898945,
+        "end_mib": 683.828125,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 30.830565,
+        "ms": 3217.574301,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 2,
+        "start_mib": 714.3984375,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 0.0,
+        "bytes": 11812785,
+        "cached": true,
+        "check_ms": 3150.737143,
+        "cpu_ms": 3154.126173,
+        "end_mib": 694.4765625,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 33.257589,
+        "ms": 3184.011597,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 3,
+        "start_mib": 683.828125,
+        "volume": 1843.2000000000512
+      },
+      {
+        "bodies": 20,
+        "build_ms": 134.7321,
+        "bytes": 11812785,
+        "cached": false,
+        "check_ms": 3198.627815,
+        "cpu_ms": 5166.259413,
+        "end_mib": 714.3984375,
+        "error_mm3": 2.8705926524708048e-12,
+        "export_ms": 1013.370985,
+        "ms": 5181.583378,
+        "parameters": {
+          "crossings": 100,
+          "strips": 20
+        },
+        "round": 3,
+        "start_mib": 694.4765625,
+        "volume": 1843.2000000000512
+      }
+    ],
+    "reuse_ms": 3217.574301,
+    "saved_pct": 37.88928802405177
+  },
+  {
+    "control_ms": 183.063567,
+    "edited": {
+      "bodies": 15,
+      "build_ms": 11.822104,
+      "bytes": 358856,
+      "check_ms": 117.660828,
+      "cpu_ms": 194.179548,
+      "end_mib": 666.34765625,
+      "error_mm3": 6.59383658785373e-12,
+      "export_ms": 30.818797,
+      "ms": 194.327643,
+      "parameters": {
+        "components": 15
+      },
+      "start_mib": 666.34765625,
+      "volume": 22774.690471428607
+    },
+    "level": 0,
+    "name": "assembly",
+    "records": [
+      {
+        "bodies": 15,
+        "build_ms": 7.130984,
+        "bytes": 358872,
+        "cached": false,
+        "check_ms": 117.647008,
+        "cpu_ms": 189.635247,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 33.082741,
+        "ms": 189.771484,
+        "parameters": {
+          "components": 15
+        },
+        "round": 0,
+        "start_mib": 714.3984375,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 0.0,
+        "bytes": 358872,
+        "cached": true,
+        "check_ms": 117.200806,
+        "cpu_ms": 117.538153,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 0.458942,
+        "ms": 117.669171,
+        "parameters": {
+          "components": 15
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 0.0,
+        "bytes": 358872,
+        "cached": true,
+        "check_ms": 120.572234,
+        "cpu_ms": 120.833901,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 0.452022,
+        "ms": 121.03422,
+        "parameters": {
+          "components": 15
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 7.103944,
+        "bytes": 358872,
+        "cached": false,
+        "check_ms": 117.838643,
+        "cpu_ms": 183.310784,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 26.840377,
+        "ms": 183.447778,
+        "parameters": {
+          "components": 15
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 7.136483,
+        "bytes": 358872,
+        "cached": false,
+        "check_ms": 117.434262,
+        "cpu_ms": 182.39753,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 26.333764,
+        "ms": 182.544306,
+        "parameters": {
+          "components": 15
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 0.0,
+        "bytes": 358872,
+        "cached": true,
+        "check_ms": 117.871312,
+        "cpu_ms": 118.216739,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 0.494766,
+        "ms": 118.37545,
+        "parameters": {
+          "components": 15
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 0.0,
+        "bytes": 358872,
+        "cached": true,
+        "check_ms": 119.831233,
+        "cpu_ms": 120.129177,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 0.432362,
+        "ms": 120.273381,
+        "parameters": {
+          "components": 15
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      },
+      {
+        "bodies": 15,
+        "build_ms": 7.176593,
+        "bytes": 358872,
+        "cached": false,
+        "check_ms": 117.596593,
+        "cpu_ms": 182.908839,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 26.535684,
+        "ms": 183.063567,
+        "parameters": {
+          "components": 15
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 22843.805509807582
+      }
+    ],
+    "reuse_ms": 120.273381,
+    "saved_pct": 34.299662695854714
+  },
+  {
+    "control_ms": 1923.227839,
+    "edited": {
+      "bodies": 150,
+      "build_ms": 23.485496,
+      "bytes": 3747247,
+      "check_ms": 1244.996535,
+      "cpu_ms": 1934.481738,
+      "end_mib": 666.34765625,
+      "error_mm3": 6.59383658785373e-12,
+      "export_ms": 327.737543,
+      "ms": 1935.052984,
+      "parameters": {
+        "components": 150
+      },
+      "start_mib": 666.34765625,
+      "volume": 228368.94005969685
+    },
+    "level": 1,
+    "name": "assembly",
+    "records": [
+      {
+        "bodies": 150,
+        "build_ms": 18.640824,
+        "bytes": 3747113,
+        "cached": false,
+        "check_ms": 1235.103243,
+        "cpu_ms": 1920.607567,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 327.660111,
+        "ms": 1920.92056,
+        "parameters": {
+          "components": 150
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 0.0,
+        "bytes": 3747113,
+        "cached": true,
+        "check_ms": 1241.86435,
+        "cpu_ms": 1243.319547,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 1.663905,
+        "ms": 1243.540233,
+        "parameters": {
+          "components": 150
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 0.0,
+        "bytes": 3747113,
+        "cached": true,
+        "check_ms": 1239.545344,
+        "cpu_ms": 1240.615816,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 10.980657,
+        "ms": 1250.538711,
+        "parameters": {
+          "components": 150
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 18.727164,
+        "bytes": 3747113,
+        "cached": false,
+        "check_ms": 1238.009465,
+        "cpu_ms": 1916.827908,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 320.602876,
+        "ms": 1917.383187,
+        "parameters": {
+          "components": 150
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 18.730836,
+        "bytes": 3747113,
+        "cached": false,
+        "check_ms": 1230.236183,
+        "cpu_ms": 1916.072697,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 333.095555,
+        "ms": 1923.227839,
+        "parameters": {
+          "components": 150
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 0.0,
+        "bytes": 3747113,
+        "cached": true,
+        "check_ms": 1243.963871,
+        "cpu_ms": 1245.437768,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 2.048167,
+        "ms": 1246.025728,
+        "parameters": {
+          "components": 150
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 0.0,
+        "bytes": 3747113,
+        "cached": true,
+        "check_ms": 1254.073247,
+        "cpu_ms": 1255.214723,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 18.550528,
+        "ms": 1272.637035,
+        "parameters": {
+          "components": 150
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      },
+      {
+        "bodies": 150,
+        "build_ms": 18.506083,
+        "bytes": 3747129,
+        "cached": false,
+        "check_ms": 1244.48366,
+        "cpu_ms": 1936.06053,
+        "end_mib": 666.34765625,
+        "error_mm3": 4.774847184307873e-12,
+        "export_ms": 331.2444,
+        "ms": 1936.318,
+        "parameters": {
+          "components": 150
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 228438.05509807583
+      }
+    ],
+    "reuse_ms": 1250.538711,
+    "saved_pct": 34.977089784108514
+  },
+  {
+    "control_ms": 91.420732,
+    "edited": {
+      "bodies": 2,
+      "build_ms": 32.672654,
+      "bytes": 150991,
+      "check_ms": 41.377338,
+      "cpu_ms": 108.020268,
+      "end_mib": 666.34765625,
+      "error_mm3": 0.0,
+      "export_ms": 10.063747,
+      "ms": 91.508933,
+      "parameters": {
+        "inside_width": 75,
+        "vents": 4
+      },
+      "start_mib": 666.34765625,
+      "volume": 116205.0
+    },
+    "level": 0,
+    "name": "packdock",
+    "records": [
+      {
+        "bodies": 2,
+        "build_ms": 32.533659,
+        "bytes": 150979,
+        "cached": false,
+        "check_ms": 41.859262,
+        "cpu_ms": 108.713924,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 10.517738,
+        "ms": 92.213637,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 150979,
+        "cached": true,
+        "check_ms": 41.91184,
+        "cpu_ms": 42.159382,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.363288,
+        "ms": 42.284622,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 150979,
+        "cached": true,
+        "check_ms": 41.506018,
+        "cpu_ms": 41.76722,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.381355,
+        "ms": 41.895656,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 32.671322,
+        "bytes": 150979,
+        "cached": false,
+        "check_ms": 41.405479,
+        "cpu_ms": 108.268003,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 10.162142,
+        "ms": 91.679715,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 32.603763,
+        "bytes": 150979,
+        "cached": false,
+        "check_ms": 41.460752,
+        "cpu_ms": 108.000896,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 9.960103,
+        "ms": 91.420732,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 150979,
+        "cached": true,
+        "check_ms": 41.471227,
+        "cpu_ms": 41.748853,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.402907,
+        "ms": 41.883328,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 150979,
+        "cached": true,
+        "check_ms": 41.653457,
+        "cpu_ms": 41.895731,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.367805,
+        "ms": 42.030416,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 32.760645,
+        "bytes": 150979,
+        "cached": false,
+        "check_ms": 41.147277,
+        "cpu_ms": 107.932898,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 10.09992,
+        "ms": 91.266463,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 4
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 113820.00000000001
+      }
+    ],
+    "reuse_ms": 41.895656,
+    "saved_pct": 54.17269684517512
+  },
+  {
+    "control_ms": 172.977063,
+    "edited": {
+      "bodies": 2,
+      "build_ms": 67.859504,
+      "bytes": 273051,
+      "check_ms": 73.997705,
+      "cpu_ms": 213.598524,
+      "end_mib": 666.34765625,
+      "error_mm3": 0.0,
+      "export_ms": 17.432781,
+      "ms": 172.398716,
+      "parameters": {
+        "inside_width": 75,
+        "vents": 12
+      },
+      "start_mib": 666.34765625,
+      "volume": 108645.0
+    },
+    "level": 1,
+    "name": "packdock",
+    "records": [
+      {
+        "bodies": 2,
+        "build_ms": 68.514964,
+        "bytes": 273033,
+        "cached": false,
+        "check_ms": 73.699794,
+        "cpu_ms": 213.398906,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 17.17542,
+        "ms": 172.60403,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 273033,
+        "cached": true,
+        "check_ms": 74.293654,
+        "cpu_ms": 74.607347,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.438279,
+        "ms": 74.740485,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 0,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 273033,
+        "cached": true,
+        "check_ms": 74.072045,
+        "cpu_ms": 74.338909,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.392,
+        "ms": 74.47356,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 68.135672,
+        "bytes": 273033,
+        "cached": false,
+        "check_ms": 74.080778,
+        "cpu_ms": 214.335093,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 17.428916,
+        "ms": 172.571893,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 1,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 68.619059,
+        "bytes": 273033,
+        "cached": false,
+        "check_ms": 74.262307,
+        "cpu_ms": 213.957306,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 17.259434,
+        "ms": 173.257849,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 273033,
+        "cached": true,
+        "check_ms": 74.080538,
+        "cpu_ms": 74.37356,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.467612,
+        "ms": 74.557074,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 2,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 0.0,
+        "bytes": 273033,
+        "cached": true,
+        "check_ms": 74.590783,
+        "cpu_ms": 74.862575,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 0.39147,
+        "ms": 74.991707,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      },
+      {
+        "bodies": 2,
+        "build_ms": 68.641161,
+        "bytes": 273033,
+        "cached": false,
+        "check_ms": 73.88618,
+        "cpu_ms": 213.931352,
+        "end_mib": 666.34765625,
+        "error_mm3": 0.0,
+        "export_ms": 17.303049,
+        "ms": 172.977063,
+        "parameters": {
+          "inside_width": 70,
+          "vents": 12
+        },
+        "round": 3,
+        "start_mib": 666.34765625,
+        "volume": 106860.00000000001
+      }
+    ],
+    "reuse_ms": 74.557074,
+    "saved_pct": 56.8977107675831
+  }
+]
