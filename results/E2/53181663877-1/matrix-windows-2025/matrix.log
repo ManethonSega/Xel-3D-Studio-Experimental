@@ -1,0 +1,434 @@
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in main
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 28, in timer
+    out=fn()
+        ^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 88, in <lambda>
+    val,m=timer(lambda:test_cell(k,methods[k],route,spec,ref,expect,folder))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 32, in test_cell
+    length=math.dist(pivots[p],pivots[q])
+           ^^^^
+NameError: name 'math' is not defined. Did you mean: 'Path'? Or did you forget to import 'math'
+Matrix round 0 0 records [['xel', 'cgal'], ['numpy', 'occt'], ['go', 'occt'], ['blood', 'cgal'], ['rust', 'occt'], ['python', 'cgal'], ['python', 'cadquery'], ['go', 'manifold'], ['go', 'build123d'], ['rust', 'cgal'], ['xel', 'occt'], ['blood', 'manifold'], ['go', 'cadquery'], ['go', 'cgal'], ['blood', 'build123d'], ['blood', 'occt'], ['rust', 'manifold'], ['python', 'occt'], ['python', 'manifold'], ['xel', 'manifold'], ['xel', 'cadquery'], ['rust', 'build123d'], ['numpy', 'manifold'], ['python', 'build123d'], ['numpy', 'cgal'], ['xel', 'build123d'], ['numpy', 'cadquery'], ['rust', 'cadquery'], ['blood', 'cadquery'], ['numpy', 'build123d']]
+Matrix round 1 0 records [['xel', 'cgal'], ['numpy', 'occt'], ['go', 'occt'], ['blood', 'cgal'], ['rust', 'occt'], ['python', 'cgal'], ['python', 'cadquery'], ['go', 'manifold'], ['go', 'build123d'], ['rust', 'cgal'], ['xel', 'occt'], ['blood', 'manifold'], ['go', 'cadquery'], ['go', 'cgal'], ['blood', 'build123d'], ['blood', 'occt'], ['rust', 'manifold'], ['python', 'occt'], ['python', 'manifold'], ['xel', 'manifold'], ['xel', 'cadquery'], ['rust', 'build123d'], ['numpy', 'manifold'], ['python', 'build123d'], ['numpy', 'cgal'], ['xel', 'build123d'], ['numpy', 'cadquery'], ['rust', 'cadquery'], ['blood', 'cadquery'], ['numpy', 'build123d']]
+Matrix round 2 0 records [['xel', 'cgal'], ['numpy', 'occt'], ['go', 'occt'], ['blood', 'cgal'], ['rust', 'occt'], ['python', 'cgal'], ['python', 'cadquery'], ['go', 'manifold'], ['go', 'build123d'], ['rust', 'cgal'], ['xel', 'occt'], ['blood', 'manifold'], ['go', 'cadquery'], ['go', 'cgal'], ['blood', 'build123d'], ['blood', 'occt'], ['rust', 'manifold'], ['python', 'occt'], ['python', 'manifold'], ['xel', 'manifold'], ['xel', 'cadquery'], ['rust', 'build123d'], ['numpy', 'manifold'], ['python', 'build123d'], ['numpy', 'cgal'], ['xel', 'build123d'], ['numpy', 'cadquery'], ['rust', 'cadquery'], ['blood', 'cadquery'], ['numpy', 'build123d']]
+Matrix round 3 0 records [['xel', 'cgal'], ['numpy', 'occt'], ['go', 'occt'], ['blood', 'cgal'], ['rust', 'occt'], ['python', 'cgal'], ['python', 'cadquery'], ['go', 'manifold'], ['go', 'build123d'], ['rust', 'cgal'], ['xel', 'occt'], ['blood', 'manifold'], ['go', 'cadquery'], ['go', 'cgal'], ['blood', 'build123d'], ['blood', 'occt'], ['rust', 'manifold'], ['python', 'occt'], ['python', 'manifold'], ['xel', 'manifold'], ['xel', 'cadquery'], ['rust', 'build123d'], ['numpy', 'manifold'], ['python', 'build123d'], ['numpy', 'cgal'], ['xel', 'build123d'], ['numpy', 'cadquery'], ['rust', 'cadquery'], ['blood', 'cadquery'], ['numpy', 'build123d']]
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 107, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\matrix.py", line 105, in main
+    check(len(data)==120 and not bad,bad)
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 34, in check
+    if not ok: raise ValueError(str(detail))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: [['xel', 'cgal'], ['numpy', 'occt'], ['go', 'occt'], ['blood', 'cgal'], ['rust', 'occt'], ['python', 'cgal'], ['python', 'cadquery'], ['go', 'manifold'], ['go', 'build123d'], ['rust', 'cgal'], ['xel', 'occt'], ['blood', 'manifold'], ['go', 'cadquery'], ['go', 'cgal'], ['blood', 'build123d'], ['blood', 'occt'], ['rust', 'manifold'], ['python', 'occt'], ['python', 'manifold'], ['xel', 'manifold'], ['xel', 'cadquery'], ['rust', 'build123d'], ['numpy', 'manifold'], ['python', 'build123d'], ['numpy', 'cgal'], ['xel', 'build123d'], ['numpy', 'cadquery'], ['rust', 'cadquery'], ['blood', 'cadquery'], ['numpy', 'build123d']]

@@ -1,0 +1,12 @@
+{
+  "affinity": [
+    0,
+    1
+  ],
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "py": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "ram_gib": 15.609260559082031,
+  "run": "53181663877",
+  "sha": "be2a17aeeca0a628eafb6e2093d7b817215130d9"
+}
