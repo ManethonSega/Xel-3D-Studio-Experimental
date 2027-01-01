@@ -1,0 +1,41 @@
+> curl -fLsS --retry 4 https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.8.1/PrusaSlicer-2.8.1%2Blinux-x64-newer-distros-GTK3-202409181416.AppImage -o /home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/e1/build/slicer.AppImage
+Manufacture xel 0
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture python 0
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture rust 0
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture go 0
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture blood 0
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture python 1
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture rust 1
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture go 1
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture blood 1
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture xel 1
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture rust 2
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture go 2
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture blood 2
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture xel 2
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture python 2
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture go 3
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture blood 3
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture xel 3
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture python 3
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Manufacture rust 3
+Max deltas for volume, bounds, fill, filament, support, rank, profile [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

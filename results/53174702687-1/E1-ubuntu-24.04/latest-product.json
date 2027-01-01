@@ -1,0 +1,397 @@
+{
+  "bed": [
+    220,
+    220,
+    250
+  ],
+  "brief": "Contain 85 mL with a 32 mm mouth under 95 mm",
+  "candidates": [
+    {
+      "dimensions": {
+        "depth": 57.867402255734,
+        "height": 50.38311627283369,
+        "width": 57.867402255734
+      },
+      "instructions": [
+        "Print upright on the flat base. Volume is measured to the rim with no headroom.",
+        "Verify wall continuity, fit and stability before use. Liquid tightness and food contact are untested."
+      ],
+      "objective": {
+        "domain": "capacity",
+        "maxHeight": 95.0,
+        "opening": 32.0,
+        "volumeML": 85.0
+      },
+      "parts": [
+        "Shell"
+      ],
+      "proof": {
+        "capacityML": 84.99999999999999,
+        "expectedVolume": 25324.716786701953,
+        "floor": 3,
+        "height": 50.38311627283309,
+        "initialML": 77.23682392606513,
+        "iterations": 1,
+        "maxSlope": 0.49578883913057764,
+        "measuredML": 85.00000000000101,
+        "minimumWall": 2.2,
+        "profile": [
+          [
+            25.00447683319508,
+            3.0
+          ],
+          [
+            25.216770360787812,
+            5.961444767052068
+          ],
+          [
+            25.432924293705575,
+            8.922889534104137
+          ],
+          [
+            25.694773064532328,
+            11.884334301156205
+          ],
+          [
+            25.999007259024545,
+            14.845779068208273
+          ],
+          [
+            26.29158458993117,
+            17.80722383526034
+          ],
+          [
+            26.47815560530965,
+            20.76866860231241
+          ],
+          [
+            26.44878717870238,
+            23.730113369364478
+          ],
+          [
+            26.110427384304263,
+            26.691558136416546
+          ],
+          [
+            25.416961548414136,
+            29.653002903468614
+          ],
+          [
+            24.386133790732142,
+            32.61444767052068
+          ],
+          [
+            23.096039554686215,
+            35.57589243757275
+          ],
+          [
+            21.660738353120212,
+            38.53733720462482
+          ],
+          [
+            20.19248708991414,
+            41.49878197167689
+          ],
+          [
+            18.76391362061263,
+            44.460226738728956
+          ],
+          [
+            17.38438485784568,
+            47.42167150578102
+          ],
+          [
+            16.0,
+            50.38311627283309
+          ]
+        ],
+        "wall": 2.455545522557299
+      },
+      "rankCost": 0.471731,
+      "score": 0.3517310715860352,
+      "slicing": {
+        "filamentMM": 9146.731,
+        "plates": [
+          {
+            "bearingHits": 0,
+            "bridgeMM3": 604.197,
+            "filamentMM": 9146.731,
+            "file": "Plate-01.3mf",
+            "layers": 252,
+            "longestBridgeMove": 52.171,
+            "modelHash": "e8e32ff002c2b4dfc2703d5988a2b1477f040f6df7cbe5b29c01511fb33e6e47",
+            "sha256": "1b60d2562daa0dce7348c449e74df7fee742fa1d086880f25045475def4878cf",
+            "supportLayers": 0,
+            "supportMM3": 0.0
+          }
+        ],
+        "supportMM3": 0.0
+      },
+      "stepHash": "6c04868c6ccf92cb4d9a928ba14006029f84bf566314af3e782bb9a242866cae",
+      "volume": 25324.716786702113
+    },
+    {
+      "dimensions": {
+        "depth": 41.523738471484,
+        "height": 93.337576494175,
+        "width": 41.52373847148466
+      },
+      "instructions": [
+        "Print upright on the flat base. Volume is measured to the rim with no headroom.",
+        "Verify wall continuity, fit and stability before use. Liquid tightness and food contact are untested."
+      ],
+      "objective": {
+        "domain": "capacity",
+        "maxHeight": 95.0,
+        "opening": 32.0,
+        "volumeML": 85.0
+      },
+      "parts": [
+        "Shell"
+      ],
+      "proof": {
+        "capacityML": 85.00000000000003,
+        "expectedVolume": 26749.002982851554,
+        "floor": 3,
+        "height": 93.33757649417505,
+        "initialML": 75.63450410827073,
+        "iterations": 1,
+        "maxSlope": 0.1480132405397037,
+        "measuredML": 84.99999999999642,
+        "minimumWall": 2.2,
+        "profile": [
+          [
+            17.212256415504466,
+            3.0
+          ],
+          [
+            17.73514002139624,
+            8.64609853088594
+          ],
+          [
+            18.140226389810813,
+            14.292197061771882
+          ],
+          [
+            18.383338790612132,
+            19.938295592657823
+          ],
+          [
+            18.490239678965004,
+            25.584394123543763
+          ],
+          [
+            18.526291917154044,
+            31.230492654429703
+          ],
+          [
+            18.53790108629071,
+            36.87659118531565
+          ],
+          [
+            18.50540002273816,
+            42.52268971620158
+          ],
+          [
+            18.34241104479872,
+            48.16878824708753
+          ],
+          [
+            17.948899568795376,
+            53.81488677797347
+          ],
+          [
+            17.290305356642488,
+            59.46098530885941
+          ],
+          [
+            16.4546080166796,
+            65.10708383974534
+          ],
+          [
+            15.646620758617217,
+            70.7531823706313
+          ],
+          [
+            15.11170393771492,
+            76.39928090151723
+          ],
+          [
+            15.021609720376754,
+            82.04537943240317
+          ],
+          [
+            15.38008907974735,
+            87.69147796328912
+          ],
+          [
+            16.0,
+            93.33757649417505
+          ]
+        ],
+        "wall": 2.223968149451631
+      },
+      "rankCost": 0.580917,
+      "score": 0.44495528308753096,
+      "slicing": {
+        "filamentMM": 10363.393,
+        "plates": [
+          {
+            "bearingHits": 0,
+            "bridgeMM3": 292.242,
+            "filamentMM": 10363.393,
+            "file": "Plate-01.3mf",
+            "layers": 467,
+            "longestBridgeMove": 36.123,
+            "modelHash": "17b8e7576382a79d393052f26fb943cf4d65bb373eb9c8eb23f0ed9c4bfaebd5",
+            "sha256": "d490d197b0d85f5b9ed464dc1a3fca8cb40899f591b79bb55a8194a6ba6c531c",
+            "supportLayers": 0,
+            "supportMM3": 0.0
+          }
+        ],
+        "supportMM3": 0.0
+      },
+      "stepHash": "0cf341b9b5f868ff39c6f9d1f16052d61b03a7b223455b43c0a50e08de16e890",
+      "volume": 26749.002982852366
+    },
+    {
+      "dimensions": {
+        "depth": 47.175702565626,
+        "height": 71.476172948359,
+        "width": 47.175702565626
+      },
+      "instructions": [
+        "Print upright on the flat base. Volume is measured to the rim with no headroom.",
+        "Verify wall continuity, fit and stability before use. Liquid tightness and food contact are untested."
+      ],
+      "objective": {
+        "domain": "capacity",
+        "maxHeight": 95.0,
+        "opening": 32.0,
+        "volumeML": 85.0
+      },
+      "parts": [
+        "Shell"
+      ],
+      "proof": {
+        "capacityML": 85.00000000000001,
+        "expectedVolume": 25292.36045505247,
+        "floor": 3,
+        "height": 71.47617294835854,
+        "initialML": 108.22850357060163,
+        "iterations": 1,
+        "maxSlope": 0.2809719521662118,
+        "measuredML": 85.0000000000027,
+        "minimumWall": 2.2,
+        "profile": [
+          [
+            20.0768260677597,
+            3.0
+          ],
+          [
+            20.680780972601248,
+            7.279760809272409
+          ],
+          [
+            21.100252474716612,
+            11.559521618544817
+          ],
+          [
+            21.256493820282923,
+            15.839282427817226
+          ],
+          [
+            21.212173664094244,
+            20.119043237089635
+          ],
+          [
+            21.121138324531515,
+            24.398804046362045
+          ],
+          [
+            21.119188019212174,
+            28.678564855634452
+          ],
+          [
+            21.223165837828912,
+            32.95832566490686
+          ],
+          [
+            21.302660929372884,
+            37.23808647417927
+          ],
+          [
+            21.146304213078256,
+            41.51784728345168
+          ],
+          [
+            20.58761623520164,
+            45.79760809272409
+          ],
+          [
+            19.617515461327862,
+            50.07736890199649
+          ],
+          [
+            18.415022711942147,
+            54.357129711268904
+          ],
+          [
+            17.272913953507583,
+            58.636890520541314
+          ],
+          [
+            16.455490530193345,
+            62.91665132981372
+          ],
+          [
+            16.06624978066018,
+            67.19641213908614
+          ],
+          [
+            16.0,
+            71.47617294835854
+          ]
+        ],
+        "wall": 2.2851903534401257
+      },
+      "rankCost": 0.516196,
+      "score": 0.3909464155594717,
+      "slicing": {
+        "filamentMM": 9546.885,
+        "plates": [
+          {
+            "bearingHits": 0,
+            "bridgeMM3": 393.318,
+            "filamentMM": 9546.885,
+            "file": "Plate-01.3mf",
+            "layers": 357,
+            "longestBridgeMove": 41.961,
+            "modelHash": "9d7987bc43a180edf042843307ff85f3b669b92d654235e62f2f679f262f3598",
+            "sha256": "7d6c06f2d79c600fe22ffba8defeae0db269313b750629343aa2bc8b8ef91a28",
+            "supportLayers": 0,
+            "supportMM3": 0.0
+          }
+        ],
+        "supportMM3": 0.0
+      },
+      "stepHash": "634061748caed9cc3195c2398eb861e40635f6f6e071917467459723666d883c",
+      "volume": 25292.360455052665
+    }
+  ],
+  "objective": {
+    "domain": "capacity",
+    "maxHeight": 95.0,
+    "opening": 32.0,
+    "volumeML": 85.0
+  },
+  "passed": true,
+  "preferred": 0,
+  "review": "Capacity verified to rim. Test leaks separately.",
+  "search": {
+    "built": 3,
+    "feasible": 297,
+    "rejected": [],
+    "sampled": 460
+  }
+}
