@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\audit.py", line 4, in <module>
+    from bench import save
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\bench.py", line 107, in <module>
+    @lru_cache(None)
+     ^^^^^^^^^
+NameError: name 'lru_cache' is not defined
