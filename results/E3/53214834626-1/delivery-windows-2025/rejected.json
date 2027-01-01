@@ -1,0 +1,32 @@
+[
+  {
+    "reason": "stale bore",
+    "reverse": false,
+    "task": "motion"
+  },
+  {
+    "reason": "stale bore",
+    "reverse": true,
+    "task": "motion"
+  },
+  {
+    "reason": "\nNot equal to tolerance rtol=1e-07, atol=1e-05\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference among violations: 2405.38600976\nMax relative differenc",
+    "reverse": false,
+    "task": "arm"
+  },
+  {
+    "reason": "\nNot equal to tolerance rtol=1e-07, atol=1e-05\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference among violations: 2465.52066\nMax relative difference a",
+    "reverse": true,
+    "task": "arm"
+  },
+  {
+    "reason": "('radial section', 0, np.float64(13.7), [(0.0, 15.5), (2.4000000000000004, 15.5), (15.45, 24.1), (28.5, 29.8), (41.55, 26.5), (54.60000000000001, 17.8), (54.600",
+    "reverse": false,
+    "task": "vessel"
+  },
+  {
+    "reason": "('radial section', 0, np.float64(13.7), [(0.0, 15.7), (2.4, 15.7), (15.449999999999996, 24.3), (28.5, 30.0), (41.55, 26.7), (54.599999999999994, 18.0), (54.6000",
+    "reverse": true,
+    "task": "vessel"
+  }
+]

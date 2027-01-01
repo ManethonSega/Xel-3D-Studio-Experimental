@@ -1,0 +1,5 @@
+{
+  "elapsed_ms": 3396.1753,
+  "includes": "process spawn, probes, 15 reference builds",
+  "workers": 2
+}

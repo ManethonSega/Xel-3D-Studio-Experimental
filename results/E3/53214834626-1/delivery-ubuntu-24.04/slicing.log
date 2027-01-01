@@ -1,0 +1,16 @@
+> curl -fLsS --retry 4 https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.8.1/PrusaSlicer-2.8.1%2Blinux-x64-newer-distros-GTK3-202409181416.AppImage -o /home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/e1/build/slicer.AppImage
+motion-0.step 1489 3.4771546609643518
+motion-1.step 2983 7.995087874149712
+motion-2.step 1930 4.824518426560269
+motion-3.step 1939 4.872910292611536
+motion-4.step 1863 4.621779622564282
+arm-0.step 3120 5.653801409378419
+arm-1.step 6392 19.777399240484467
+arm-2.step 4809 18.375994660035982
+arm-3.step 5744 20.823486730860875
+arm-4.step 2912 9.550427800708395
+vessel-0.step 4468 18.213004293566364
+vessel-1.step 5621 20.058695416432645
+vessel-2.step 6521 24.742601545613134
+vessel-3.step 5713 20.321213460568266
+vessel-4.step 5521 20.317476326012812
