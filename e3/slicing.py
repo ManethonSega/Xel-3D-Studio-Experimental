@@ -1,5 +1,5 @@
 """Slice one common set of validated models once per OS, outside the language timings."""
-import re,zipfile,subprocess,tempfile,gzip,shutil
+import re,zipfile,subprocess,tempfile
 from models import *
 from manufacture import write_plate,printable
 from techniques import mesh_data
@@ -74,9 +74,22 @@ def estimate(exe,path):
     grams=stats['filamentMM']*math.pi*.875**2*1.24/1000
     return dict(**stats,seconds=seconds,grams=grams,material_eur=grams*.02,source=info)
 
+def slicer_executable():
+    # cases imports the native modules at sys.path[0]. E1 and native both have a build.py.
+    sys.path.insert(0,str(ROOT/'e1'))
+    from build import LIB, WIN, download
+    # Reuse the pinned downloader without importing the unrelated product-generation CLI.
+    path=ROOT/'e1/pipeline.py'
+    module=ast.parse(path.read_text(encoding='utf8'))
+    module.body=[f for f in module.body if isinstance(f,ast.FunctionDef) and f.name=='slicer']
+    env=dict(LIB=LIB,WIN=WIN,download=download,subprocess=subprocess,zipfile=zipfile)
+    exec(compile(module,str(path),'exec'),env)
+    check(Path(sys.modules['build'].__file__).resolve()==ROOT/'e1/build.py','wrong E1 toolchain')
+    LIB.mkdir(exist_ok=True)
+    return env['slicer']().resolve()
+
 def main():
-    from pipeline import slicer
-    exe=slicer().resolve()
+    exe=slicer_executable()
     records=[]
     (OUT/'E3.ini').write_text(CONFIG,encoding='ascii')
     for task in TASKS:
