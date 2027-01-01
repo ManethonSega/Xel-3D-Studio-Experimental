@@ -1,0 +1,25 @@
+> curl -fLsS --retry 4 https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.8.1/PrusaSlicer-2.8.1%2Bwin64-202409181359.zip -o D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\slicer.zip
+Manufacture xel 0
+Manufacture python 0
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\pipeline.py", line 87, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\pipeline.py", line 68, in main
+    np.testing.assert_allclose(now,base[0],rtol=1.e-7,atol=.00001)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\numpy\testing\_private\utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\numpy\testing\_private\utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-05
+
+Mismatched elements: 2 / 126 (1.59%)
+Max absolute difference among violations: 0.003
+Max relative difference among violations: 2.89480482e-07
+ ACTUAL: array([[2.532472e+04, 5.786740e+01, 5.786740e+01, 5.038312e+01,
+        8.500000e+01, 9.146731e+03, 0.000000e+00, 4.717310e-01,
+        2.500448e+01, 3.000000e+00, 2.521677e+01, 5.961445e+00,...
+ DESIRED: array([[2.532472e+04, 5.786740e+01, 5.786740e+01, 5.038312e+01,
+        8.500000e+01, 9.146731e+03, 0.000000e+00, 4.717310e-01,
+        2.500448e+01, 3.000000e+00, 2.521677e+01, 5.961445e+00,...

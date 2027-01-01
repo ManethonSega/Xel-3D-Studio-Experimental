@@ -1,0 +1,104 @@
+{
+  "engine": "xel",
+  "max_abs_error": {
+    "beam": 5.273559366969494e-16,
+    "clearance": 1.0658141036401503e-14,
+    "motion": 5.684341886080802e-14
+  },
+  "resources": {
+    "device_samples": null,
+    "parent_cpu_s": 1.5,
+    "peak_tree_rss_mib": 90.6328125,
+    "rss_samples": 52,
+    "wall_s": 1.519194
+  },
+  "times": {
+    "10": {
+      "shared": {
+        "cv": 0.203553101049894,
+        "loops": 4,
+        "median_ms": 1.827975,
+        "samples": [
+          {
+            "cpu_ms": 0.0,
+            "wall_ms": 2.35895
+          },
+          {
+            "cpu_ms": 3.90625,
+            "wall_ms": 1.608
+          },
+          {
+            "cpu_ms": 0.0,
+            "wall_ms": 1.74785
+          },
+          {
+            "cpu_ms": 3.90625,
+            "wall_ms": 2.54875
+          },
+          {
+            "cpu_ms": 0.0,
+            "wall_ms": 1.827975
+          }
+        ]
+      }
+    },
+    "100": {
+      "shared": {
+        "cv": 0.11618841136170895,
+        "loops": 1,
+        "median_ms": 17.0438,
+        "samples": [
+          {
+            "cpu_ms": 31.25,
+            "wall_ms": 20.4933
+          },
+          {
+            "cpu_ms": 15.625,
+            "wall_ms": 15.8735
+          },
+          {
+            "cpu_ms": 15.625,
+            "wall_ms": 19.8662
+          },
+          {
+            "cpu_ms": 15.625,
+            "wall_ms": 16.4899
+          },
+          {
+            "cpu_ms": 15.625,
+            "wall_ms": 17.0438
+          }
+        ]
+      }
+    },
+    "1000": {
+      "shared": {
+        "cv": 0.03370233032888028,
+        "loops": 1,
+        "median_ms": 180.2831,
+        "samples": [
+          {
+            "cpu_ms": 171.875,
+            "wall_ms": 176.4289
+          },
+          {
+            "cpu_ms": 171.875,
+            "wall_ms": 175.8825
+          },
+          {
+            "cpu_ms": 187.5,
+            "wall_ms": 191.0583
+          },
+          {
+            "cpu_ms": 187.5,
+            "wall_ms": 180.2831
+          },
+          {
+            "cpu_ms": 171.875,
+            "wall_ms": 181.1255
+          }
+        ]
+      }
+    }
+  }
+}

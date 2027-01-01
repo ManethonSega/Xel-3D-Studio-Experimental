@@ -1,0 +1,18 @@
+{
+  "commit": "b41f2ed0f5c6cb4e0a00fe2ce952166dbb63bf30",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "cuda_device": null,
+  "design_sha256": "d083edaeb7b011a9ae65d89f9ce02ec3c0671f3c739aef4f25c1dba3a285120f",
+  "logical_cores": 4,
+  "machine": "x86_64",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "physical_cores": 2,
+  "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "ram_gib": 15.609264373779297,
+  "run": "53173911909",
+  "versions": {
+    "numpy": "2.3.5",
+    "psutil": "7.1.3",
+    "scipy": "1.17.0"
+  }
+}
