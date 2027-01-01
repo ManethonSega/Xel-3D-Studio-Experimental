@@ -1,0 +1,60 @@
+name: E2 evidence verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['e2/report.py', 'e2/check_samples.py', '.github/workflows/e2-review.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Include the first family archive if its job is still finishing
+        run: |
+          for i in {1..50}; do
+            if test -f results/E2/53182474347-1/run.json; then exit 0; fi
+            git fetch origin main
+            git diff --exit-code HEAD origin/main -- . ':(exclude)results/E2/**'
+            git merge --ff-only origin/main
+            if test -f results/E2/53182474347-1/run.json; then exit 0; fi
+            sleep 12
+          done
+          exit 1
+      - name: Confirm experiment ancestry, frozen control and E1 history
+        run: |
+          before=a5b98bd5fe910895df6369f60f3a4c730bf08217
+          git merge-base --is-ancestor "$before" HEAD
+          test "$(git rev-parse HEAD:baseline)" = "$(cat e1/tree)"
+          test "$(git rev-parse HEAD:e1)" = b9b9fcd82d846598a345c7875373495a05fac12a
+          git diff --exit-code "$before" HEAD -- baseline e1 validation results ':(exclude)results/E2/**'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: e2/requirements.txt
+      - name: Verify raw records, remeasure retained models and reject wrong bores
+        run: |
+          python -m pip install --disable-pip-version-check -r e2/requirements.txt
+          python -u e2/check_samples.py
+          git diff --exit-code HEAD -- baseline e1 validation
+      - name: Commit only verified reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- results/E2/{summary,matrix,techniques,families,verification}.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish E2 tables and independent checks of the Windows and Linux models"
+            git push origin HEAD:refs/heads/main
+          fi

@@ -1,0 +1,37 @@
+{
+  "run": 53181307967,
+  "attempt": 1,
+  "sha": "0958e95baed82ed24ff94d0c7aa8151494ac5b5e",
+  "status": "success",
+  "scripts": ".github/workflows/e2-probe.yml",
+  "jobs": [
+    {
+      "job": 164685444826,
+      "platform": "ubuntu-24.04",
+      "output": [
+        "cadquery 2.7.0",
+        "cadquery-ocp 7.8.1.1.post1",
+        "build123d 0.10.0",
+        "manifold3d 3.5.5",
+        "cgal 6.2.1.post202612162330",
+        "6.0 6.0 6.0",
+        "43.726903018908125 (272, 3)",
+        "CGAL faces [[0.0, 1.0, 0.0]]"
+      ]
+    },
+    {
+      "job": 164685445122,
+      "platform": "windows-2025",
+      "output": [
+        "cadquery 2.7.0",
+        "cadquery-ocp 7.8.1.1.post1",
+        "build123d 0.10.0",
+        "manifold3d 3.5.5",
+        "cgal 6.2.1.post202612162330",
+        "6.0 6.0 6.0",
+        "43.726903018908125 (272, 3)",
+        "CGAL faces [[0.0, 1.0, 0.0]]"
+      ]
+    }
+  ]
+}
