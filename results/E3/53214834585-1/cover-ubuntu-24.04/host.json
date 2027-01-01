@@ -1,0 +1,12 @@
+{
+  "affinity": [
+    0,
+    1
+  ],
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "py": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "ram_gib": 15.608299255371094,
+  "run": "53214834585",
+  "sha": "efc785a0f0a35ca13dfa40e992018a20ecf168f2"
+}
