@@ -1,0 +1,12 @@
+{
+  "affinity": [
+    0,
+    1
+  ],
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+  "py": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "ram_gib": 15.609264373779297,
+  "run": "53182053327",
+  "sha": "0473b9b527dd5794bb1fdc4be941ae0abc1409f8"
+}

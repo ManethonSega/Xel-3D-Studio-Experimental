@@ -1,0 +1,38 @@
+         24635 function calls (21753 primitive calls) in 0.018 seconds
+
+   Ordered by: cumulative time
+   List reduced from 104 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        2    0.002    0.001    0.002    0.001 shapes.py:656(isValid)
+       12    0.001    0.000    0.001    0.000 {built-in method OCP.OCP.BRepGProp.SurfaceProperties_s}
+     5624    0.001    0.000    0.001    0.000 {built-in method builtins.isinstance}
+     8194    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+        2    0.001    0.000    0.001    0.000 {built-in method OCP.OCP.BRepGProp.VolumeProperties_s}
+      560    0.001    0.000    0.001    0.000 geom.py:305(__init__)
+      304    0.000    0.000    0.000    0.000 __init__.py:362(dispatch)
+  840/420    0.001    0.000    0.000    0.000 geom.py:105(x)
+     5030    0.000    0.000    0.000    0.000 geom.py:133(wrapped)
+    94/28    0.000    0.000    0.000    0.000 shapes.py:392(shapetype)
+   1678/5    0.007    0.000    0.000    0.000 geom.py:78(__init__)
+     28/2    0.000    0.000    0.000    0.000 geom.py:171(normalized)
+    286/3    0.000    0.000    0.000    0.000 geom.py:129(Length)
+      2/1    0.000    0.000    0.000    0.000 shapes.py:3241(Center)
+        6    0.000    0.000    0.000    0.000 pathlib.py:437(__str__)
+        2    0.000    0.000    0.000    0.000 pathlib.py:835(stat)
+        8    0.000    0.000    0.000    0.000 shapes.py:855(_entities)
+        2    0.000    0.000    0.000    0.000 {built-in method nt.stat}
+      286    0.000    0.000    0.000    0.000 __init__.py:417(__get__)
+        2    0.000    0.000    0.000    0.000 pathlib.py:551(drive)
+        2    0.000    0.000    0.000    0.000 pathlib.py:407(_load_parts)
+        2    0.000    0.000    0.000    0.000 geom.py:887(__init__)
+      304    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+        2    0.000    0.000    0.000    0.000 pathlib.py:719(__truediv__)
+        2    0.000    0.000    0.000    0.000 pathlib.py:711(joinpath)
+       16    0.000    0.000    0.000    0.000 {method '__reduce_ex__' of 'object' objects}
+        2    0.000    0.000    0.000    0.000 pathlib.py:380(with_segments)
+       30    0.000    0.000    0.000    0.000 {built-in method OCP.OCP.TopoDS.Solid_s}
+      4/1    0.000    0.000    0.000    0.000 shapes.py:4542(makeCompound)
+        2    0.000    0.000    0.000    0.000 pathlib.py:387(_parse_path)
+
+

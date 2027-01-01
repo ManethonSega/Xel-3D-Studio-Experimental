@@ -1,0 +1,38 @@
+         24613 function calls (21731 primitive calls) in 0.027 seconds
+
+   Ordered by: cumulative time
+   List reduced from 106 to 30 due to restriction <30>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        2    0.004    0.002    0.004    0.002 shapes.py:656(isValid)
+       12    0.004    0.000    0.004    0.000 {built-in method OCP.OCP.BRepGProp.SurfaceProperties_s}
+        2    0.002    0.001    0.002    0.001 {built-in method OCP.OCP.BRepGProp.VolumeProperties_s}
+     5620    0.001    0.000    0.001    0.000 {built-in method builtins.isinstance}
+     8194    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+      304    0.001    0.000    0.001    0.000 __init__.py:362(dispatch)
+      560    0.001    0.000    0.001    0.000 geom.py:305(__init__)
+     5030    0.000    0.000    0.000    0.000 geom.py:133(wrapped)
+  840/420    0.001    0.000    0.000    0.000 geom.py:105(x)
+      2/1    0.000    0.000    0.000    0.000 shapes.py:3241(Center)
+    94/28    0.000    0.000    0.000    0.000 shapes.py:392(shapetype)
+   1678/5    0.008    0.000    0.000    0.000 geom.py:78(__init__)
+     28/2    0.000    0.000    0.000    0.000 geom.py:171(normalized)
+        8    0.000    0.000    0.000    0.000 shapes.py:855(_entities)
+    286/3    0.001    0.000    0.000    0.000 geom.py:129(Length)
+      286    0.000    0.000    0.000    0.000 __init__.py:417(__get__)
+        2    0.000    0.000    0.000    0.000 geom.py:887(__init__)
+        6    0.000    0.000    0.000    0.000 pathlib.py:437(__str__)
+      304    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+       16    0.000    0.000    0.000    0.000 {method '__reduce_ex__' of 'object' objects}
+        2    0.000    0.000    0.000    0.000 pathlib.py:551(drive)
+        8    0.000    0.000    0.000    0.000 {built-in method OCP.OCP.TopExp.MapShapes_s}
+        2    0.000    0.000    0.000    0.000 pathlib.py:407(_load_parts)
+        2    0.000    0.000    0.000    0.000 {built-in method OCP.OCP.BRepBndLib.AddOptimal_s}
+        2    0.000    0.000    0.000    0.000 pathlib.py:835(stat)
+        2    0.000    0.000    0.000    0.000 pathlib.py:719(__truediv__)
+        2    0.000    0.000    0.000    0.000 pathlib.py:711(joinpath)
+       30    0.000    0.000    0.000    0.000 {built-in method OCP.OCP.TopoDS.Solid_s}
+        2    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        2    0.000    0.000    0.000    0.000 pathlib.py:380(with_segments)
+
+

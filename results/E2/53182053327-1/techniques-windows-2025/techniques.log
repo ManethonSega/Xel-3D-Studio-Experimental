@@ -1,0 +1,56 @@
+Trial 1 profiling 0
+01 CAD profiling overhead and stage breakdown -14.895740640509313
+Trial 1 profiling 1
+01 CAD profiling overhead and stage breakdown -19.272534675096843
+Trial 2 cache 0
+02 Dimension-keyed geometry cache 34.97337547998387
+Trial 2 cache 1
+02 Dimension-keyed geometry cache 63.676390471922815
+Trial 3 incremental 0
+03 Dependent plate and pin rebuild 49.739972532194464
+Trial 3 incremental 1
+03 Dependent plate and pin rebuild 59.26091605811485
+Trial 4 parallel 0
+04 Parallel CAD creation 20.602174990988985
+Trial 4 parallel 1
+04 Parallel CAD creation 21.05970384260286
+Trial 5 booleans 0
+05 Single Boolean cut with multiple tools 39.43938184038706
+Trial 5 booleans 1
+05 Single Boolean cut with multiple tools 64.07990416680157
+Trial 6 batching 0
+06 One fillet operation for all vertical edges 43.66666869758949
+Trial 6 batching 1
+06 One fillet operation for all vertical edges 62.162729425476385
+Trial 7 regenerate 0
+07 Reuse a sketch during thickness edits 62.08375099571983
+Trial 7 regenerate 1
+07 Reuse a sketch during thickness edits 61.56773876278847
+Trial 8 step 0
+08 Shared STEP representations and reimport 52.88939785899067
+Trial 8 step 1
+08 Shared STEP representations and reimport 67.42606748916259
+Trial 9 mesh_export 0
+09 Share a checked mesh index between STL and 3MF 18.928756422281644
+Trial 9 mesh_export 1
+09 Share a checked mesh index between STL and 3MF 18.527186254426496
+Trial 10 preview 0
+10 Adaptive preview with independent full-resolution export 38.46000890541564
+Trial 10 preview 1
+10 Adaptive preview with independent full-resolution export 38.5492101942461
+Trial 11 assembly 0
+11 Located assembly instances 72.07422130814403
+Trial 11 assembly 1
+11 Located assembly instances 73.57220448242394
+Trial 12 memory 0
+12 Stream placed STL instances instead of retaining the batch 1.3871432090729718
+Trial 12 memory 1
+12 Stream placed STL instances instead of retaining the batch 1.3279091646703267
+Trial 13 alternatives 0
+13 Five geometry routes, separated by output format 
+Trial 13 alternatives 1
+13 Five geometry routes, separated by output format 
+Trial 14 verify_parallel 0
+14 Parallel STEP validation 16.28056306913267
+Trial 14 verify_parallel 1
+14 Parallel STEP validation 15.650364385449167
