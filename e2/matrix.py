@@ -4,7 +4,7 @@ import numpy as np
 from cases import Batch,fixtures,reference,original,engine,features,ranking,verify,screen,edges
 from selection import numpy_engine, evaluate
 import geometry as geo
-import tempfile,random,zipfile,traceback
+import math,tempfile,random,zipfile,traceback
 LANG=('xel','python','numpy','go','rust','blood')
 def results(lang,call,spec,n=65):
     if lang=='xel':
