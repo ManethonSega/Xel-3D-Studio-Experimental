@@ -68,9 +68,13 @@ dy = bend*(a*a*a/3.0 + 5.0*a*a + 25.0*a)
 strain = bend*(a+5.0)*width/2.0
 ''','dy strain')
 # The exact 17-station capacity integral in Run 35. Coordinates interleaved as r,z.
-eq=['sum0 = 0.0']
+eq=[]
 for j in range(16):
-    eq.append(f'sum{j+1} = sum{j} + (z{j+1}-z{j})*(r{j}*r{j}+r{j}*r{j+1}+r{j+1}*r{j+1})')
+    eq.append(f'term{j} = (z{j+1}-z{j})*(r{j}*r{j}+r{j}*r{j+1}+r{j+1}*r{j+1})')
+# Exactly match NumPy's 16-element pairwise reduction, including addition order.
+for j in range(8):
+    eq.append(f'pair{j} = term{j} + term{j+8}')
+eq.append('sum16 = ((pair0 + pair1) + (pair2 + pair3)) + ((pair4 + pair5) + (pair6 + pair7))')
 op('frustum',' '.join(f'r{i} z{i}' for i in range(17)),
    '\n'.join(eq+['capacity = sum16*3.141592653589793/3.0']),'capacity')
 

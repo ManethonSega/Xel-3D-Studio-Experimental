@@ -48,6 +48,9 @@ jobs:
           python -u e1/build.py 2>&1 | tee out/build.log
           mkdir -p out/generated
           cp e1/build/{engine.go,engine.rs,scalar.py,cuda.cu,e1.h,eone/eone.blood,eone/package.blood} out/generated/
+      - name: Verify the radial integral and deliberate numerical failures
+        shell: bash
+        run: python -u e1/audit.py 2>&1 | tee out/audit.log
       - name: Run numerical, accuracy, fixed budget, parallel and diversity tests
         shell: bash
         run: python -u e1/bench.py 2>&1 | tee out/numerical.log
@@ -62,6 +65,10 @@ jobs:
           fi
           python -m pip install -r e1/requirements.txt
           python -m pip freeze > out/packages.txt
+      - name: Compare one thousand designs through five STEP layouts
+        if: always() && steps.cad.outcome == 'success'
+        shell: bash
+        run: python -u e1/selection.py 2>&1 | tee out/selection.log
       - name: Run Xel search, CAD, export, reimport and slicing
         if: always() && steps.cad.outcome == 'success'
         shell: bash

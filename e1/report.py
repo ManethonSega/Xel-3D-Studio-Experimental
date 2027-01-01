@@ -45,6 +45,20 @@ try:
         table('### Fixed time, fixed accuracy and two-worker scaling',rows)
         rank=parity[-1][0]
         lines.append(f'{len(rank["feasible"])} of 1,000 passed the numerical screen. {len(rank["pareto"])} non-dominated. Diverse selection by zero-based ID {rank["selected"]}.')
+        audit=read(p/'audit.json')
+        assert len(audit['negative_controls'])==5
+        assert all(audit['volume'][k]==0 for k in engines[1:])
+        trials=read(p/'shortlist.json')
+        rows=[['Engine','Screen (ms)','Review (ms)','CAD (ms)','Total (ms)','Speed vs Xel','Time saved']]
+        for k in ['xel','python','numpy','go','rust','blood']:
+            subset=[t for t in trials if t['engine']==k and t['round']>0]
+            assert len(subset)==3 and all(t['selected']==rank['selected'] for t in subset)
+            vals=[med(t[field] for t in subset) for field in ('kernels_ms','review_ms','cad_ms','wall_ms')]
+            if k=='xel': first=vals[-1]
+            rows.append([k,*[f'{v:.2f}' for v in vals],f'{first/vals[-1]:.3f}x',f'{100*(1-vals[-1]/first):.1f}%'])
+        table('### Same 1,000 designs to five selected and reopened STEP layouts',rows)
+        lines.append(f'[Five STEP layouts]({p.name}/five-layouts.zip) · [Selected parameters]({p.name}/selection.json) · [All repetitions]({p.name}/shortlist.json)')
+        lines.append('Each column reports its own median. For Xel, the three frozen numerical routines are paired with the NumPy blank geometry control. All paths share the ranking and CAD code.')
         pipe=read(p/'pipeline.json')
         rows=[['Engine','Median (ms)','Speed vs Xel','Time saved','Individual trials (ms)']]
         for k in engines:

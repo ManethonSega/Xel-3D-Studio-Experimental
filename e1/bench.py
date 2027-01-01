@@ -1,10 +1,10 @@
 """Measure wall time, process CPU and resident memory on identical batches."""
-import time,os,json,gzip,sys,platform,traceback,subprocess,threading,statistics,hashlib
+import time,os,json,sys,platform,subprocess,threading,statistics,hashlib,multiprocessing
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import psutil
-from cases import *
-from kernels import LIB,SUFFIX,source
+from cases import (np, fixtures, features, original, original_beam, Batch, engine, reference, ranking, screen, verify)
+
 OUT=Path(os.getenv('E1_OUT','out')).resolve()
 OUT.mkdir(exist_ok=True,parents=True)
 REPEATS=5
@@ -113,7 +113,7 @@ def parallel(lang,expected):
     results={}
     for n in (1,2):
         tasks=[(lang,i*1000//n,(i+1)*1000//n) for i in range(n)]
-        with ProcessPoolExecutor(n) as pool:
+        with ProcessPoolExecutor(n,mp_context=multiprocessing.get_context('spawn')) as pool:
             def trial(): return np.concatenate(list(pool.map(worker,tasks)))
             results[str(n)]=measure(trial,calibrate=False,check=lambda f: np.testing.assert_allclose(f,expected,rtol=0,atol=1e-8))
     return results

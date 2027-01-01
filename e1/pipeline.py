@@ -65,7 +65,12 @@ def main():
                     assert product['search']['sampled']==460
                     now=metric(product)
                     if base is None: base=now,product['preferred']
+                    delta=np.abs(np.array(now)-np.array(base[0]))
+                    print('Max deltas for volume, bounds, fill, filament, support, rank, profile',
+                          [*delta[:,:8].max(axis=0).tolist(),float(delta[:,8:].max())],flush=True)
+                    save('latest-product',product)
                     np.testing.assert_allclose(now,base[0],rtol=1.e-7,atol=.00001)
+                    assert np.array_equal(np.array(now)[:,8:],np.array(base[0])[:,8:])
                     assert product['preferred']==base[1]
                     files={}
                     for index in range(3):
