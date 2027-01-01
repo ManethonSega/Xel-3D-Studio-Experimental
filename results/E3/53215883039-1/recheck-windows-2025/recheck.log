@@ -1,0 +1,17 @@
+> curl -fLsS --retry 4 https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.8.1/PrusaSlicer-2.8.1%2Bwin64-202409181359.zip -o D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\slicer.zip
+3869 windows-2025 5525 5525
+952 ubuntu-24.04 6521 6521
+952 windows-2025 6172 6172
+3833 ubuntu-24.04 4709 4709
+2783 windows-2025 4889 4889
+2783 ubuntu-24.04 4648 4648
+3869 ubuntu-24.04 5713 5713
+3833 windows-2025 4938 4938
+3833 windows-2025 4938 4938
+952 windows-2025 6172 6172
+3869 windows-2025 5525 5525
+3833 ubuntu-24.04 4709 4709
+2783 windows-2025 4889 4889
+2783 ubuntu-24.04 4648 4648
+3869 ubuntu-24.04 5713 5713
+952 ubuntu-24.04 6521 6521
