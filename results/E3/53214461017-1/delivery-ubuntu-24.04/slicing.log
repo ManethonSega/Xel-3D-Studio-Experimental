@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/e3/slicing.py", line 101, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/e3/slicing.py", line 78, in main
+    from pipeline import slicer
+  File "/home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/e1/pipeline.py", line 4, in <module>
+    from build import download,WIN,LIB
+  File "/home/runner/work/Xel-3D-Studio-Experimental/Xel-3D-Studio-Experimental/baseline/native/build.py", line 9, in <module>
+    raise RuntimeError("Use Go 1.26.4 to reproduce the pinned worker build")
+RuntimeError: Use Go 1.26.4 to reproduce the pinned worker build
