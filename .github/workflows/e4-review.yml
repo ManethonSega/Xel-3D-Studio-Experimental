@@ -1,0 +1,47 @@
+name: E4 evidence verification
+on:
+  workflow_dispatch:
+  push:
+    paths: ['e4/audit.py', 'e4/report.py', 'e4/physical.py', 'e4/measurements.csv', 'e4/observations/**', '.github/workflows/e4-review.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - name: Check frozen control and all earlier experiments
+        run: |
+          before=02ff2631e440389f676357bab3cf1961ee63e8fe
+          git merge-base --is-ancestor "$before" HEAD
+          git diff --exit-code "$before" HEAD -- . ':(exclude)results/E4/**' ':(exclude)e4/**' ':(exclude).github/workflows/e4-*.yml' ':(exclude)README.md'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: e1/requirements.txt
+      - name: Verify every E4 trial, STEP file, measurement source and elastic solution
+        run: |
+          python -m pip install --disable-pip-version-check -r e1/requirements.txt
+          python -u e4/report.py
+          git diff --exit-code HEAD -- baseline e1 e2 e3 validation results/E1 results/E2 results/E3
+      - name: Publish only audited reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          dir="results/E4/reports/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          (cd "$dir" && sha256sum --check SHA256SUMS)
+          git add -f -- results/E4/summary.md "$dir"
+          git commit -m "Publish E4 verified results $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git push origin HEAD:refs/heads/main
