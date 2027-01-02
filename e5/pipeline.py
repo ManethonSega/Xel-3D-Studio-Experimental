@@ -2,6 +2,7 @@
 from solver import np,e,correct,one_reading
 from protocol import SEED,bending,TESTS,corners,cover
 from experiment import predict
+from e5.linear import arm_batch,arm_cases
 from models import produce,render
 
 def search(task,k,m):
@@ -15,7 +16,7 @@ def search(task,k,m):
     for step in range(e.ROUNDS):
         batch=e.generate(task,rng,seen,prev,step,'adaptive')
         start=e.now()
-        new=e.evaluate(task,batch,k,m)
+        new=arm_batch(batch,k,m) if task=='arm' else e.evaluate(task,batch,k,m)
         elapsed+=e.elapsed(start)
         q=batch if not step else np.vstack([q,batch])
         v=new if not step else np.vstack([v,new])
@@ -92,7 +93,9 @@ def fresh(k,m,mode,prior,beta,coupons,pool,folder):
             pending[task]=[pool.submit(produce,(task,item,False,folder/f'{task}-{i}.step',None))
                            for i,item in enumerate(chosen)]
         t=e.now()
-        tests=motion(sub,k,m) if fast and task=='motion' else TESTS[task](sub,k,m)
+        if fast and task=='motion':tests=motion(sub,k,m)
+        elif fast and task=='arm':tests=arm_cases(sub,k,m)
+        else:tests=TESTS[task](sub,k,m)
         if task=='arm':
             tests['coupons']=predict(k,m,coupons)
             if fast:

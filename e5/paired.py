@@ -4,6 +4,7 @@ from solver import np,e,ROOT,fit,correct,factors,one_reading
 import sys
 sys.path.insert(0,str(ROOT))
 from e5.pipeline import fresh,capacity
+from e5.linear import probe,arm_batch
 from protocol import archived,SEED,TESTS,cover,SYSTEM
 from experiment import specimens,wake,cf,mp,Path,sample
 from models import render,negative_controls
@@ -46,7 +47,7 @@ def compare(raw,gold):
     return peak
 
 def prediction_set(q,k,m,beta):
-    values=e.evaluate('arm',q,k,m)
+    values=e.evaluate('arm',q,k,m) if k=='ref' else arm_batch(q,k,m)
     scale=factors(q,beta)
     return dict(params=q,metrics=values,factors=scale,updated=values[:,1:3]*scale)
 
@@ -74,6 +75,7 @@ def run(pool,folder,z):
     q=np.array(designs())
     hold=prediction_set(q,'ref',None,beta)
     for k,m in methods.items():
+        np.savez_compressed(e.OUT/f'linearity-{k}.npz',**probe(k,m))
         test,clk=e.timer(lambda:prediction_set(q,k,m,beta))
         compare(test,hold)
         np.savez_compressed(e.OUT/f'predictions-{k}.npz',**test,elapsed_ms=clk['ms'])

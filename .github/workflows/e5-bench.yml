@@ -2,7 +2,7 @@ name: E5 bench
 on:
   workflow_dispatch:
   push:
-    paths: ['e5/paired.py', '.github/workflows/e5-bench.yml', 'e5/solver.py', 'e5/pipeline.py']
+    paths: ['e5/paired.py', '.github/workflows/e5-bench.yml', 'e5/solver.py', 'e5/pipeline.py', 'e5/linear.py']
 permissions:
   contents: read
 jobs:
