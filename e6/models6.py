@@ -41,7 +41,7 @@ def inspect(shape,family,q,expected):
     if family=='Vessel':
         check(any(abs(f.Area()-math.pi*37*76.8)<.001 and abs(f.Center().z-41.6)<1e-4
                   for f in cylindrical),'cavity')
-        rings=[(edge.Center().z,edge.radius()) for edge in shape.Edges() if edge.geomType()=='CIRCLE']
+        rings=[(edge.arcCenter().z,edge.radius()) for edge in shape.Edges() if edge.geomType()=='CIRCLE']
         path=profile(q)
         for i,(r,z) in enumerate(path):
             if 0<i<len(path)-1:
@@ -51,7 +51,8 @@ def inspect(shape,family,q,expected):
             check(any(abs(u-z)<1.e-4 and abs(v-r)<1.e-4 for u,v in rings),'profile changed')
     else:
         _,holes,slots=plate(family,q)
-        circles=[(edge.Center(),edge.radius()) for edge in shape.Edges() if edge.geomType()=='CIRCLE']
+        # A semicircular edge has a displaced centroid. Its geometric centre is the slot endpoint.
+        circles=[(edge.arcCenter(),edge.radius()) for edge in shape.Edges() if edge.geomType()=='CIRCLE']
         for x,y,r in holes:
             check(any(abs(p.x-x)+abs(p.y-y)+abs(rad-r)<1e-4 for p,rad in circles),'hole')
         for x,y,h,w in slots:
