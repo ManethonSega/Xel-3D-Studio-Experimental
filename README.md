@@ -1,5 +1,28 @@
 # Xel 3D Studio Experimental
 
+## E4 · How fast and how accurate?
+
+All six implementations recovered the same E3 choices and agreed on the scenario decisions on Windows Server 2025 and Ubuntu 24.04. Each round searched 12,288 designs, checked 25 finalists in 1,089 scenarios, predicted deflection for an external dataset and returned 15 verified STEP models using the E2 CAD optimisations and E3 mixed selection.
+
+[Full comparison](results/E4/reports/53283336455-1/summary.md) · [Verification](results/E4/reports/53283336455-1/verification.md) · [All attempts](results/E4/summary.md) · [Code, data dictionary and reproduction](e4/README.md) · [Raw six-way comparison](results/E4/53282551259-1/) · [Raw 3D elasticity and motion study](results/E4/53282716034-1/)
+
+| Implementation | Windows median ms | Linux median ms |
+| --- | ---: | ---: |
+| Original Xel | 2,898.51 | 1,891.21 |
+| Python | 2,926.56 | 2,970.69 |
+| NumPy | 828.16 | 736.65 |
+| Go | 804.55 | 657.95 |
+| Rust | 744.33 | 634.02 |
+| Blood | 748.74 | 628.64 |
+
+NumPy cut time by 71.4% on Windows and 61.0% on Linux relative to the control. Rust and Blood had the lowest medians, with overlapping ranges on both platforms. Medians use three rounds after warm-up. The shared 3D solver ran separately. These combinations use the same search and CAD pipeline.
+
+**Model limits mattered more than numerical precision.** All designs met the nominal limits. Seven of nine linkages and six of eight arms passed every tested scenario. None of the eight vessels held 85 to 85.5 mL across the tested changes of up to 0.10 mm in inner radius and height. The fast arm model predicted up to 21.4% less deflection than the finest 3D mesh. Physical measurements tied to these specific designs remain pending.
+
+### Keeping results reusable
+
+Keep all experiment code and full results in Xel-3D-Studio-Experimental. For every run, retain the input versions, raw trials, platform details, generated models, diagnostics, checksums and verified report in Git. Give reruns their own attempt directories. Keep earlier data intact, including failed attempts. Use GitHub Actions artifacts for transfer only. Each new comparison should link the exact earlier inputs it reused. Keep experimental work out of the original repository.
+
 ## E3 · Finding and comparing five design alternatives
 
 **Which five designs should Xel show?** E3 tested a linkage, a load-bearing arm and an 85 mL vessel. Each search evaluated 4,096 unique candidates for one brief. Windows and Linux ran all six numerical implementations. All six agreed on feasibility, the non-dominated alternatives and the five selected IDs for every matched search.

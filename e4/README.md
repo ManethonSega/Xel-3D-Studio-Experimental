@@ -36,6 +36,8 @@ The [external dataset](source.md) covers ten printed PLA beams. For each of 50 r
 
 ## Actual Xel measurements
 
+A [separate user report](https://github.com/ManethonSega/Xel-3D-Studio/blob/3aa4bdea16c92118f10dc38942a72127fff8704e/README.md#physical-validation) records successful Xel prints. It supplies neither E3 finalist IDs nor the numerical measurements needed to score these cases. No outcome has been assigned to a specific E4 design on that basis.
+
 [measurements.csv](measurements.csv) starts with headings only. Each observation requires an archived source file under e4/observations, its relative path in the source field, the SHA-256 of those bytes, a unique specimen and metric pair for that design, its measured value and positive uncertainty in the same units. Keep the print profile, measurement method, specimen identity, fixture and repeat information in the source record. A checksum confirms file identity only. Evidence requires review before interpretation.
 
 | Task | Metric | Unit | Compared outcome |
@@ -45,6 +47,10 @@ The [external dataset](source.md) covers ten printed PLA beams. For each of 50 r
 | vessel | capacity | mL | Internal capacity |
 
 The importer checks identifiers, units, finite positive values, duplicates, paths and source hashes. Its controls use temporary synthetic inputs that never enter the evidence. Reported discrepancies compare directly with nominal predictions. The uncertainty is recorded separately. No physical observation is inferred from CAD, FEA or slicing.
+
+## Verification record
+
+The [initial report check](../results/E4/reviews/53283156896-1.txt) stopped on a variable name collision in the reviewer. After correction, the [completed verification](../results/E4/reports/53283336455-1/verification.md) replayed the same two measurement archives without changes. Both measurement workflows and the corrected review passed.
 
 ## Reproduction and data retention
 
