@@ -1,0 +1,181 @@
+{
+  "runs": {
+    "holdout": "53284601837-1",
+    "refine": "53285134780-1",
+    "bench": "53285859464-1"
+  },
+  "attempts": {
+    "53284601837-1": {
+      "files": 103,
+      "GITHUB_RUN_ID": "53284601837",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "1594cdbf917c95ed263f71c316014d09b32a1d2e",
+      "LANE": "holdout",
+      "STATUS": "success"
+    },
+    "53285004814-1": {
+      "files": 23,
+      "GITHUB_RUN_ID": "53285004814",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "49e063e070d09206564be1af703bfd8ab2fa0261",
+      "LANE": "bench",
+      "STATUS": "failure"
+    },
+    "53285134780-1": {
+      "files": 71,
+      "GITHUB_RUN_ID": "53285134780",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "8d8cd0ca0d0050e22bd9c35d728e211afae11297",
+      "LANE": "refine",
+      "STATUS": "success"
+    },
+    "53285189333-1": {
+      "files": 75,
+      "GITHUB_RUN_ID": "53285189333",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "be202c4d62cc254098d6542c6a866f0056260413",
+      "LANE": "bench",
+      "STATUS": "success"
+    },
+    "53285859464-1": {
+      "files": 87,
+      "GITHUB_RUN_ID": "53285859464",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "6a281fb8c49a377a6e2b575ebaa68b1d4c133af2",
+      "LANE": "bench",
+      "STATUS": "success"
+    }
+  },
+  "report": "53286344352-1",
+  "commit": "5af87edd649863a5c5111a6ec66d7c7cfc3d38af",
+  "scores": [
+    {
+      "mean": [
+        3.3218382178543515,
+        0.8505643330712755
+      ],
+      "worst": [
+        12.688500189194517,
+        2.1401239941618577
+      ],
+      "improved": 21,
+      "worse": 9
+    },
+    {
+      "mean": [
+        3.6000883872236873,
+        0.6282876331847916
+      ],
+      "worst": [
+        13.081199401120525,
+        1.682679717844815
+      ],
+      "improved": 24,
+      "worse": 6
+    }
+  ],
+  "by_host": {
+    "Windows": {
+      "stats": {
+        "records": 1620,
+        "reopened": 1293,
+        "arrays": 10,
+        "max_difference": 7.275957614183426e-11,
+        "linearity": {
+          "count": 1536,
+          "max_difference": 1.4210854715202004e-14
+        }
+      },
+      "quarter_difference": 2.403244270254845e-10,
+      "timings": {
+        "xel": {
+          "E4_ms": 2957.29645,
+          "E5_ms": 1996.03415,
+          "saved_pct": 32.50476630437235,
+          "wins": 6
+        },
+        "python": {
+          "E4_ms": 3011.053,
+          "E5_ms": 2277.0591999999997,
+          "saved_pct": 24.376648302105618,
+          "wins": 6
+        },
+        "numpy": {
+          "E4_ms": 849.78435,
+          "E5_ms": 751.8985,
+          "saved_pct": 11.518904766838789,
+          "wins": 6
+        },
+        "go": {
+          "E4_ms": 831.49035,
+          "E5_ms": 745.1877999999999,
+          "saved_pct": 10.379260565080529,
+          "wins": 6
+        },
+        "rust": {
+          "E4_ms": 789.8516999999999,
+          "E5_ms": 726.6901,
+          "saved_pct": 7.99664038198562,
+          "wins": 5
+        },
+        "blood": {
+          "E4_ms": 759.53685,
+          "E5_ms": 692.18715,
+          "saved_pct": 8.86720637714944,
+          "wins": 5
+        }
+      }
+    },
+    "Linux": {
+      "stats": {
+        "records": 1620,
+        "reopened": 1294,
+        "arrays": 10,
+        "max_difference": 7.275957614183426e-11,
+        "linearity": {
+          "count": 1536,
+          "max_difference": 1.4210854715202004e-14
+        }
+      },
+      "quarter_difference": 2.403244270254845e-10,
+      "timings": {
+        "xel": {
+          "E4_ms": 2718.948501,
+          "E5_ms": 1864.7338295,
+          "saved_pct": 31.417096395383325,
+          "wins": 6
+        },
+        "python": {
+          "E4_ms": 3310.434943,
+          "E5_ms": 2530.6806669999996,
+          "saved_pct": 23.554435880058932,
+          "wins": 6
+        },
+        "numpy": {
+          "E4_ms": 810.5212329999999,
+          "E5_ms": 734.359457,
+          "saved_pct": 9.396641679342643,
+          "wins": 6
+        },
+        "go": {
+          "E4_ms": 758.8899799999999,
+          "E5_ms": 694.03972,
+          "saved_pct": 8.545409968385664,
+          "wins": 6
+        },
+        "rust": {
+          "E4_ms": 719.1999715,
+          "E5_ms": 674.680188,
+          "saved_pct": 6.19018148834839,
+          "wins": 6
+        },
+        "blood": {
+          "E4_ms": 709.096996,
+          "E5_ms": 666.7578045,
+          "saved_pct": 5.970860367317076,
+          "wins": 6
+        }
+      }
+    }
+  }
+}

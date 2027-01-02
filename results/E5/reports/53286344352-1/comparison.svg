@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="678" viewBox="0 0 1040 678" role="img" aria-labelledby="tit desc">
+<title id="tit">E5 paired time and deflection error</title>
+<desc id="desc">The bars compare six implementations against their own E4 medians. The bottom row compares model errors with the original level 4 simulation. Shorter is better.</desc>
+<rect width="1040" height="678" fill="#f8fafc" rx="14"/>
+<g font-family="system-ui,Arial,sans-serif" fill="#0c2538">
+<text x="32" y="43" text-anchor="start" font-size="27" font-weight="700" fill="#0c2538">E5   /   Time and accuracy</text>
+<rect x="816" y="27" width="24.000" height="12" rx="2" fill="#9caebf"/>
+<text x="850" y="39" text-anchor="start" font-size="16" font-weight="650" fill="#0c2538">E4</text>
+<rect x="912" y="27" width="24.000" height="12" rx="2" fill="#00786d"/>
+<text x="946" y="39" text-anchor="start" font-size="16" font-weight="650" fill="#0c2538">E5</text>
+<text x="32" y="75" text-anchor="start" font-size="17" font-weight="450" fill="#465b6c">Median milliseconds to return 15 verified STEP models. Shorter bars are better.</text>
+<text x="210" y="118" text-anchor="start" font-size="18" font-weight="700" fill="#0c2538">Windows</text>
+<rect x="210" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="210" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">0</text>
+<rect x="360.0" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="360.0" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">1,750</text>
+<rect x="510.0" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="510.0" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">3,500</text>
+<text x="32" y="162" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">Original Xel</text>
+<rect x="210" y="143" width="253.483" height="11" rx="2" fill="#9caebf"/>
+<text x="469.4825528571429" y="153" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">2,957</text>
+<rect x="210" y="158" width="171.089" height="11" rx="2" fill="#00786d"/>
+<text x="387.08864142857146" y="168" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">1,996</text>
+<text x="32" y="211" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">Scalar Python</text>
+<rect x="210" y="192" width="258.090" height="11" rx="2" fill="#9caebf"/>
+<text x="474.0902571428571" y="202" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">3,011</text>
+<rect x="210" y="207" width="195.177" height="11" rx="2" fill="#00786d"/>
+<text x="411.17650285714285" y="217" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">2,277</text>
+<text x="32" y="260" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">NumPy</text>
+<rect x="210" y="241" width="72.839" height="11" rx="2" fill="#9caebf"/>
+<text x="288.8386585714286" y="251" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">850</text>
+<rect x="210" y="256" width="64.448" height="11" rx="2" fill="#00786d"/>
+<text x="280.4484428571429" y="266" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">752</text>
+<text x="32" y="309" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">Go</text>
+<rect x="210" y="290" width="71.271" height="11" rx="2" fill="#9caebf"/>
+<text x="287.2706014285714" y="300" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">831</text>
+<rect x="210" y="305" width="63.873" height="11" rx="2" fill="#00786d"/>
+<text x="279.87324" y="315" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">745</text>
+<text x="32" y="358" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">Rust</text>
+<rect x="210" y="339" width="67.702" height="11" rx="2" fill="#9caebf"/>
+<text x="283.7015742857143" y="349" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">790</text>
+<rect x="210" y="354" width="62.288" height="11" rx="2" fill="#00786d"/>
+<text x="278.28772285714285" y="364" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">727</text>
+<text x="32" y="407" text-anchor="start" font-size="17" font-weight="600" fill="#0c2538">Blood</text>
+<rect x="210" y="388" width="65.103" height="11" rx="2" fill="#9caebf"/>
+<text x="281.1031585714286" y="398" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">760</text>
+<rect x="210" y="403" width="59.330" height="11" rx="2" fill="#00786d"/>
+<text x="275.33032714285713" y="413" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">692</text>
+<text x="626" y="118" text-anchor="start" font-size="18" font-weight="700" fill="#0c2538">Linux</text>
+<rect x="626" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="626" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">0</text>
+<rect x="776.0" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="776.0" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">1,750</text>
+<rect x="926.0" y="136" width="1.000" height="297" rx="2" fill="#d7e1eb"/>
+<text x="926.0" y="454" text-anchor="middle" font-size="13" font-weight="500" fill="#465b6c">3,500</text>
+<rect x="626" y="143" width="233.053" height="11" rx="2" fill="#9caebf"/>
+<text x="865.0527286571429" y="153" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">2,719</text>
+<rect x="626" y="158" width="159.834" height="11" rx="2" fill="#00786d"/>
+<text x="791.8343282428572" y="168" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">1,865</text>
+<rect x="626" y="192" width="283.752" height="11" rx="2" fill="#9caebf"/>
+<text x="915.7515665428572" y="202" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">3,310</text>
+<rect x="626" y="207" width="216.915" height="11" rx="2" fill="#00786d"/>
+<text x="848.9154857428571" y="217" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">2,531</text>
+<rect x="626" y="241" width="69.473" height="11" rx="2" fill="#9caebf"/>
+<text x="701.4732485428572" y="251" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">811</text>
+<rect x="626" y="256" width="62.945" height="11" rx="2" fill="#00786d"/>
+<text x="694.9450963142857" y="266" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">734</text>
+<rect x="626" y="290" width="65.048" height="11" rx="2" fill="#9caebf"/>
+<text x="697.0477125714285" y="300" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">759</text>
+<rect x="626" y="305" width="59.489" height="11" rx="2" fill="#00786d"/>
+<text x="691.4891188571429" y="315" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">694</text>
+<rect x="626" y="339" width="61.646" height="11" rx="2" fill="#9caebf"/>
+<text x="693.6457118428572" y="349" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">719</text>
+<rect x="626" y="354" width="57.830" height="11" rx="2" fill="#00786d"/>
+<text x="689.8297304" y="364" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">675</text>
+<rect x="626" y="388" width="60.780" height="11" rx="2" fill="#9caebf"/>
+<text x="692.7797425142858" y="398" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">709</text>
+<rect x="626" y="403" width="57.151" height="11" rx="2" fill="#00786d"/>
+<text x="689.1506689571429" y="413" text-anchor="start" font-size="13" font-weight="600" fill="#0c2538">667</text>
+<rect x="32" y="478" width="976.000" height="1" rx="2" fill="#cbd8e2"/>
+<text x="32" y="516" text-anchor="start" font-size="21" font-weight="700" fill="#0c2538">Deflection error on 15 new arm geometries</text>
+<text x="32" y="545" text-anchor="start" font-size="16" font-weight="400" fill="#465b6c">Absolute percentage error against the 3D simulation, 30 load cases at the original mesh resolution.</text>
+<text x="32" y="602" text-anchor="start" font-size="16" font-weight="600" fill="#0c2538">Mean error</text>
+<rect x="162" y="570" width="65.159" height="19" rx="2" fill="#9caebf"/>
+<text x="235.1591342732969" y="585" text-anchor="start" font-size="15" font-weight="650" fill="#0c2538">3.32%</text>
+<rect x="162" y="599" width="16.684" height="19" rx="2" fill="#00786d"/>
+<text x="186.68414653332118" y="614" text-anchor="start" font-size="15" font-weight="650" fill="#0c2538">0.85%</text>
+<text x="548" y="602" text-anchor="start" font-size="16" font-weight="600" fill="#0c2538">Worst error</text>
+<rect x="678" y="570" width="248.890" height="19" rx="2" fill="#9caebf"/>
+<text x="934.8898114034309" y="585" text-anchor="start" font-size="15" font-weight="650" fill="#0c2538">12.69%</text>
+<rect x="678" y="599" width="41.979" height="19" rx="2" fill="#00786d"/>
+<text x="727.9793552700979" y="614" text-anchor="start" font-size="15" font-weight="650" fill="#0c2538">2.14%</text>
+<text x="32" y="654" text-anchor="start" font-size="14" font-weight="450" fill="#465b6c">Six paired rounds per implementation and operating system. The reference simulation is timed separately.</text>
+</g></svg>
