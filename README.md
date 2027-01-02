@@ -1,5 +1,30 @@
 # Xel 3D Studio Experimental
 
+## E5 · More accurate arm deflection at lower median time
+
+E5 improved the mean absolute percentage error from **3.32% to 0.85%** across 30 deflection predictions on 15 new arm designs. The worst error fell from **12.69% to 2.14%**. The comparison uses a 3D elastic simulation. Of the 30 predictions, 21 improved and nine got worse. Doubling mesh resolution confirmed the overall improvement, with mean error dropping from 3.60% to 0.63% on that grid. Direct measurements on these printed parts are still pending.
+
+[Verified comparison](results/E5/reports/53286344352-1/summary.md) · [Paired timings](results/E5/reports/53286344352-1/speed.md) · [All deflection errors](results/E5/reports/53286344352-1/accuracy.md) · [Sensitivity and limitations](results/E5/reports/53286344352-1/scenarios.md) · [Evidence](results/E5/reports/53286344352-1/verification.md) · [All runs](results/E5/summary.md) · [Code and method](e5/README.md)
+
+![Paired timing and accuracy comparisons](results/E5/reports/53286344352-1/comparison.svg)
+
+### Final matched retest
+
+Each host ran six measured pairs per implementation after warm-up. Every median improved, with 70 of 72 individual pairs faster. Time saved is relative to the same implementation running E4 on that host. These new measurements use their own E4 controls because runner performance varies.
+
+| Implementation | Windows E5 ms | Windows saved | Linux E5 ms | Linux saved |
+| --- | ---: | ---: | ---: | ---: |
+| Original Xel | 1996.03 | 32.5% | 1864.73 | 31.4% |
+| Scalar Python | 2277.06 | 24.4% | 2530.68 | 23.6% |
+| NumPy | 751.90 | 11.5% | 734.36 | 9.4% |
+| Go | 745.19 | 10.4% | 694.04 | 8.5% |
+| Rust | 726.69 | 8.0% | 674.68 | 6.2% |
+| Blood | 692.19 | 8.9% | 666.76 | 6.0% |
+
+All six implementations produced the same candidate and shortlist IDs. Each timed request searched 12,288 designs, checked 25 finalists in 1,089 scenarios, predicted coupon deflections and returned 15 freshly built and verified STEP models. The correction runs on finalist arm predictions. The separate 3D reference solves are outside the timed request. Six of eight arms and seven of nine linkages passed every scenario. The tested vessel designs still exceeded their fill tolerance under dimensional changes.
+
+The [first paired run](results/E5/reports/53285682174-1/summary.md) showed a 1.1% Windows slowdown for the Xel control. The [retest](e5/retest.md) reused the linear response of equal-height arms within each batch. Each platform checked that change against 256 direct solves per implementation. Both complete comparisons and the earlier startup failure remain archived here.
+
 ## E4 · How fast and how accurate?
 
 All six implementations recovered the same E3 choices and agreed on the scenario decisions on Windows Server 2025 and Ubuntu 24.04. Each round searched 12,288 designs, checked 25 finalists in 1,089 scenarios, predicted deflection for an external dataset and returned 15 verified STEP models using the E2 CAD optimisations and E3 mixed selection.
