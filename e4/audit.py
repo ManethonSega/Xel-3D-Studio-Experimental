@@ -76,8 +76,8 @@ def recheck_trial(folder,prior,refs):
     peak=0.
     check(len(read(folder/'rejected.json'))==6,'stale controls')
     check(read(folder/'finalists.json')==prior,'inputs')
-    for actual,expected in zip(read(folder/'calibration.json'),specimens()[-1],strict=True):
-        check(abs(actual.pop('E_MPa')-expected.pop('E_MPa'))<1.e-9 and actual==expected,'calibration')
+    for actual,fit_row in zip(read(folder/'calibration.json'),specimens()[-1],strict=True):
+        check(abs(actual.pop('E_MPa')-fit_row.pop('E_MPa'))<1.e-9 and actual==fit_row,'calibration')
     for task in e.TASKS:
         gold=load_np(folder/(task+'-reference.npz'))
         compare_arrays(gold,refs[task],set(refs[task])-{'dense','coupons'})

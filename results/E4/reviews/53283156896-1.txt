@@ -1,0 +1,21 @@
+E4 post-run report verification · attempt 53283156896-1
+https://github.com/ManethonSega/Xel-3D-Studio-Experimental/actions/runs/53283156896/job/165010299153
+Source 5f5265c6b6fa419464c0dd43e3e9bab88391c56f
+
+Traceback (most recent call last):
+  File "e4/report.py", line 210, in <module>
+    publish(*validate(RUNS))
+             ^^^^^^^^^^^^^^
+  File "e4/audit.py", line 156, in validate
+    trials,stats[host]=recheck_trial(d,prior,refs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "e4/audit.py", line 87, in recheck_trial
+    expected.remove((turn,k,t))
+    ^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'remove'
+##[error]Process completed with exit code 1.
+
+The calibration comparison temporarily reused the name of the set of
+expected trial IDs. The audit stopped before publishing a report.
+Correction: give the per-specimen reference its own local variable.
+The two successful measurement archives are retained as generated.
