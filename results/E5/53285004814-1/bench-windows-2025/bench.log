@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e5\paired.py", line 4, in <module>
+    from pipeline import fresh,capacity
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\pipeline.py", line 4, in <module>
+    from build import download,WIN,LIB
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\baseline\native\build.py", line 9, in <module>
+    raise RuntimeError("Use Go 1.26.4 to reproduce the pinned worker build")
+RuntimeError: Use Go 1.26.4 to reproduce the pinned worker build
