@@ -1,5 +1,26 @@
 # Xel 3D Studio Experimental
 
+## E6 · Autonomous visual criticism on Windows
+
+Across 16 revision tasks, the experimental controller reduced mean contour error from **4.807 to 0.153 pixels** in two new views of reopened CAD models. It left all five clean controls unchanged. All six scoring implementations chose the same edits. The directed search beat random proposals 14 times and tied twice.
+
+In a separate unlabelled comparison, the assistant preferred 14 revisions and two originals. A more symmetric clock face lost marker clarity, and a vessel that matched its brief more closely looked top-heavy. Human preferences remain untested.
+
+[Full results and galleries](results/E6/summary.md) · [Visual review](results/E6/visual-review.md) · [Six timings and case results](results/E6/53289677711-1/summary.md) · [Critiques and STEP files](results/E6/53289677711-1/critiques.md) · [Code and method](e6/README.md)
+
+### Median search time for all 21 cases
+
+| Implementation | Windows ms |
+|---|---:|
+| Original Xel control | 472.21 |
+| Scalar Python | 6,786.36 |
+| NumPy | 464.64 |
+| Go | 456.52 |
+| Rust | 433.86 |
+| Blood | 429.59 |
+
+Blood used 9.0% less search time than Xel. The Blood and Rust ranges overlap across four passes. These times include the shared controller and preview drawing. They exclude final CAD generation and export.
+
 ## E5 · More accurate arm deflection at lower median time
 
 E5 improved the mean absolute percentage error from **3.32% to 0.85%** across 30 deflection predictions on 15 new arm designs. The worst error fell from **12.69% to 2.14%**. The comparison uses a 3D elastic simulation. Of the 30 predictions, 21 improved and nine got worse. Doubling mesh resolution confirmed the overall improvement, with mean error dropping from 3.60% to 0.63% on that grid. Direct measurements on these printed parts are still pending.
