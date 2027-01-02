@@ -1,7 +1,9 @@
 """E5 target and E4 control. Both build and inspect the same 15 fresh models."""
 import random,zipfile,tempfile,hashlib,io,json,os
 from solver import np,e,ROOT,fit,correct,factors,one_reading
-from pipeline import fresh,capacity
+import sys
+sys.path.insert(0,str(ROOT))
+from e5.pipeline import fresh,capacity
 from protocol import archived,SEED,TESTS,cover,SYSTEM
 from experiment import specimens,wake,cf,mp,Path,sample
 from models import render,negative_controls
