@@ -1,0 +1,32 @@
+D1 traces matched
+D2 traces matched
+D3 traces matched
+D4 traces matched
+D5 traces matched
+DM1 traces matched
+DM2 traces matched
+DM3 traces matched
+G1 traces matched
+G2 traces matched
+G3 traces matched
+G4 traces matched
+G5 traces matched
+GM1 traces matched
+GM2 traces matched
+GM3 traces matched
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\search6.py", line 138, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\search6.py", line 105, in main
+    result,clk=trial(c.family,c.initial,targets[c.code],fn,mode,61000+i,images)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\search6.py", line 58, in trial
+    for _ in range(9):add([rng.randint(-10,10) for i in range(4)])
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\search6.py", line 43, in add
+    check(accepted(family,q),'invalid candidate')
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 34, in check
+    if not ok: raise ValueError(str(detail))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid candidate

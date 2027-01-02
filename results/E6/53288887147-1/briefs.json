@@ -1,0 +1,371 @@
+[
+  {
+    "art": [
+      0,
+      0,
+      0,
+      3
+    ],
+    "code": "D1",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      -9,
+      8,
+      9,
+      -8
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      0,
+      0,
+      3,
+      7
+    ],
+    "code": "D2",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      8,
+      -7,
+      -7,
+      0
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      -3,
+      1,
+      -2,
+      0
+    ],
+    "code": "D3",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      7,
+      -9,
+      10,
+      7
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      2,
+      -3,
+      1,
+      -2
+    ],
+    "code": "D4",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      -8,
+      9,
+      -6,
+      9
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      5,
+      0,
+      0,
+      4
+    ],
+    "code": "D5",
+    "colour": "#bc643f",
+    "control": true,
+    "family": "Dial",
+    "initial": [
+      5,
+      0,
+      0,
+      4
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [],
+    "code": "DM1",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      9,
+      -5,
+      2,
+      -3
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [],
+    "code": "DM2",
+    "colour": "#bc643f",
+    "control": false,
+    "family": "Dial",
+    "initial": [
+      -8,
+      4,
+      -6,
+      5
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [],
+    "code": "DM3",
+    "colour": "#bc643f",
+    "control": true,
+    "family": "Dial",
+    "initial": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [
+      0,
+      0,
+      0,
+      -1
+    ],
+    "code": "G1",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      -9,
+      8,
+      9,
+      -8
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      0,
+      0,
+      0,
+      6
+    ],
+    "code": "G2",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      8,
+      -7,
+      -7,
+      0
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      -3,
+      1,
+      6,
+      0
+    ],
+    "code": "G3",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      7,
+      -9,
+      10,
+      7
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      0,
+      2,
+      -4,
+      -4
+    ],
+    "code": "G4",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      -8,
+      9,
+      -6,
+      9
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      2,
+      0,
+      7,
+      2
+    ],
+    "code": "G5",
+    "colour": "#217876",
+    "control": true,
+    "family": "Vent",
+    "initial": [
+      2,
+      0,
+      7,
+      2
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [],
+    "code": "GM1",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      9,
+      -5,
+      7,
+      -3
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [],
+    "code": "GM2",
+    "colour": "#217876",
+    "control": false,
+    "family": "Vent",
+    "initial": [
+      -8,
+      4,
+      -6,
+      5
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [],
+    "code": "GM3",
+    "colour": "#217876",
+    "control": true,
+    "family": "Vent",
+    "initial": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "mode": "mirror"
+  },
+  {
+    "art": [
+      4,
+      9,
+      3,
+      -6
+    ],
+    "code": "V1",
+    "colour": "#4c6d9c",
+    "control": false,
+    "family": "Vessel",
+    "initial": [
+      -9,
+      8,
+      9,
+      -8
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      0,
+      -5,
+      9,
+      2
+    ],
+    "code": "V2",
+    "colour": "#4c6d9c",
+    "control": false,
+    "family": "Vessel",
+    "initial": [
+      8,
+      -7,
+      -7,
+      0
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      8,
+      5,
+      0,
+      -3
+    ],
+    "code": "V3",
+    "colour": "#4c6d9c",
+    "control": false,
+    "family": "Vessel",
+    "initial": [
+      7,
+      -9,
+      10,
+      7
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      -4,
+      -2,
+      6,
+      9
+    ],
+    "code": "V4",
+    "colour": "#4c6d9c",
+    "control": false,
+    "family": "Vessel",
+    "initial": [
+      -8,
+      9,
+      -6,
+      9
+    ],
+    "mode": "brief"
+  },
+  {
+    "art": [
+      7,
+      -4,
+      4,
+      -5
+    ],
+    "code": "V5",
+    "colour": "#4c6d9c",
+    "control": true,
+    "family": "Vessel",
+    "initial": [
+      7,
+      -4,
+      4,
+      -5
+    ],
+    "mode": "brief"
+  }
+]
