@@ -1,6 +1,6 @@
 # E5 speed retest
 
-The [first complete benchmark](../results/E5/53285189333-1/) met the speed target in 11 of the 12 comparisons. On Windows the original Xel implementation increased from 2,827.47 to 2,857.94 ms. The Windows arm kernel took around 0.7 seconds on the old path and over a second when competing with the two CAD workers. The other five implementations and all Linux rows improved.
+The [first complete benchmark](../results/E5/53285189333-1/) met the speed target in 11 of the 12 comparisons. On Windows the original Xel implementation increased from 2,827.46 to 2,857.94 ms. The Windows arm kernel took around 0.7 seconds on the old path and over a second when competing with the two CAD workers. The other five implementations and all Linux rows improved.
 
 The new experiment retains the original frozen accuracy model, test geometries, trial counts and acceptance criteria. Every E5 implementation now uses the same additional optimisation in [linear.py](linear.py). For a straight constant section of fixed height and span, all entries of the linear stiffness matrix are proportional to modulus times breadth. With transverse force F, the displacement and outer-fibre strain therefore scale with F / (E × breadth). The kernel evaluates the reference response for each distinct height within the current batch. Scaling restores each actual breadth, load and stiffness. The application is restricted to the linear 80 mm arm fixture with its 5 mm rigid extension.
 

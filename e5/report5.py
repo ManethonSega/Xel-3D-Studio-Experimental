@@ -1,5 +1,6 @@
 """Publish tables and portable CSV results from validated, pinned E5 attempts."""
 import csv,os,json
+from figure import draw
 from verify5 import (e,p,np,Path,BASE,HOSTS,RUNS,validate,digest,fit,specimens)
 ID=os.getenv('GITHUB_RUN_ID','local')+'-'+os.getenv('GITHUB_RUN_ATTEMPT','1')
 DEST=BASE/'reports'/ID
@@ -114,6 +115,21 @@ def accuracy(data):
     max_change=100*abs(mesh[:,2]/mesh[:,3]-1).max()
     lines+=['## Interpretation','',
           f'The largest level 4 to level 8 change was {max_change:.3f}%. On the primary mesh the correction increased error for {stats[0]["worse"]} of the 30 responses. On the finer comparison it increased error for {stats[1]["worse"]}. Retain a detailed solve for small margins. The calibration applies to this span, end condition and material model. It does not validate printed-part behaviour.']
+    # Development-only cross-validation. Leave both directions of a design out together.
+    d=fit()
+    x=np.array(d['features'])
+    y=np.array(d['targets'])
+    pred=np.einsum('ijk,ik->ij',x,np.array(d['leave_one_out']))
+    err_old,err_loo=[100*abs((model-y)/(1+y)) for model in [0,pred]]
+    save('development',['held_out_E4_id','direction','reference_over_beam','predicted_over_beam',
+                        'baseline_abs_pct','cross_validated_abs_pct'],
+         [[key,axis,1+y[i,j],1+pred[i,j],err_old[i,j],err_loo[i,j]] for i,key in enumerate(d['ids'])
+           for j,axis in enumerate(['vertical','lateral'])])
+    lines+=['','## Separate check on the original E4 arms','',
+        'For each of the eight development arms, refit both coefficients on the other seven and predict both omitted directions. The choice of features used the E4 data, so this check is exploratory. The 15 new geometries above remain the primary test. [All 16 development responses](development.csv)']
+    lines+=table(['Estimate on E4 designs','Mean error','Worst error'],[
+        [label,f'{err.mean():.3f}%',f'{err.max():.3f}%'] for label,err in
+        [('Original beam',err_old),('One design left out',err_loo)]])
     md('accuracy',lines)
     return stats
 
@@ -169,6 +185,7 @@ def publish(prior,gold,extra,data,info):
     times=speed(data)
     scores=accuracy(data)
     scenarios(prior,gold,extra)
+    draw(DEST,NAME,OS,times,scores[0])
     rows=[]
     for key,meta in info.items():
         rows.append([meta['LANE'],f'[{key}](../../{key}/)',meta['STATUS'],meta['files'],
@@ -181,6 +198,10 @@ def publish(prior,gold,extra,data,info):
           f"{v['stats']['max_difference']:.3g}",f"{v['domain_error']:.3g}"] for host,v in data.items()])
     verification+=['The first timing attempt loaded a different module with the same name and stopped before timing. Its logs are retained. The successful run selected the E5 module explicitly. Only successful inputs identified in verification.json enter the results.','',
           'The reviewer checked the fixed root, equilibrium residuals, tip reconstruction and nested mesh response. Full-domain and symmetry-reduced models had to agree at the common resolution within a relative tolerance of 0.0000001. Both systems were checked against one another.']
+    verification+=['','## Linear scaling audit','',
+          'On each platform and for each implementation, compare 256 additional direct and scaled responses with independent integrated bending expressions. The maximum below covers displacement and strain.']
+    verification+=table(['System','Checks','Largest absolute difference'],[
+        [OS[h],d['stats']['linearity']['count'],f"{d['stats']['linearity']['max_difference']:.3g}"] for h,d in data.items()])
     md('verification',verification)
     record=dict(runs=RUNS,attempts=info,report=ID,commit=os.getenv('GITHUB_SHA'),scores=scores,
                 by_host={OS[h]:dict(stats=d['stats'],quarter_difference=d['domain_error'],
@@ -190,6 +211,8 @@ def publish(prior,gold,extra,data,info):
     lines=['# Experimental Run E5','',
        '[Speed and raw timings](speed.md) · [Deflection accuracy](accuracy.md) · [Other checks](scenarios.md) · [Raw archives and verification](verification.md) · [Code and method](../../../../e5/README.md)','',
        f'E5 met the median speed target in **{passed} of 12** comparisons. The six implementations agreed on the candidate and shortlist IDs. The new arm correction is applied after search. The 3D reference is separate from the timed workload.','',
+       '![Paired timing and model accuracy](comparison.svg)','',
+       'The [first complete test](../53285682174-1/summary.md) recorded a 1.1% slowdown for original Xel on Windows. This follow-up includes the [linear response optimisation](../../../../e5/retest.md), leaving the calibration and test criteria unchanged. Earlier attempts remain in the evidence index.','',
        '## Matched wall time in milliseconds','',
        'Medians from six paired runs per host. A positive saving means E5 finished faster.']
     show=[]

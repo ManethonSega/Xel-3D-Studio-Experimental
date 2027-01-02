@@ -11,7 +11,7 @@ from compare import independent_front
 from models import produce
 
 BASE=ROOT/'results'/'E5'
-RUNS={'holdout':'53284601837-1','refine':'53285134780-1','bench':'53285189333-1'}
+RUNS={'holdout':'53284601837-1','refine':'53285134780-1','bench':'53285859464-1'}
 FROZEN='19541113f3e59eca21a492096cf51ab3d5bb068f'
 check=e.check
 def read(path):
@@ -44,7 +44,7 @@ def sources():
         info=evidence[run]
         check(info['STATUS']=='success' and info['LANE']==lane,'incomplete attempt')
         files=['holdout.py']
-        if lane=='bench':files+=['paired.py','pipeline.py','solver.py']
+        if lane=='bench':files+=['paired.py','pipeline.py','solver.py','linear.py']
         if lane=='refine':files+=['refine.py']
         verify_source(info['GITHUB_SHA'],files)
         for host in HOSTS:
@@ -105,6 +105,20 @@ def predictions(folder,beta):
         check(trial['elapsed_ms']>0,'prediction timer')
         stored[k]=np.stack([trial['metrics'][:,1:3],trial['updated']])
     return stored
+
+def check_scaling(folder):
+    # Compare each direct and scaled response with a third, independent evaluation.
+    peak=0.
+    for k in e.LANGS:
+        saved=arrays(folder/f'linearity-{k}.npz')
+        check(saved['inputs'].shape==(256,4),'probe count')
+        h,d,F,E=saved['inputs'].T
+        from protocol import bending
+        exact=bending('ref',None,80.,h,d,F,E)
+        for field in ['direct','scaled']:
+            np.testing.assert_allclose(saved[field],exact,rtol=1.e-10,atol=1.e-10)
+            peak=max(peak,float(abs(saved[field]-exact).max()))
+    return dict(count=256*len(e.LANGS),max_difference=peak)
 
 def numeric_checks(raw,task,a,ref,extra,mode):
     target=ref if mode=='E4' else dict(**ref,**extra)
@@ -191,6 +205,7 @@ def validate():
         fe,peak=mechanics(folders['holdout'],folders['refine'])
         predictions_by_kernel=predictions(folders['bench'],beta)
         rows,checklist=benchmark(folders['bench'],prior,gold,extra)
+        checklist['linearity']=check_scaling(folders['bench'])
         data[host]=dict(fe=fe,domain_error=peak,pred=predictions_by_kernel,rows=rows,stats=checklist,
                         host=read(folders['bench']/'host.json'))
         print(host,checklist,flush=True)

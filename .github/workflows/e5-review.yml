@@ -2,7 +2,7 @@ name: E5 evidence verification
 on:
   workflow_dispatch:
   push:
-    paths: ['e5/verify5.py', 'e5/report5.py', '.github/workflows/e5-review.yml']
+    paths: ['e5/verify5.py', 'e5/report5.py', 'e5/figure.py', '.github/workflows/e5-review.yml']
 permissions:
   contents: read
 jobs:
