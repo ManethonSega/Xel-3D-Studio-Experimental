@@ -1,0 +1,26 @@
+task,design_id,selectors,E3_ticks,cases,passes,failed_criteria
+motion,1878,fixed,580 226 637 450 86 30,65,65,
+motion,3417,fixed,582 218 660 463 130 52,65,65,
+motion,3815,fixed,581 250 658 450 114 30,65,65,
+motion,3295,fixed,580 250 660 450 110 32,65,65,
+motion,2510,fixed mixed,580 250 660 450 109 30,65,65,
+motion,2776,mixed,580 250 658 451 130 37,65,65,
+motion,3681,mixed,588 246 660 450 88 30,65,57,deflection
+motion,2003,mixed,580 216 635 450 130 30,65,37,travel
+motion,1237,mixed,580 250 660 450 127 70,65,65,
+arm,3197,fixed,1 92 73 6,54,32,vertical lateral strain
+arm,3084,fixed,1 110 110 16,54,54,
+arm,1232,fixed,2 110 110 12,54,54,
+arm,1670,fixed mixed,2 110 110 16,54,54,
+arm,1493,fixed mixed,2 110 110 6,54,54,
+arm,1194,mixed,1 110 110 6,54,50,strain
+arm,1204,mixed,0 110 110 6,54,54,
+arm,1146,mixed,2 110 110 9,54,54,
+vessel,2871,fixed,137 223 280 247,9,3,low fill high fill
+vessel,3895,fixed,272 278 280 236,9,2,low fill high fill
+vessel,952,fixed mixed,183 182 182 164,9,3,low fill high fill
+vessel,3869,fixed,280 278 280 227,9,2,low fill high fill
+vessel,3213,fixed mixed,280 280 276 234,9,2,low fill high fill
+vessel,2783,mixed,174 263 254 251,9,2,low fill high fill
+vessel,2852,mixed,217 217 215 219,9,2,low fill high fill
+vessel,3833,mixed,200 280 280 237,9,3,low fill high fill

@@ -1,0 +1,23 @@
+{
+  "runs": {
+    "experiment": "53282551259-1",
+    "elastic": "53282716034-1"
+  },
+  "stats": {
+    "experiment": 187,
+    "elastic": 63,
+    "windows-2025": {
+      "max_difference": 7.275957614183426e-11,
+      "step_records": 1080,
+      "unique_steps": 429
+    },
+    "ubuntu-24.04": {
+      "max_difference": 7.275957614183426e-11,
+      "step_records": 1080,
+      "unique_steps": 427
+    },
+    "measurement_controls": 7
+  },
+  "review": "53283336455-1",
+  "commit": "7871f2d4b4948cd6c6bae99a9e2cbeb29b52dee9"
+}
