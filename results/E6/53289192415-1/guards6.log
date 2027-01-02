@@ -1,0 +1,18 @@
+Dial low 4168
+Dial high 4168
+Traceback (most recent call last):
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\guards6.py", line 26, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\guards6.py", line 13, in main
+    meta,views=model(fam,q,colour,dest)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\models6.py", line 70, in model
+    vol=inspect(obj,fam,q,expected)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e6\models6.py", line 59, in inspect
+    check(any(abs(p.x-x)+abs(p.y-y-sign*(h-w)/2)+abs(rad-w/2)<1e-4 for p,rad in circles),'slot')
+  File "D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e2\common.py", line 34, in check
+    if not ok: raise ValueError(str(detail))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: slot
