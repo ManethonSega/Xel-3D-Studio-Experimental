@@ -1,0 +1,57 @@
+> rustc --version
+rustc 1.100.1 (20ddd0171 2026-11-25)
+> rustc --edition=2021 -O --crate-type=cdylib engine.rs -o rust.dll
+> C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build.py rust
+rust passed ['motion', 'clearance', 'geometry', 'beam', 'frustum']
+> go version
+go version go1.26.12 windows/amd64
+> go build -buildmode=c-shared -o go.dll engine.go
+> C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build.py go
+go passed ['motion', 'clearance', 'geometry', 'beam', 'frustum']
+> curl -fLsS --retry 4 https://github.com/anomalyco/blood/releases/download/v0.0.30/blood-0.0.30-windows-x86_64.zip -o D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\blood-0.0.30-windows-x86_64.zip
+> D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\toolchain\bin\blood.exe --version
+blood 0.0.30 (#29ac5249, store vintage #0a10e4f8)
+> D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\toolchain\bin\blood.exe build eone --release --emit cdylib --emit-header D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\e1.h -o D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\blood.dll
+ok: built eone -> D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build\blood.dll
+ duration of the call: their pointed-to bytes must
+     not be read or written through any other pointer. Entry wrappers trap
+     pairwise overlap when at least one passed argument is writable, while callers
+     must uphold call-wide immutability and exclusivity against ambient globals,
+     `extern` callbacks, and other threads. */
+#ifndef E1_H
+#define E1_H
+
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+extern void e1_beam(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+extern void e1_clearance(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+extern void e1_frustum(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+extern void e1_geometry(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+extern void e1_motion(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+extern void e1_visual(const double *src_ptr, size_t src_len, double *dst_ptr, size_t dst_len);
+
+/* Embedding runtime: a foreign thread registers its exit hook (its arena is adopted
+   by its first allocation), and every refused call leaves a zero sentinel plus this
+   thread's trap record. */
+extern int32_t blood_thread_enter(void);
+extern void blood_thread_leave(void);
+extern int32_t blood_last_trap_code(void);
+extern const char *blood_last_trap_msg(void);
+extern int32_t blood_cdylib_last_trap(void);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* E1_H */
+
+> C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build.py blood
+blood passed ['motion', 'clearance', 'geometry', 'beam', 'frustum']
+> C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe D:\a\Xel-3D-Studio-Experimental\Xel-3D-Studio-Experimental\e1\build.py python
+python passed ['motion', 'clearance', 'geometry', 'beam', 'frustum']

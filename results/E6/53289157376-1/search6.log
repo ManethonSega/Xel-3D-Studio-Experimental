@@ -1,0 +1,45 @@
+D1 traces matched
+D2 traces matched
+D3 traces matched
+D4 traces matched
+D5 traces matched
+DM1 traces matched
+DM2 traces matched
+DM3 traces matched
+G1 traces matched
+G2 traces matched
+G3 traces matched
+G4 traces matched
+G5 traces matched
+GM1 traces matched
+GM2 traces matched
+GM3 traces matched
+V1 traces matched
+V2 traces matched
+V3 traces matched
+V4 traces matched
+V5 traces matched
+0 python 6847.523 6483.98
+0 xel 470.186 155.132
+0 numpy 465.124 146.108
+0 rust 434.654 116.207
+0 go 468.158 135.225
+0 blood 443.823 116.818
+1 rust 426.025 112.922
+1 python 6893.045 6508.111
+1 go 461.228 136.628
+1 xel 474.238 156.633
+1 blood 422.284 108.69
+1 numpy 456.334 143.198
+2 xel 476.306 158.566
+2 python 6721.63 6353.508
+2 rust 435.128 115.916
+2 go 451.805 129.802
+2 blood 427.043 109.881
+2 numpy 464.157 145.662
+3 go 444.187 126.62
+3 numpy 466.168 145.831
+3 blood 432.132 112.14
+3 rust 433.074 115.223
+3 python 6725.193 6373.601
+3 xel 465.699 154.494

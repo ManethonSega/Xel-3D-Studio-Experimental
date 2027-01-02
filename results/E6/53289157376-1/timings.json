@@ -1,0 +1,3722 @@
+[
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 326.0006,
+        "score_ms": 305.8141,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 355.0019,
+        "score_ms": 334.2495,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 394.2171,
+        "score_ms": 372.5115,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 337.3821,
+        "score_ms": 318.8585,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 311.4355,
+        "score_ms": 294.6074,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 289.7537,
+        "score_ms": 273.0767,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 313.4105,
+        "score_ms": 296.6741,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 314.7284,
+        "score_ms": 298.018,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 327.1393,
+        "score_ms": 309.2979,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 330.0654,
+        "score_ms": 312.2074,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 330.9825,
+        "score_ms": 313.5023,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 343.7393,
+        "score_ms": 324.2212,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 307.8495,
+        "score_ms": 290.9914,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 324.6727,
+        "score_ms": 305.0356,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 345.8283,
+        "score_ms": 324.5307,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 308.3465,
+        "score_ms": 290.2538,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 290.3773,
+        "score_ms": 277.3674,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 352.4001,
+        "score_ms": 338.0108,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 365.731,
+        "score_ms": 349.9775,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 302.6154,
+        "score_ms": 290.4314,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 275.8463,
+        "score_ms": 264.3427,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "python",
+    "ms": 6847.5234,
+    "score_ms": 6483.9799,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 20.9999,
+        "score_ms": 5.2518,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.7133,
+        "score_ms": 5.4701,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.166,
+        "score_ms": 5.2779,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 32.3387,
+        "score_ms": 7.9136,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.8237,
+        "score_ms": 4.8782,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 25.3651,
+        "score_ms": 11.798,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 28.38,
+        "score_ms": 12.9553,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 28.0265,
+        "score_ms": 12.782,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.3276,
+        "score_ms": 5.4537,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.3707,
+        "score_ms": 4.9156,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.7683,
+        "score_ms": 5.3137,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.7296,
+        "score_ms": 5.2969,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.3233,
+        "score_ms": 4.6183,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 28.8935,
+        "score_ms": 12.9784,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 29.5073,
+        "score_ms": 13.1015,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 28.2102,
+        "score_ms": 12.586,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.2655,
+        "score_ms": 4.4706,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 17.792,
+        "score_ms": 5.5251,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.6962,
+        "score_ms": 5.1177,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.6291,
+        "score_ms": 4.8034,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 14.8592,
+        "score_ms": 4.6247,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "xel",
+    "ms": 470.1857,
+    "score_ms": 155.1325,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.9086,
+        "score_ms": 6.924,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.565,
+        "score_ms": 6.9164,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 22.9946,
+        "score_ms": 6.8706,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 24.3571,
+        "score_ms": 7.4785,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 21.1027,
+        "score_ms": 6.3508,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.9824,
+        "score_ms": 6.2146,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.4675,
+        "score_ms": 7.0641,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 33.3212,
+        "score_ms": 10.6577,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.5056,
+        "score_ms": 6.7975,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 22.235,
+        "score_ms": 6.5788,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.3292,
+        "score_ms": 6.7642,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.3931,
+        "score_ms": 6.8135,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.7618,
+        "score_ms": 6.0275,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.5452,
+        "score_ms": 7.3624,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.3944,
+        "score_ms": 7.0448,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 23.1236,
+        "score_ms": 7.1709,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 17.5205,
+        "score_ms": 6.3888,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 20.2771,
+        "score_ms": 7.4788,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 18.6882,
+        "score_ms": 6.7242,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 18.1894,
+        "score_ms": 6.6086,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 16.4614,
+        "score_ms": 5.8714,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "numpy",
+    "ms": 465.1236,
+    "score_ms": 146.1081,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.2096,
+        "score_ms": 5.3727,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.9844,
+        "score_ms": 5.5086,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.4832,
+        "score_ms": 5.4428,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.2408,
+        "score_ms": 5.7249,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.6286,
+        "score_ms": 4.971,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.7777,
+        "score_ms": 5.0379,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 21.1994,
+        "score_ms": 5.6645,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.702,
+        "score_ms": 5.4487,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.4232,
+        "score_ms": 5.547,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.7896,
+        "score_ms": 5.0849,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 22.1543,
+        "score_ms": 5.562,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 33.2834,
+        "score_ms": 9.0242,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.8062,
+        "score_ms": 4.795,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.5022,
+        "score_ms": 6.0084,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.3045,
+        "score_ms": 5.9107,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 21.346,
+        "score_ms": 5.6448,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.5633,
+        "score_ms": 4.6276,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.7534,
+        "score_ms": 5.8985,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.0191,
+        "score_ms": 5.2002,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.2139,
+        "score_ms": 4.8964,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.2689,
+        "score_ms": 4.8361,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "rust",
+    "ms": 434.6537,
+    "score_ms": 116.2069,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 23.1816,
+        "score_ms": 6.3209,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.6412,
+        "score_ms": 6.2482,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 24.8848,
+        "score_ms": 6.5587,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 24.2376,
+        "score_ms": 6.5545,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 21.8976,
+        "score_ms": 5.9649,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 20.925,
+        "score_ms": 6.0295,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 23.1585,
+        "score_ms": 6.631,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.7437,
+        "score_ms": 6.02,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.2219,
+        "score_ms": 6.0524,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 23.6847,
+        "score_ms": 7.768,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 22.9375,
+        "score_ms": 6.0124,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.2058,
+        "score_ms": 6.0026,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.1618,
+        "score_ms": 5.2603,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.615,
+        "score_ms": 6.2806,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.3141,
+        "score_ms": 6.6011,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 36.0695,
+        "score_ms": 11.3972,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 19.3525,
+        "score_ms": 6.5853,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 19.7174,
+        "score_ms": 6.507,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.6777,
+        "score_ms": 5.6742,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.7692,
+        "score_ms": 5.4687,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.7606,
+        "score_ms": 5.2875,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "go",
+    "ms": 468.1577,
+    "score_ms": 135.225,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.658,
+        "score_ms": 5.4089,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 22.7818,
+        "score_ms": 5.6086,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.6763,
+        "score_ms": 5.2603,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.0473,
+        "score_ms": 5.4492,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.3895,
+        "score_ms": 4.6897,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.6857,
+        "score_ms": 5.0735,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 21.1547,
+        "score_ms": 5.5946,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.5373,
+        "score_ms": 5.2729,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 24.396,
+        "score_ms": 6.4728,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 22.2106,
+        "score_ms": 5.5142,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.3623,
+        "score_ms": 5.7168,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.2041,
+        "score_ms": 5.6079,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.2485,
+        "score_ms": 4.9275,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.0846,
+        "score_ms": 5.9834,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.4287,
+        "score_ms": 6.0131,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.4153,
+        "score_ms": 5.7282,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 16.4676,
+        "score_ms": 4.9476,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 19.2351,
+        "score_ms": 5.8067,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 18.1177,
+        "score_ms": 5.3597,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.6897,
+        "score_ms": 5.0115,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 23.0322,
+        "score_ms": 7.3708,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "blood",
+    "ms": 443.823,
+    "score_ms": 116.8179,
+    "turn": 0
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 26.6648,
+        "score_ms": 7.1271,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.2291,
+        "score_ms": 6.0524,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.7378,
+        "score_ms": 5.4613,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.1784,
+        "score_ms": 5.5866,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.6347,
+        "score_ms": 4.9606,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.6097,
+        "score_ms": 4.9501,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 21.0009,
+        "score_ms": 5.5967,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.5265,
+        "score_ms": 5.4403,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.2378,
+        "score_ms": 5.4737,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.6034,
+        "score_ms": 5.0017,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.9719,
+        "score_ms": 5.3835,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.9727,
+        "score_ms": 5.4941,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.5629,
+        "score_ms": 4.7298,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 21.6547,
+        "score_ms": 5.6838,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.2185,
+        "score_ms": 5.8124,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 21.1738,
+        "score_ms": 5.5286,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.3958,
+        "score_ms": 4.5787,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.0693,
+        "score_ms": 5.5394,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.8171,
+        "score_ms": 5.081,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.8153,
+        "score_ms": 4.8934,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 14.9498,
+        "score_ms": 4.5465,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "rust",
+    "ms": 426.0249,
+    "score_ms": 112.9217,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 328.9163,
+        "score_ms": 311.6753,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 342.0742,
+        "score_ms": 323.3233,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 329.7189,
+        "score_ms": 311.1477,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 348.1418,
+        "score_ms": 328.5135,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 294.2457,
+        "score_ms": 278.4639,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 285.621,
+        "score_ms": 270.8623,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 312.9904,
+        "score_ms": 295.5339,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 326.6979,
+        "score_ms": 309.5986,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 347.4935,
+        "score_ms": 328.0981,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 308.3351,
+        "score_ms": 290.7512,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 341.8221,
+        "score_ms": 322.0465,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 339.027,
+        "score_ms": 318.8911,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 326.2774,
+        "score_ms": 305.9432,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 357.1884,
+        "score_ms": 333.7498,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 360.9764,
+        "score_ms": 335.6039,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 349.4167,
+        "score_ms": 325.6621,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 314.6667,
+        "score_ms": 297.9628,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 352.8645,
+        "score_ms": 335.4639,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 322.0418,
+        "score_ms": 307.001,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 309.3848,
+        "score_ms": 295.2648,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 295.1441,
+        "score_ms": 282.5543,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "python",
+    "ms": 6893.0447,
+    "score_ms": 6508.1112,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 23.0201,
+        "score_ms": 6.3271,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 25.1148,
+        "score_ms": 8.4686,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 22.5688,
+        "score_ms": 5.9548,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.6863,
+        "score_ms": 6.1127,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 22.5322,
+        "score_ms": 7.5108,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.5444,
+        "score_ms": 5.5204,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.104,
+        "score_ms": 6.2257,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 23.7305,
+        "score_ms": 7.8508,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.2443,
+        "score_ms": 6.1278,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 21.3739,
+        "score_ms": 5.7142,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.0933,
+        "score_ms": 6.1068,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.3927,
+        "score_ms": 6.1597,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 21.3785,
+        "score_ms": 6.2944,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.4392,
+        "score_ms": 6.2915,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 24.8539,
+        "score_ms": 8.0335,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 32.7124,
+        "score_ms": 9.5077,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 16.6359,
+        "score_ms": 5.2761,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 19.8822,
+        "score_ms": 6.4832,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.661,
+        "score_ms": 5.7112,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.681,
+        "score_ms": 5.4511,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 16.5782,
+        "score_ms": 5.5003,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "go",
+    "ms": 461.2276,
+    "score_ms": 136.6284,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.415,
+        "score_ms": 5.4208,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.7171,
+        "score_ms": 5.3791,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.2364,
+        "score_ms": 5.2933,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.8613,
+        "score_ms": 5.4549,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.4544,
+        "score_ms": 4.8519,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 25.2023,
+        "score_ms": 11.5198,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 28.313,
+        "score_ms": 12.8939,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 27.787,
+        "score_ms": 12.6237,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.4842,
+        "score_ms": 5.6232,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.3166,
+        "score_ms": 4.9446,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.825,
+        "score_ms": 5.3486,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 22.2845,
+        "score_ms": 5.5923,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 21.1961,
+        "score_ms": 5.1279,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 29.0412,
+        "score_ms": 13.1157,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 29.6689,
+        "score_ms": 13.1948,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 28.3764,
+        "score_ms": 12.6969,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.4537,
+        "score_ms": 4.5281,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 17.8441,
+        "score_ms": 5.5483,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.6786,
+        "score_ms": 4.9946,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 22.383,
+        "score_ms": 6.8051,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 18.6997,
+        "score_ms": 5.6754,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "xel",
+    "ms": 474.2385,
+    "score_ms": 156.6329,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.6074,
+        "score_ms": 5.3953,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.772,
+        "score_ms": 5.3245,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.33,
+        "score_ms": 5.1657,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.7022,
+        "score_ms": 5.2565,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.37,
+        "score_ms": 4.6754,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.6988,
+        "score_ms": 4.886,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 21.175,
+        "score_ms": 5.6088,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.3105,
+        "score_ms": 5.2309,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 21.9804,
+        "score_ms": 5.2078,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.6062,
+        "score_ms": 4.945,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.8861,
+        "score_ms": 5.2378,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.9148,
+        "score_ms": 5.2366,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.8497,
+        "score_ms": 4.813,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.3219,
+        "score_ms": 6.0486,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.3114,
+        "score_ms": 5.9786,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.0584,
+        "score_ms": 5.6053,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.8218,
+        "score_ms": 4.5922,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.2637,
+        "score_ms": 5.4866,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.879,
+        "score_ms": 4.9308,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.6396,
+        "score_ms": 4.6651,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 14.785,
+        "score_ms": 4.3996,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "blood",
+    "ms": 422.2839,
+    "score_ms": 108.6901,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.7014,
+        "score_ms": 6.8092,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.3735,
+        "score_ms": 6.9458,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 23.5623,
+        "score_ms": 7.092,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 24.9612,
+        "score_ms": 7.5327,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 21.2312,
+        "score_ms": 6.2298,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.8783,
+        "score_ms": 6.168,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 23.1686,
+        "score_ms": 7.6212,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.9165,
+        "score_ms": 6.8349,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.6928,
+        "score_ms": 6.8809,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 21.9698,
+        "score_ms": 6.3772,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.6023,
+        "score_ms": 6.8823,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.7037,
+        "score_ms": 6.901,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 21.2813,
+        "score_ms": 6.2684,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.7524,
+        "score_ms": 7.2904,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.7617,
+        "score_ms": 7.2505,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 23.3102,
+        "score_ms": 7.1704,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 17.4704,
+        "score_ms": 6.312,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 20.5862,
+        "score_ms": 7.656,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 18.3206,
+        "score_ms": 6.5054,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 17.7498,
+        "score_ms": 6.5079,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 16.3396,
+        "score_ms": 5.9625,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "numpy",
+    "ms": 456.3338,
+    "score_ms": 143.1985,
+    "turn": 1
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.3265,
+        "score_ms": 5.3315,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.7262,
+        "score_ms": 5.3842,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.2642,
+        "score_ms": 5.2774,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.8184,
+        "score_ms": 5.4535,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.5349,
+        "score_ms": 4.8114,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 25.4684,
+        "score_ms": 11.7367,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 35.0379,
+        "score_ms": 15.5674,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 34.0548,
+        "score_ms": 14.9335,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.6752,
+        "score_ms": 5.5154,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.6441,
+        "score_ms": 4.9987,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.8233,
+        "score_ms": 5.3468,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.8829,
+        "score_ms": 5.2921,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.4717,
+        "score_ms": 4.7321,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 29.0513,
+        "score_ms": 12.9249,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 29.6292,
+        "score_ms": 13.1684,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 28.5248,
+        "score_ms": 12.7279,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.6462,
+        "score_ms": 4.7146,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.4491,
+        "score_ms": 5.8759,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.3336,
+        "score_ms": 5.1955,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.7465,
+        "score_ms": 4.8161,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.1965,
+        "score_ms": 4.7624,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "xel",
+    "ms": 476.3057,
+    "score_ms": 158.5664,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 333.4546,
+        "score_ms": 314.6239,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 341.4567,
+        "score_ms": 320.0709,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 344.7807,
+        "score_ms": 322.5748,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 349.5222,
+        "score_ms": 326.6053,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 312.126,
+        "score_ms": 292.6983,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 295.2595,
+        "score_ms": 276.4258,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 309.3773,
+        "score_ms": 292.3159,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 316.9575,
+        "score_ms": 298.8215,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 328.2096,
+        "score_ms": 309.3784,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 318.4169,
+        "score_ms": 300.6741,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 327.4435,
+        "score_ms": 309.3073,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 324.7715,
+        "score_ms": 306.7604,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 302.0142,
+        "score_ms": 285.3578,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 314.0152,
+        "score_ms": 297.0957,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 339.057,
+        "score_ms": 319.0962,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 313.6992,
+        "score_ms": 295.1025,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 298.1531,
+        "score_ms": 284.5888,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 352.1989,
+        "score_ms": 337.9428,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 313.1144,
+        "score_ms": 300.6382,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 305.5946,
+        "score_ms": 292.618,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 282.0074,
+        "score_ms": 270.8117,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "python",
+    "ms": 6721.63,
+    "score_ms": 6353.5082999999995,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.5239,
+        "score_ms": 5.5157,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.9137,
+        "score_ms": 5.5638,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.4762,
+        "score_ms": 5.3737,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.046,
+        "score_ms": 5.4524,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.6276,
+        "score_ms": 4.9409,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 28.1425,
+        "score_ms": 7.8654,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.7912,
+        "score_ms": 6.1511,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.5606,
+        "score_ms": 5.4522,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.1274,
+        "score_ms": 5.5205,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.6189,
+        "score_ms": 5.1474,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 22.8908,
+        "score_ms": 5.7543,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.2508,
+        "score_ms": 5.7584,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.459,
+        "score_ms": 5.0766,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.0927,
+        "score_ms": 5.8712,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.4791,
+        "score_ms": 5.8809,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 21.0524,
+        "score_ms": 5.4577,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.5411,
+        "score_ms": 4.6796,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.2344,
+        "score_ms": 5.6462,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.0059,
+        "score_ms": 5.2242,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.1411,
+        "score_ms": 4.9276,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.1527,
+        "score_ms": 4.6564,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "rust",
+    "ms": 435.128,
+    "score_ms": 115.9162,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 24.3008,
+        "score_ms": 8.1347,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.4275,
+        "score_ms": 6.1858,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 22.3044,
+        "score_ms": 6.148,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.9366,
+        "score_ms": 6.3022,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 20.4641,
+        "score_ms": 5.6563,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.467,
+        "score_ms": 5.5099,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.2628,
+        "score_ms": 6.4522,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.3745,
+        "score_ms": 5.9517,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.0943,
+        "score_ms": 6.0801,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 21.6777,
+        "score_ms": 5.8289,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 32.6756,
+        "score_ms": 9.0025,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 24.4039,
+        "score_ms": 6.4533,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.4773,
+        "score_ms": 5.323,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.6855,
+        "score_ms": 6.3588,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.7518,
+        "score_ms": 6.2774,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.1501,
+        "score_ms": 6.2869,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 16.1762,
+        "score_ms": 5.1583,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.9762,
+        "score_ms": 6.1763,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.8148,
+        "score_ms": 5.8998,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.745,
+        "score_ms": 5.5006,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.6392,
+        "score_ms": 5.115,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "go",
+    "ms": 451.8053,
+    "score_ms": 129.8017,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.128,
+        "score_ms": 5.2496,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.7174,
+        "score_ms": 5.3602,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.2751,
+        "score_ms": 5.1143,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.696,
+        "score_ms": 5.2671,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.6094,
+        "score_ms": 4.7107,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.4965,
+        "score_ms": 4.7912,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 20.7977,
+        "score_ms": 5.3963,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.2775,
+        "score_ms": 5.1348,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.0744,
+        "score_ms": 5.3448,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.41,
+        "score_ms": 4.8655,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.8002,
+        "score_ms": 5.1856,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.8913,
+        "score_ms": 5.2979,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.5169,
+        "score_ms": 4.6302,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 21.4481,
+        "score_ms": 5.5301,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 21.7856,
+        "score_ms": 5.4583,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 29.3992,
+        "score_ms": 7.7785,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 17.8267,
+        "score_ms": 5.3057,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.2163,
+        "score_ms": 5.404,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.9864,
+        "score_ms": 5.008,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.8406,
+        "score_ms": 4.6574,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 14.8494,
+        "score_ms": 4.391,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "blood",
+    "ms": 427.0427,
+    "score_ms": 109.8812,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.5664,
+        "score_ms": 6.7007,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.3072,
+        "score_ms": 6.8959,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 23.1862,
+        "score_ms": 6.8928,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 23.477,
+        "score_ms": 6.9334,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 20.8629,
+        "score_ms": 6.1596,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 20.002,
+        "score_ms": 6.2659,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.6137,
+        "score_ms": 6.9976,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.8246,
+        "score_ms": 6.7068,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.7659,
+        "score_ms": 6.9747,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 21.878,
+        "score_ms": 6.3448,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.5534,
+        "score_ms": 6.8195,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.5969,
+        "score_ms": 6.9808,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 21.5613,
+        "score_ms": 6.3669,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.1019,
+        "score_ms": 7.0666,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.7297,
+        "score_ms": 7.2271,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.4609,
+        "score_ms": 6.8276,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 17.3643,
+        "score_ms": 6.1214,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 20.7144,
+        "score_ms": 7.6225,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 18.8365,
+        "score_ms": 6.7107,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 26.164,
+        "score_ms": 9.8269,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 19.59,
+        "score_ms": 7.2203,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "numpy",
+    "ms": 464.1572,
+    "score_ms": 145.6625,
+    "turn": 2
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.9631,
+        "score_ms": 6.2613,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.0051,
+        "score_ms": 6.5534,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 22.5103,
+        "score_ms": 6.0906,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 23.4379,
+        "score_ms": 6.5367,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 21.0829,
+        "score_ms": 5.7864,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.6982,
+        "score_ms": 5.5997,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.1532,
+        "score_ms": 6.4125,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.4605,
+        "score_ms": 6.1338,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 23.47,
+        "score_ms": 6.3022,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 21.625,
+        "score_ms": 5.8192,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.1924,
+        "score_ms": 6.193,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.2964,
+        "score_ms": 6.2428,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 20.8366,
+        "score_ms": 5.5653,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.1429,
+        "score_ms": 6.4874,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.3503,
+        "score_ms": 6.451,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.804,
+        "score_ms": 6.4578,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 16.6679,
+        "score_ms": 5.3354,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 19.1802,
+        "score_ms": 6.2689,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.936,
+        "score_ms": 5.8118,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.4784,
+        "score_ms": 5.2698,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.8961,
+        "score_ms": 5.0415,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "go",
+    "ms": 444.18739999999997,
+    "score_ms": 126.62049999999999,
+    "turn": 3
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.9631,
+        "score_ms": 6.9277,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 23.4805,
+        "score_ms": 6.9578,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 30.5044,
+        "score_ms": 9.378,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 27.4738,
+        "score_ms": 8.2922,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 21.0675,
+        "score_ms": 6.2611,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 19.8952,
+        "score_ms": 6.236,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 22.9288,
+        "score_ms": 7.2729,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 21.9742,
+        "score_ms": 6.8,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 24.0979,
+        "score_ms": 7.0653,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 22.1359,
+        "score_ms": 6.4376,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 23.608,
+        "score_ms": 6.8925,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 23.7263,
+        "score_ms": 6.9993,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 21.6775,
+        "score_ms": 6.4299,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 23.3256,
+        "score_ms": 7.1591,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 23.8337,
+        "score_ms": 7.2927,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 22.9595,
+        "score_ms": 6.9823,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 17.4971,
+        "score_ms": 6.2937,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 19.851,
+        "score_ms": 7.0537,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 18.9551,
+        "score_ms": 6.8415,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 17.9699,
+        "score_ms": 6.423,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 16.2429,
+        "score_ms": 5.8348,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "numpy",
+    "ms": 466.1679,
+    "score_ms": 145.8311,
+    "turn": 3
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 21.3758,
+        "score_ms": 5.3092,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 21.6837,
+        "score_ms": 5.3715,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.1586,
+        "score_ms": 5.1387,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.5879,
+        "score_ms": 5.2985,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.4139,
+        "score_ms": 4.7081,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.6334,
+        "score_ms": 4.9353,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 25.2419,
+        "score_ms": 6.7733,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 26.8921,
+        "score_ms": 7.1727,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.3935,
+        "score_ms": 5.3773,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.4959,
+        "score_ms": 4.9448,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 21.8837,
+        "score_ms": 5.2172,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 21.9916,
+        "score_ms": 5.2523,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.5196,
+        "score_ms": 4.7227,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 21.5711,
+        "score_ms": 5.4693,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.286,
+        "score_ms": 5.7838,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 21.4614,
+        "score_ms": 5.6254,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.6856,
+        "score_ms": 4.5703,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.7468,
+        "score_ms": 5.6213,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 17.7418,
+        "score_ms": 5.1912,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.6994,
+        "score_ms": 4.9847,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.6681,
+        "score_ms": 4.6722,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "blood",
+    "ms": 432.1318,
+    "score_ms": 112.1398,
+    "turn": 3
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 22.1586,
+        "score_ms": 5.6984,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 22.1308,
+        "score_ms": 5.5438,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.6015,
+        "score_ms": 5.4015,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 22.0782,
+        "score_ms": 5.5797,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.6265,
+        "score_ms": 4.8747,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 18.6961,
+        "score_ms": 5.0444,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 21.0795,
+        "score_ms": 5.6538,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 20.6896,
+        "score_ms": 5.5687,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.1793,
+        "score_ms": 5.3632,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.572,
+        "score_ms": 4.9992,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 22.0476,
+        "score_ms": 5.3729,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 24.1736,
+        "score_ms": 6.0736,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 28.6549,
+        "score_ms": 7.661,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 22.3006,
+        "score_ms": 6.01,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 22.2836,
+        "score_ms": 5.884,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 21.0496,
+        "score_ms": 5.4876,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.4785,
+        "score_ms": 4.6911,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 18.0594,
+        "score_ms": 5.5855,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.8799,
+        "score_ms": 5.1384,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 16.0783,
+        "score_ms": 4.9008,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 15.2562,
+        "score_ms": 4.6909,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "rust",
+    "ms": 433.0743,
+    "score_ms": 115.2232,
+    "turn": 3
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 313.0219,
+        "score_ms": 296.474,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 349.1752,
+        "score_ms": 331.4097,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 339.0756,
+        "score_ms": 320.5683,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 334.6907,
+        "score_ms": 317.5397,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 307.8753,
+        "score_ms": 291.4247,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 284.993,
+        "score_ms": 268.5668,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 326.4026,
+        "score_ms": 309.256,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 316.5011,
+        "score_ms": 297.9567,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 341.3316,
+        "score_ms": 321.6872,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 312.8993,
+        "score_ms": 293.8375,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 326.4652,
+        "score_ms": 308.5987,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 343.0393,
+        "score_ms": 324.0556,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 292.3683,
+        "score_ms": 276.5471,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 328.12,
+        "score_ms": 309.7751,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 341.6026,
+        "score_ms": 321.352,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 312.7542,
+        "score_ms": 295.6641,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 297.3325,
+        "score_ms": 284.6897,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 344.657,
+        "score_ms": 330.3781,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 325.8319,
+        "score_ms": 311.5893,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 301.3881,
+        "score_ms": 288.6444,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 285.6675,
+        "score_ms": 273.586,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "python",
+    "ms": 6725.1929,
+    "score_ms": 6373.6007,
+    "turn": 3
+  },
+  {
+    "cases": [
+      {
+        "case": "D1",
+        "ms": 20.9666,
+        "score_ms": 5.2138,
+        "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9",
+        "unique": 43
+      },
+      {
+        "case": "D2",
+        "ms": 22.1517,
+        "score_ms": 5.8765,
+        "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432",
+        "unique": 45
+      },
+      {
+        "case": "D3",
+        "ms": 21.0883,
+        "score_ms": 5.2543,
+        "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390",
+        "unique": 44
+      },
+      {
+        "case": "D4",
+        "ms": 21.7892,
+        "score_ms": 5.4478,
+        "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50",
+        "unique": 45
+      },
+      {
+        "case": "D5",
+        "ms": 19.3649,
+        "score_ms": 4.8248,
+        "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4",
+        "unique": 40
+      },
+      {
+        "case": "DM1",
+        "ms": 24.9932,
+        "score_ms": 11.5006,
+        "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba",
+        "unique": 37
+      },
+      {
+        "case": "DM2",
+        "ms": 28.3224,
+        "score_ms": 12.9122,
+        "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778",
+        "unique": 42
+      },
+      {
+        "case": "DM3",
+        "ms": 27.6182,
+        "score_ms": 12.5493,
+        "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f",
+        "unique": 41
+      },
+      {
+        "case": "G1",
+        "ms": 22.1107,
+        "score_ms": 5.4092,
+        "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614",
+        "unique": 44
+      },
+      {
+        "case": "G2",
+        "ms": 20.3736,
+        "score_ms": 5.0162,
+        "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4",
+        "unique": 41
+      },
+      {
+        "case": "G3",
+        "ms": 24.1366,
+        "score_ms": 5.7804,
+        "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5",
+        "unique": 44
+      },
+      {
+        "case": "G4",
+        "ms": 25.6683,
+        "score_ms": 6.1286,
+        "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d",
+        "unique": 44
+      },
+      {
+        "case": "G5",
+        "ms": 19.7852,
+        "score_ms": 4.8111,
+        "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4",
+        "unique": 39
+      },
+      {
+        "case": "GM1",
+        "ms": 29.0682,
+        "score_ms": 13.2167,
+        "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0",
+        "unique": 42
+      },
+      {
+        "case": "GM2",
+        "ms": 29.6117,
+        "score_ms": 13.2105,
+        "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc",
+        "unique": 43
+      },
+      {
+        "case": "GM3",
+        "ms": 28.2125,
+        "score_ms": 12.7265,
+        "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee",
+        "unique": 41
+      },
+      {
+        "case": "V1",
+        "ms": 15.3499,
+        "score_ms": 4.6619,
+        "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011",
+        "unique": 38
+      },
+      {
+        "case": "V2",
+        "ms": 17.9486,
+        "score_ms": 5.5507,
+        "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa",
+        "unique": 46
+      },
+      {
+        "case": "V3",
+        "ms": 16.6821,
+        "score_ms": 5.0312,
+        "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f",
+        "unique": 42
+      },
+      {
+        "case": "V4",
+        "ms": 15.6187,
+        "score_ms": 4.7856,
+        "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b",
+        "unique": 40
+      },
+      {
+        "case": "V5",
+        "ms": 14.8388,
+        "score_ms": 4.5865,
+        "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f",
+        "unique": 38
+      }
+    ],
+    "kernel": "xel",
+    "ms": 465.6994,
+    "score_ms": 154.4944,
+    "turn": 3
+  }
+]

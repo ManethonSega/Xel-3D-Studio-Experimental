@@ -1,0 +1,1514 @@
+[
+  {
+    "case": "D1",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "55fb823fb222489cdc3fd3fc14083da3ab53911d726b2f10267ee1269f6ba4e9"
+  },
+  {
+    "case": "D1",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D1",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D1",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D1",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D1",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D1",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "e4364846788f0f3f4e79a211108cdd0c2b00c70d41bb5bf5feae026deba85971"
+  },
+  {
+    "case": "D2",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "a264144791347498404f775fb658bccc7132cb647be03291f13e75aa28654432"
+  },
+  {
+    "case": "D2",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D2",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D2",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D2",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D2",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D2",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "c7e58dac593b004a0943956cc18c9439156c43f90c566ffb1040dd3e23eaf9a9"
+  },
+  {
+    "case": "D3",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "048da0e278378598b8ff17486432fbc7edf20c7ab7595542e5a55281964a9390"
+  },
+  {
+    "case": "D3",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D3",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D3",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D3",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D3",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D3",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "be9ac456d874388559e73a14b92fb9b79d9c851b07d750a9cedf742245c03941"
+  },
+  {
+    "case": "D4",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "d4af8428adbbffe1ee6b33b2541933163573e82142b6ad32ffae22cd27a58f50"
+  },
+  {
+    "case": "D4",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D4",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D4",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D4",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D4",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D4",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "51475b7c45adf3b66898c01fbb9d3ddce029aa1d17b50aacfb169ca376645e70"
+  },
+  {
+    "case": "D5",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "c9f2dab71d2de50aef45d0971bf339fe155c12c58411f76ca5a70c8b286b5fc4"
+  },
+  {
+    "case": "D5",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "D5",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "D5",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "D5",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "D5",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "D5",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "1ab4bc2d06256526eca035e3786e47012fea999834ebbc4ea95124135132c997"
+  },
+  {
+    "case": "DM1",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "f7ee19c93e0422b93cf52f18d8130b402d99a6a23611806b902eb74818912bba"
+  },
+  {
+    "case": "DM1",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM1",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM1",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM1",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM1",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM1",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "561ad3e223a26d960ae8d201bb169438da12a453e296c0b89c4b2c81fb1fcf8b"
+  },
+  {
+    "case": "DM2",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "fbf495e615ac2c3c0a02c47bffaf1324b7ace8f34a6865fc751f2c0cc6a2e778"
+  },
+  {
+    "case": "DM2",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM2",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM2",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM2",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM2",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM2",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "eb64a9c4bccca0d6eeb1edcc086b2b377b8ef778977683a9e59ae2051a5c8f26"
+  },
+  {
+    "case": "DM3",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "dec846906ecbc8564dd5749a84fdae2465b447b9612a19610ac1b604abab3c4f"
+  },
+  {
+    "case": "DM3",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "DM3",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "DM3",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "DM3",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "DM3",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "DM3",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "c57d6c79c74a2ea875301c1e2835a1950fce0bcef2dd124657a71d01a0ed3a47"
+  },
+  {
+    "case": "G1",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "b11171a1c21cf5ea66889280cbd289499eded38e66bffb5e12ca879ef8cd0614"
+  },
+  {
+    "case": "G1",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G1",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G1",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G1",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G1",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G1",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "d54d22a0140798605336d9fbadc220c2e5e556b32b3d036c670a631fe1debde8"
+  },
+  {
+    "case": "G2",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "81b2007f34178642b5f672b21a0fa5ccedd2e0eb00129ac3d2d24fd72f8649a4"
+  },
+  {
+    "case": "G2",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G2",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G2",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G2",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G2",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G2",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "22cf94f55ab3b9da319f49555a9173e466bfa74014d1dd5762c15a4187d02fdb"
+  },
+  {
+    "case": "G3",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "8c801bbb3d2cf7e601d40028b3c6cbf80d51ba1a0047ec89f5141971a84b86e5"
+  },
+  {
+    "case": "G3",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G3",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G3",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G3",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G3",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G3",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "06a30cc2aafca4104950a61a4f0e9de966e7ec08f4e321f5ef94f94f722afec7"
+  },
+  {
+    "case": "G4",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "2c70965b0f01ec2bc924a04d8de70ba23b1ff8600e49d091796a5dfba164546d"
+  },
+  {
+    "case": "G4",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G4",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G4",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G4",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G4",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G4",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "427b2396b9dfb41c6ebda18395b95d02f98cc4079b38e618f0b36b14aba516ef"
+  },
+  {
+    "case": "G5",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "cc8fe49ee092c37441b2d4bd8792032043b6ba0267d813ac71da6ba0844c72e4"
+  },
+  {
+    "case": "G5",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "G5",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "G5",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "G5",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "G5",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "G5",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "892e614ae8787530878ffefad4ceca858c3e1b1ce71719f73032c3b7d18c3bf0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "2ef0b7703d63cf8c0c740f6db4c1b7018fb6a22c585d0254eea20aa3537ae0b0"
+  },
+  {
+    "case": "GM1",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM1",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM1",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM1",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM1",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM1",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "ca58c68d3b409fc0761f4a4beaf2605b99794a96c82c6191aea57b2934c0b9d3"
+  },
+  {
+    "case": "GM2",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "2a819c825a55cbb254f95a1ef263e65460bc25b7f8dd4d404a86800be9411dbc"
+  },
+  {
+    "case": "GM2",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM2",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM2",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM2",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM2",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM2",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "5c3795fb496c96e2ed1339920b5658d464f00953c9963eb7f7d1ce21c993b7f8"
+  },
+  {
+    "case": "GM3",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "380594a724b216075771f3ca9ea650a13354cbcdf33e6b47bc8ea8d2ca5c30ee"
+  },
+  {
+    "case": "GM3",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "GM3",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "GM3",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "GM3",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "GM3",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "GM3",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "1000b28f57f6ff8f928b0a9068f9f74d252a01167cf133469146b3aab0a3e767"
+  },
+  {
+    "case": "V1",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "51602cda691898399ba6d24c2ea53beed55d61302a3be2068c6f824acad0b011"
+  },
+  {
+    "case": "V1",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V1",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V1",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V1",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V1",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V1",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "ba456a5e6fd08a1be3541aa8c2482b0eeef86d539763698cab562a992a8a0ed9"
+  },
+  {
+    "case": "V2",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "17a964bd71b11ae65787748b3a40f192350eb3e13bb81b41e93e2a0399b541aa"
+  },
+  {
+    "case": "V2",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V2",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V2",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V2",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V2",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V2",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "99712fdb3cfee6260dbf7fee071d2edc6b2e9dca9e405cc2ac827a4b5b86daf4"
+  },
+  {
+    "case": "V3",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "f79576ab21663d929afae2a69c6930872adb3cf3b558cd60aa8e3d56616c620f"
+  },
+  {
+    "case": "V3",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V3",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V3",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V3",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V3",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V3",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "4bba5b64a8bd174c9b2d1adfb1010a62a76434643d7b8050d65ef43198bb95d5"
+  },
+  {
+    "case": "V4",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "4183261be07ab827074617bb4c6d8b8e02e46a74a7f72dd513464e59f1be011b"
+  },
+  {
+    "case": "V4",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V4",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V4",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V4",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V4",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V4",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "9fb7d62b57ba7dbf8d76f90b3271ea7b206025b8373956c6dd00faed572c0742"
+  },
+  {
+    "case": "V5",
+    "kernel": "xel",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "python",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "numpy",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "go",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "rust",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "blood",
+    "mode": "critic",
+    "sha": "ddf990a8ad2efb1bd53e8dac4438b7c7564d9d2681923159c56a5522fc9da64f"
+  },
+  {
+    "case": "V5",
+    "kernel": "xel",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  },
+  {
+    "case": "V5",
+    "kernel": "python",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  },
+  {
+    "case": "V5",
+    "kernel": "numpy",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  },
+  {
+    "case": "V5",
+    "kernel": "go",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  },
+  {
+    "case": "V5",
+    "kernel": "rust",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  },
+  {
+    "case": "V5",
+    "kernel": "blood",
+    "mode": "random",
+    "sha": "34a36fdd548329b9230bceee261ef61e3e2cc98e6f14d30048a00bde4483b7b4"
+  }
+]
