@@ -1,0 +1,165 @@
+{
+  "runs": {
+    "holdout": "53284601837-1",
+    "refine": "53285134780-1",
+    "bench": "53285189333-1"
+  },
+  "attempts": {
+    "53284601837-1": {
+      "files": 103,
+      "GITHUB_RUN_ID": "53284601837",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "1594cdbf917c95ed263f71c316014d09b32a1d2e",
+      "LANE": "holdout",
+      "STATUS": "success"
+    },
+    "53285004814-1": {
+      "files": 23,
+      "GITHUB_RUN_ID": "53285004814",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "49e063e070d09206564be1af703bfd8ab2fa0261",
+      "LANE": "bench",
+      "STATUS": "failure"
+    },
+    "53285134780-1": {
+      "files": 71,
+      "GITHUB_RUN_ID": "53285134780",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "8d8cd0ca0d0050e22bd9c35d728e211afae11297",
+      "LANE": "refine",
+      "STATUS": "success"
+    },
+    "53285189333-1": {
+      "files": 75,
+      "GITHUB_RUN_ID": "53285189333",
+      "GITHUB_RUN_ATTEMPT": "1",
+      "GITHUB_SHA": "be202c4d62cc254098d6542c6a866f0056260413",
+      "LANE": "bench",
+      "STATUS": "success"
+    }
+  },
+  "report": "53285682174-1",
+  "commit": "d42f9ee2895f0d09b99cb3618af472a129b2fa79",
+  "scores": [
+    {
+      "mean": [
+        3.321838217854351,
+        0.8505643330712639
+      ],
+      "worst": [
+        12.688500189194507,
+        2.1401239941618577
+      ],
+      "improved": 21,
+      "worse": 9
+    },
+    {
+      "mean": [
+        3.6000883872236877,
+        0.6282876331847882
+      ],
+      "worst": [
+        13.081199401120514,
+        1.6826797178448372
+      ],
+      "improved": 24,
+      "worse": 6
+    }
+  ],
+  "by_host": {
+    "Windows": {
+      "stats": {
+        "records": 1620,
+        "reopened": 1296,
+        "arrays": 10,
+        "max_difference": 7.275957614183426e-11
+      },
+      "quarter_difference": 2.403244270254845e-10,
+      "timings": {
+        "xel": {
+          "E4_ms": 2827.4627499999997,
+          "E5_ms": 2857.941,
+          "saved_pct": -1.0779363936801678,
+          "wins": 1
+        },
+        "python": {
+          "E4_ms": 2925.73845,
+          "E5_ms": 2231.24375,
+          "saved_pct": 23.737415762506032,
+          "wins": 6
+        },
+        "numpy": {
+          "E4_ms": 840.60735,
+          "E5_ms": 731.6524,
+          "saved_pct": 12.961455785510323,
+          "wins": 6
+        },
+        "go": {
+          "E4_ms": 789.4919500000001,
+          "E5_ms": 712.44705,
+          "saved_pct": 9.758794880682453,
+          "wins": 6
+        },
+        "rust": {
+          "E4_ms": 751.40595,
+          "E5_ms": 694.10115,
+          "saved_pct": 7.626343656182122,
+          "wins": 6
+        },
+        "blood": {
+          "E4_ms": 747.4429,
+          "E5_ms": 682.0514000000001,
+          "saved_pct": 8.748695050819254,
+          "wins": 6
+        }
+      }
+    },
+    "Linux": {
+      "stats": {
+        "records": 1620,
+        "reopened": 1296,
+        "arrays": 10,
+        "max_difference": 7.275957614183426e-11
+      },
+      "quarter_difference": 2.403244270254845e-10,
+      "timings": {
+        "xel": {
+          "E4_ms": 1198.5897810000001,
+          "E5_ms": 1102.2709340000001,
+          "saved_pct": 8.036014366786926,
+          "wins": 6
+        },
+        "python": {
+          "E4_ms": 1891.764257,
+          "E5_ms": 1418.446292,
+          "saved_pct": 25.019923240890364,
+          "wins": 6
+        },
+        "numpy": {
+          "E4_ms": 508.991219,
+          "E5_ms": 437.73249,
+          "saved_pct": 13.999991815182966,
+          "wins": 6
+        },
+        "go": {
+          "E4_ms": 455.261125,
+          "E5_ms": 403.5719785,
+          "saved_pct": 11.353736056422559,
+          "wins": 6
+        },
+        "rust": {
+          "E4_ms": 436.165751,
+          "E5_ms": 390.92062350000003,
+          "saved_pct": 10.37337924774382,
+          "wins": 6
+        },
+        "blood": {
+          "E4_ms": 424.5449955,
+          "E5_ms": 381.199799,
+          "saved_pct": 10.209800364965094,
+          "wins": 6
+        }
+      }
+    }
+  }
+}
