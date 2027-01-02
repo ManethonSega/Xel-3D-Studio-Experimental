@@ -1,0 +1,905 @@
+[
+  {
+    "case": "D1",
+    "control": false,
+    "error": {
+      "after": 0.615887809301925,
+      "before": 3.1860966058149236,
+      "random": 0.7294897027977035
+    },
+    "family": "Dial",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.2581667796528097,
+          "overlap": 0.9955813127275956
+        },
+        {
+          "contour_px": 0.9736088389510402,
+          "overlap": 0.9982876712328768
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.80624461294729,
+          "overlap": 0.96293525866181
+        },
+        {
+          "contour_px": 2.5659485986825574,
+          "overlap": 0.9903249711807652
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.4068010241831155,
+          "overlap": 0.9920348695709892
+        },
+        {
+          "contour_px": 1.0521783814122916,
+          "overlap": 0.9971860516442287
+        }
+      ]
+    }
+  },
+  {
+    "case": "D2",
+    "control": false,
+    "error": {
+      "after": 0.30026452236853113,
+      "before": 4.049709558964601,
+      "random": 0.3965047182995751
+    },
+    "family": "Dial",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.36661841196054146,
+          "overlap": 0.9931617055510861
+        },
+        {
+          "contour_px": 0.2339106327765208,
+          "overlap": 0.9962888082643255
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.789402096966545,
+          "overlap": 0.9492202379009
+        },
+        {
+          "contour_px": 4.310017020962658,
+          "overlap": 0.9830683035346461
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.5212816184363471,
+          "overlap": 0.988781854510141
+        },
+        {
+          "contour_px": 0.27172781816280306,
+          "overlap": 0.9955260059560911
+        }
+      ]
+    }
+  },
+  {
+    "case": "D3",
+    "control": false,
+    "error": {
+      "after": 0.33306805342927204,
+      "before": 4.954629051558758,
+      "random": 2.360581386526969
+    },
+    "family": "Dial",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.48108516121720735,
+          "overlap": 0.9911344985553737
+        },
+        {
+          "contour_px": 0.18505094564133673,
+          "overlap": 0.9972880329290621
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 5.139789290520945,
+          "overlap": 0.9453151303856723
+        },
+        {
+          "contour_px": 4.769468812596571,
+          "overlap": 0.9819884132780539
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 1.1091830044926656,
+          "overlap": 0.9771839194648653
+        },
+        {
+          "contour_px": 3.6119797685612722,
+          "overlap": 0.9898694747288189
+        }
+      ]
+    }
+  },
+  {
+    "case": "D4",
+    "control": false,
+    "error": {
+      "after": 0.07301329442457995,
+      "before": 5.093940221626171,
+      "random": 1.9899425340540182
+    },
+    "family": "Dial",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.10622016645587695,
+          "overlap": 0.998313547832413
+        },
+        {
+          "contour_px": 0.039806422393282935,
+          "overlap": 0.9994488384269848
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 4.940200093872175,
+          "overlap": 0.9392241846353885
+        },
+        {
+          "contour_px": 5.2476803493801665,
+          "overlap": 0.9794030874785592
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.8319651665208836,
+          "overlap": 0.9835265540465938
+        },
+        {
+          "contour_px": 3.147919901587153,
+          "overlap": 0.9930928943667797
+        }
+      ]
+    }
+  },
+  {
+    "case": "D5",
+    "control": true,
+    "error": {
+      "after": 0.0,
+      "before": 0.0,
+      "random": 0.0
+    },
+    "family": "Dial",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "DM1",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.536493879013246,
+      "random": 0.0
+    },
+    "family": "Dial",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 4.809540104491144,
+          "overlap": 0.9622812898760733
+        },
+        {
+          "contour_px": 2.263447653535348,
+          "overlap": 0.9916303065228725
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "DM2",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 4.092942155728201,
+      "random": 0.0
+    },
+    "family": "Dial",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 4.48477151281683,
+          "overlap": 0.9374240583232077
+        },
+        {
+          "contour_px": 3.7011127986395724,
+          "overlap": 0.9799036362887616
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "DM3",
+    "control": true,
+    "error": {
+      "after": 0.0,
+      "before": 0.0,
+      "random": 0.0
+    },
+    "family": "Dial",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "G1",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.5463395038871783,
+      "random": 0.6526369873864442
+    },
+    "family": "Vent",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.7331251331538358,
+          "overlap": 0.7124438395457405
+        },
+        {
+          "contour_px": 3.359553874620521,
+          "overlap": 0.750031632413282
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.66056672784698,
+          "overlap": 0.9606444574976923
+        },
+        {
+          "contour_px": 0.6447072469259084,
+          "overlap": 0.9639410868461148
+        }
+      ]
+    }
+  },
+  {
+    "case": "G2",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.514827268835715,
+      "random": 0.6512358531895035
+    },
+    "family": "Vent",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.686585597678241,
+          "overlap": 0.7353129514080208
+        },
+        {
+          "contour_px": 3.3430689399931883,
+          "overlap": 0.7699746761111315
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.6557203206305591,
+          "overlap": 0.9604268713494588
+        },
+        {
+          "contour_px": 0.646751385748448,
+          "overlap": 0.9634345080464453
+        }
+      ]
+    }
+  },
+  {
+    "case": "G3",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.685673657925524,
+      "random": 0.8754747266525311
+    },
+    "family": "Vent",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.882014497595068,
+          "overlap": 0.6840711422410675
+        },
+        {
+          "contour_px": 3.4893328182559795,
+          "overlap": 0.7252153050079676
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.889389909481472,
+          "overlap": 0.9484599726365669
+        },
+        {
+          "contour_px": 0.8615595438235903,
+          "overlap": 0.952826376823306
+        }
+      ]
+    }
+  },
+  {
+    "case": "G4",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.6654176504183273,
+      "random": 0.739683469836454
+    },
+    "family": "Vent",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.8550652815843955,
+          "overlap": 0.7323943661971831
+        },
+        {
+          "contour_px": 3.475770019252259,
+          "overlap": 0.7673038892551087
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.7703048967651991,
+          "overlap": 0.956481048198409
+        },
+        {
+          "contour_px": 0.709062042907709,
+          "overlap": 0.962232803160774
+        }
+      ]
+    }
+  },
+  {
+    "case": "G5",
+    "control": true,
+    "error": {
+      "after": 0.0,
+      "before": 0.0,
+      "random": 0.0
+    },
+    "family": "Vent",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "GM1",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.852381129521725,
+      "random": 0.7774018717701725
+    },
+    "family": "Vent",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 4.059674984592162,
+          "overlap": 0.6376671296491154
+        },
+        {
+          "contour_px": 3.645087274451289,
+          "overlap": 0.6837390864890298
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.7941313804395842,
+          "overlap": 0.9529670769538677
+        },
+        {
+          "contour_px": 0.7606723631007608,
+          "overlap": 0.9573264365958135
+        }
+      ]
+    }
+  },
+  {
+    "case": "GM2",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 3.661326195135713,
+      "random": 1.2544743596068104
+    },
+    "family": "Vent",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 3.8376750707662937,
+          "overlap": 0.6377115956532157
+        },
+        {
+          "contour_px": 3.484977319505132,
+          "overlap": 0.6836027713625866
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 1.3198565646895644,
+          "overlap": 0.9268031205159077
+        },
+        {
+          "contour_px": 1.1890921545240565,
+          "overlap": 0.9375764257792923
+        }
+      ]
+    }
+  },
+  {
+    "case": "GM3",
+    "control": true,
+    "error": {
+      "after": 0.0,
+      "before": 0.0,
+      "random": 0.0
+    },
+    "family": "Vent",
+    "mode": "mirror",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  },
+  {
+    "case": "V1",
+    "control": false,
+    "error": {
+      "after": 0.6721622704079575,
+      "before": 5.857189815514181,
+      "random": 1.2724678864812302
+    },
+    "family": "Vessel",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.6744872744985442,
+          "overlap": 0.9905297157622739
+        },
+        {
+          "contour_px": 0.6698372663173708,
+          "overlap": 0.9907074948408107
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 5.503174967783197,
+          "overlap": 0.9234660326774242
+        },
+        {
+          "contour_px": 6.211204663245163,
+          "overlap": 0.9154173088599318
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 1.2483755710415103,
+          "overlap": 0.9826866890366042
+        },
+        {
+          "contour_px": 1.2965602019209501,
+          "overlap": 0.9823675506432666
+        }
+      ]
+    }
+  },
+  {
+    "case": "V2",
+    "control": false,
+    "error": {
+      "after": 0.4598296987692644,
+      "before": 9.105872275558529,
+      "random": 3.342005101964101
+    },
+    "family": "Vessel",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.42439766571009363,
+          "overlap": 0.9940208678283267
+        },
+        {
+          "contour_px": 0.49526173182843514,
+          "overlap": 0.9930880903415797
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 8.998319303410206,
+          "overlap": 0.8768913605069928
+        },
+        {
+          "contour_px": 9.213425247706851,
+          "overlap": 0.8755409463901436
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 3.1668984511936396,
+          "overlap": 0.9559763959654778
+        },
+        {
+          "contour_px": 3.5171117527345626,
+          "overlap": 0.9518910668573558
+        }
+      ]
+    }
+  },
+  {
+    "case": "V3",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 9.313002417593172,
+      "random": 1.7713369118773725
+    },
+    "family": "Vessel",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 8.89613703871557,
+          "overlap": 0.8837377412592468
+        },
+        {
+          "contour_px": 9.729867796470774,
+          "overlap": 0.8748567550427788
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 1.7379123874658364,
+          "overlap": 0.9762021022333016
+        },
+        {
+          "contour_px": 1.8047614362889084,
+          "overlap": 0.9757488117391871
+        }
+      ]
+    }
+  },
+  {
+    "case": "V4",
+    "control": false,
+    "error": {
+      "after": 0.0,
+      "before": 5.799318002239799,
+      "random": 2.571490079057061
+    },
+    "family": "Vessel",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 5.467644167488027,
+          "overlap": 0.9238835585472447
+        },
+        {
+          "contour_px": 6.130991836991571,
+          "overlap": 0.9160527788138754
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 2.4388010388698778,
+          "overlap": 0.9674110835401158
+        },
+        {
+          "contour_px": 2.7041791192442446,
+          "overlap": 0.9645648469177881
+        }
+      ]
+    }
+  },
+  {
+    "case": "V5",
+    "control": true,
+    "error": {
+      "after": 0.0,
+      "before": 0.0,
+      "random": 0.0
+    },
+    "family": "Vessel",
+    "mode": "brief",
+    "views": {
+      "after": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "before": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ],
+      "random": [
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        },
+        {
+          "contour_px": 0.0,
+          "overlap": 1.0
+        }
+      ]
+    }
+  }
+]

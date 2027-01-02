@@ -1,0 +1,38 @@
+[
+  {
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "53288887147",
+    "GITHUB_SHA": "536664126e0c3e5037e9022f707ffa38b5b0726d",
+    "LANE": "search6",
+    "STATUS": "failure",
+    "files": 16,
+    "folder": "53288887147-1"
+  },
+  {
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "53289157376",
+    "GITHUB_SHA": "13d792ed8664b08cd1ed5b8a2315646a4de745db",
+    "LANE": "search6",
+    "STATUS": "success",
+    "files": 20,
+    "folder": "53289157376-1"
+  },
+  {
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "53289192415",
+    "GITHUB_SHA": "7253f230279effd09b481de6d2214d31f82143dd",
+    "LANE": "guards6",
+    "STATUS": "failure",
+    "files": 18,
+    "folder": "53289192415-1"
+  },
+  {
+    "GITHUB_RUN_ATTEMPT": "1",
+    "GITHUB_RUN_ID": "53289398195",
+    "GITHUB_SHA": "03b0008a4fc0d34f4efc8ef0f9fc4977cd00ae63",
+    "LANE": "guards6",
+    "STATUS": "success",
+    "files": 42,
+    "folder": "53289398195-1"
+  }
+]

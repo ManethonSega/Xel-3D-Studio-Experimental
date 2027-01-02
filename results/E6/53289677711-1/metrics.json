@@ -1,0 +1,88 @@
+{
+  "groups": {
+    "brief": {
+      "after": 0.20451880405846082,
+      "beat_random": 12,
+      "before": 5.14766800249474,
+      "cases": 12,
+      "improved": 12,
+      "lost_to_random": 0,
+      "random": 1.4460707798435803,
+      "reduction_pct": 96.02696203486038,
+      "tie": 0,
+      "worse": 0
+    },
+    "combined": {
+      "after": 0.15338910304384562,
+      "beat_random": 14,
+      "before": 4.807197461833486,
+      "cases": 16,
+      "improved": 16,
+      "lost_to_random": 0,
+      "random": 1.2115453493437467,
+      "reduction_pct": 96.80917823198088,
+      "tie": 0,
+      "worse": 0
+    },
+    "controls": 5,
+    "mirror": {
+      "after": 0.0,
+      "beat_random": 2,
+      "before": 3.7857858398497215,
+      "cases": 4,
+      "improved": 4,
+      "lost_to_random": 0,
+      "random": 0.5079690578442457,
+      "reduction_pct": 100.0,
+      "tie": 0,
+      "worse": 0
+    }
+  },
+  "masks": 1816,
+  "models": 58,
+  "search_run": "53289157376-1",
+  "times": {
+    "blood": {
+      "max_ms": 443.823,
+      "median_ms": 429.58725000000004,
+      "min_ms": 422.2839,
+      "score_ms": 111.01050000000001,
+      "unique": 879
+    },
+    "go": {
+      "max_ms": 468.1577,
+      "median_ms": 456.51644999999996,
+      "min_ms": 444.18739999999997,
+      "score_ms": 132.51335,
+      "unique": 879
+    },
+    "numpy": {
+      "max_ms": 466.1679,
+      "median_ms": 464.6404,
+      "min_ms": 456.3338,
+      "score_ms": 145.7468,
+      "unique": 879
+    },
+    "python": {
+      "max_ms": 6893.0447,
+      "median_ms": 6786.35815,
+      "min_ms": 6721.63,
+      "score_ms": 6428.790300000001,
+      "unique": 879
+    },
+    "rust": {
+      "max_ms": 435.128,
+      "median_ms": 433.86400000000003,
+      "min_ms": 426.0249,
+      "score_ms": 115.56970000000001,
+      "unique": 879
+    },
+    "xel": {
+      "max_ms": 476.3057,
+      "median_ms": 472.21209999999996,
+      "min_ms": 465.6994,
+      "score_ms": 155.8827,
+      "unique": 879
+    }
+  }
+}

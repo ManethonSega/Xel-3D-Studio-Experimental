@@ -1,0 +1,98 @@
+[
+  {
+    "A": "after",
+    "B": "before",
+    "case": "DM2",
+    "pair": 1
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "V3",
+    "pair": 2
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "DM1",
+    "pair": 3
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "G4",
+    "pair": 4
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "D1",
+    "pair": 5
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "V4",
+    "pair": 6
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "V2",
+    "pair": 7
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "GM2",
+    "pair": 8
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "D2",
+    "pair": 9
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "G3",
+    "pair": 10
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "V1",
+    "pair": 11
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "D3",
+    "pair": 12
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "G2",
+    "pair": 13
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "D4",
+    "pair": 14
+  },
+  {
+    "A": "before",
+    "B": "after",
+    "case": "GM1",
+    "pair": 15
+  },
+  {
+    "A": "after",
+    "B": "before",
+    "case": "G1",
+    "pair": 16
+  }
+]
