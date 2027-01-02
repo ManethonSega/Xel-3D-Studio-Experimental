@@ -19,6 +19,8 @@ def location(a,b,errors):
 
 def trial(family,initial,target,scorer,method,seed,images=None):
     rng=random.Random(seed)
+    # Neck +10 would give a 11.9 / 14 slope above the declared 0.82 limit.
+    upper=(10,10,10,9 if family=='Vessel' else 10)
     rows=[]
     cache={}
     start=now()
@@ -50,12 +52,12 @@ def trial(family,initial,target,scorer,method,seed,images=None):
                 candidates=[best]
                 for sign in (-1,1):
                     q=list(current)
-                    q[i]=max(-10,min(10,q[i]+step*sign))
+                    q[i]=max(-10,min(upper[i],q[i]+step*sign))
                     candidates.append(add(q))
                 move[i]=max(candidates,key=lambda u:u['score'])['q'][i]
             add(move)
         else:
-            for _ in range(9):add([rng.randint(-10,10) for i in range(4)])
+            for _ in range(9):add([rng.randint(-10,limit) for limit in upper])
         chosen=max([best]+options,key=lambda u:u['score'])
         edits=[dict(feature=label,old=x,new=y) for label,x,y in zip(NAMES[family],current,chosen['q']) if x!=y]
         rows.append(dict(step=step,before=best['mask'],attempts=[v['q'] for v in options],
