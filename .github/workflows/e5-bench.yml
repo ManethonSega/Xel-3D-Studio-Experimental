@@ -1,0 +1,97 @@
+name: E5 bench
+on:
+  workflow_dispatch:
+  push:
+    paths: ['e5/paired.py', '.github/workflows/e5-bench.yml', 'e5/solver.py', 'e5/pipeline.py']
+permissions:
+  contents: read
+jobs:
+  measure:
+    if: github.repository == 'ManethonSega/Xel-3D-Studio-Experimental'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONIOENCODING: utf-8
+      E2_OUT: out5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: e1/requirements.txt
+      - name: Confirm baseline and prepare the E5 runtime
+        shell: bash
+        run: |
+          mkdir -p out5
+          test "$(git rev-parse HEAD:baseline)" = "$(cat e1/tree)"
+          test "$(git rev-parse HEAD:e1)" = b9b9fcd82d846598a345c7875373495a05fac12a
+          test "$(git rev-parse HEAD:e2)" = 6444657f9ff1f13f441041986884f5cecf8ad80f
+          test "$(git rev-parse HEAD:e3)" = dbbbd1089415b5e1fd21ec9f67bfa78e870c3f3b
+          test "$(git rev-parse HEAD:e4)" = 085def9185516bc5b93a22fa99a90e846aac8fec
+          git rev-parse HEAD HEAD:baseline HEAD:e1 HEAD:e2 HEAD:e3 HEAD:e4 > out5/commit.txt
+          python -m pip install --disable-pip-version-check -r e1/requirements.txt
+          python -m pip freeze > out5/packages.txt
+      - name: Compile the E1 implementations
+        shell: bash
+        run: |
+          (go version; rustc --version; clang --version; gcc --version) > out5/compiler.txt
+          python -u e1/build.py 2>&1 | tee out5/compile.log
+          mkdir -p out5/generated
+          cp e1/build/{engine.go,engine.rs,scalar.py,e1.h,eone/eone.blood,eone/package.blood} out5/generated/
+      - name: Measure and verify bench
+        shell: bash
+        run: python -u e5/paired.py 2>&1 | tee out5/bench.log
+      - name: Confirm clean baseline, E1 to E4 code
+        if: always()
+        shell: bash
+        run: git diff --exit-code HEAD -- baseline e1 e2 e3 e4
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with:
+          name: bench-${{ matrix.os }}
+          path: out5/
+          if-no-files-found: error
+  archive:
+    needs: measure
+    if: always() && github.repository == 'ManethonSega/Xel-3D-Studio-Experimental' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: bench-*
+          path: results/E5/${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Persist measurements, diagnostics and digests
+        shell: bash
+        env:
+          LANE: bench
+          STATUS: ${{ needs.measure.result }}
+        run: |
+          dest="results/E5/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          python e2/collect.py "$dest"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f -- "$dest"
+          git commit -m "Archive E5 $LANE $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT ($STATUS)"
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:refs/heads/main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
